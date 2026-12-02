@@ -22,6 +22,7 @@ IE403.R11/
 │   └── scraper_log.txt             # Lịch sử ghi log quá trình cào
 │
 ├── 2.Crawl_data/                   # Giai đoạn 2: Thu thập dữ liệu đánh giá chi tiết
+│   ├── README.md                   # Tài liệu chi tiết hướng dẫn & mô tả dữ liệu Giai đoạn 2
 │   ├── crawl_data.py               # Crawler async thu thập tối đa 30 đánh giá cho mỗi quán
 │   ├── fnb_reviews_30_per_place.csv# Tập dữ liệu 64.779 đánh giá thô trên Google Maps (2.246 quán)
 │   └── review_checkpoint.json      # Checkpoint lưu tiến trình 2.246 quán đã thu thập đánh giá
@@ -55,7 +56,7 @@ IE403.R11/
    - Bộ lọc chất lượng: Đánh giá từ **3.0 – 4.4 sao**, số lượt reviews **≥ 300**, khử trùng lặp URL & tên/địa chỉ tuyệt đối.
    - Xuất file chính thức `fnb_hcm_hn_leads.csv` và `fnb_hcm_hn_leads.xlsx`.
 
-2. **2.Crawl_data**:
+2. **[2.Crawl_data](2.Crawl_data/README.md)**:
    - Thu thập chi tiết **64.779 đánh giá** từ Google Maps trên **2.246 quán** thực tế có review trong danh sách 2.400 quán (Đợt 1: 42.273 đánh giá / 1.414 quán; Đợt 2 bổ sung: 22.506 đánh giá / 832 quán).
    - Trích xuất 12 trường thông tin: `stt_quan`, tên quán, thành phố, quận/huyện, phân loại, URL, số sao, nội dung review, lượt thích, thời gian...
 
