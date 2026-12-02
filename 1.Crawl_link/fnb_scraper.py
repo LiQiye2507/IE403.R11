@@ -1,14 +1,14 @@
 """
 Google Maps F&B Scraper - PRODUCTION RESILIENT VERSION
-Thu thập 1.500 quán F&B tại TP.HCM và Hà Nội (khoảng 750 HCM / 750 HN)
+Thu thập quán F&B tại TP.HCM và Hà Nội (cân bằng giữa 2 thành phố)
 Điều kiện: reviews >= 300, rating 3.0–4.4
-Chống crash do khóa file, tự động cân bằng giữa 2 thành phố.
+Hỗ trợ resume liền mạch, chạy đa tab đồng thời, phát hiện CAPTCHA, chống crash khóa file.
 """
 
+import argparse
 import asyncio
 import csv
 import json
-import os
 import random
 import re
 import sys
@@ -25,26 +25,36 @@ sys.stderr.reconfigure(encoding="utf-8")
 
 # ─── CẤU HÌNH ───────────────────────────────────────────────────────────────
 OUTPUT_DIR    = Path(__file__).resolve().parent
-CSV_FILE      = OUTPUT_DIR / "fnb_hcm_hn_1500_leads.csv"
-XLSX_FILE     = OUTPUT_DIR / "fnb_hcm_hn_1500_leads.xlsx"
+CSV_FILE      = OUTPUT_DIR / "fnb_hcm_hn_leads.csv"
+XLSX_FILE     = OUTPUT_DIR / "fnb_hcm_hn_leads.xlsx"
 PROGRESS_FILE = OUTPUT_DIR / "scraper_progress.json"
 BACKUP_JSONL  = OUTPUT_DIR / "fnb_leads_backup.jsonl"
 LOG_FILE      = OUTPUT_DIR / "scraper_log.txt"
 
-TARGET_TOTAL      = 1500
-MIN_REVIEWS       = 300
-MIN_RATING        = 3.0
-MAX_RATING        = 4.4
-SCROLL_DELAY_MIN  = 1.5
-SCROLL_DELAY_MAX  = 3.0
-QUERY_DELAY_MIN   = 2.0
-QUERY_DELAY_MAX   = 4.0
+DEFAULT_TARGET_TOTAL = 2300
+DEFAULT_CONCURRENCY  = 3
+MIN_REVIEWS          = 300
+MIN_RATING           = 3.0
+MAX_RATING           = 4.4
+SCROLL_DELAY_MIN     = 1.2
+SCROLL_DELAY_MAX     = 2.2
+QUERY_DELAY_MIN      = 1.2
+QUERY_DELAY_MAX      = 2.5
+CONTEXT_REFRESH_STEP = 45
 
 # ─── PHÂN VÙNG & TỪ KHÓA ───────────────────────────────────────────────────
 KEYWORDS_FB = [
     "nhà hàng", "quán ăn", "quán nhậu", "quán lẩu", "quán nướng BBQ",
     "buffet", "quán cafe", "trà sữa", "tiệm bánh", "quán phở",
     "quán bún", "cơm niêu",
+    # Từ khóa mở rộng cho đợt bổ sung
+    "bánh mì", "hải sản", "quán chay", "bún bò", "cơm tấm",
+    "dimsum", "pizza", "sushi", "gà rán", "quán ốc",
+    "quán chè", "quán ăn vặt", "mì cay", "bún đậu mắm tôm", "bánh cuốn",
+    "cháo", "bò né", "món nhật", "món hàn", "món thái",
+    # Từ khóa mở rộng đợt 2 (đảm bảo cân bằng TP.HCM & Hà Nội tới 2.400 quán)
+    "bún chả", "bún riêu", "bún cá", "phở cuốn", "bánh xèo",
+    "bít tết", "lẩu thái", "cơm văn phòng", "mì quảng", "nem nướng",
 ]
 
 DISTRICTS_HCM = [
@@ -62,6 +72,17 @@ DISTRICTS_HN = [
     "Gia Lâm", "Đông Anh", "Hoài Đức", "Thanh Trì",
 ]
 
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/131.0.0.0 Safari/537.36"
+)
+
+
+class CaptchaBlockedError(RuntimeError):
+    """Raised when Google Maps presents a CAPTCHA or unusual traffic block."""
+
+
 # ─── LOGGING ────────────────────────────────────────────────────────────────
 def log(msg: str):
     ts   = datetime.now().strftime("%H:%M:%S")
@@ -73,6 +94,7 @@ def log(msg: str):
     except Exception:
         pass
 
+
 # ─── CHECKPOINT ─────────────────────────────────────────────────────────────
 def load_progress() -> dict:
     if PROGRESS_FILE.exists():
@@ -83,12 +105,16 @@ def load_progress() -> dict:
             log(f"⚠️ Lỗi đọc progress file: {e}")
     return {"completed_queries": [], "total_collected": 0}
 
+
 def save_progress(progress: dict):
     try:
-        with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
+        tmp = PROGRESS_FILE.with_suffix(".json.tmp")
+        with open(tmp, "w", encoding="utf-8") as f:
             json.dump(progress, f, ensure_ascii=False, indent=2)
+        tmp.replace(PROGRESS_FILE)
     except Exception as e:
         log(f"⚠️ Lỗi lưu progress: {e}")
+
 
 # ─── CSV / XLSX ──────────────────────────────────────────────────────────────
 FIELDNAMES = [
@@ -98,6 +124,7 @@ FIELDNAMES = [
 ]
 
 pending_csv_rows = []
+
 
 def load_existing_leads() -> tuple[list, set, set]:
     leads, urls, name_addr = [], set(), set()
@@ -131,6 +158,7 @@ def load_existing_leads() -> tuple[list, set, set]:
             log(f"⚠️ Lỗi khi đọc file CSV hiện tại: {e}")
     return leads, urls, name_addr
 
+
 def append_to_csv(rows: list[dict]):
     global pending_csv_rows
     if not rows and not pending_csv_rows:
@@ -156,7 +184,6 @@ def append_to_csv(rows: list[dict]):
                 if not file_exists:
                     writer.writeheader()
                 writer.writerows(to_write)
-            # Thành công
             pending_csv_rows = []
             return
         except PermissionError:
@@ -166,9 +193,9 @@ def append_to_csv(rows: list[dict]):
             log(f"  ⚠️ [LỖI GHI CSV] {e}")
             break
 
-    # Nếu vẫn bị khóa, lưu vào danh sách chờ pending
     pending_csv_rows = to_write
-    log(f"  ⚠️ [TẠM LƯU BỘ ĐỆM] Đang giữ {len(pending_csv_rows)} hàng trong bộ nhớ & JSONL backup. Tiếp tục cào bình thường.")
+    log(f"  ⚠️ [TẠM LƯU BỘ ĐỆM] Đang giữ {len(pending_csv_rows)} hàng trong bộ nhớ & JSONL backup.")
+
 
 def rewrite_csv_full(leads: list[dict]):
     global pending_csv_rows
@@ -188,8 +215,7 @@ def rewrite_csv_full(leads: list[dict]):
             log(f"  ❌ Lỗi ghi file CSV: {e}")
             break
 
-    # Fallback nếu vẫn bị khóa
-    alt_file = OUTPUT_DIR / "fnb_hcm_hn_1500_leads_final.csv"
+    alt_file = OUTPUT_DIR / "fnb_hcm_hn_leads_final.csv"
     try:
         with open(alt_file, "w", encoding="utf-8-sig", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=FIELDNAMES)
@@ -198,6 +224,7 @@ def rewrite_csv_full(leads: list[dict]):
         log(f"⚠️ Đã lưu bản sao vào {alt_file.name}")
     except Exception as e:
         log(f"  ❌ Lỗi lưu file dự phòng: {e}")
+
 
 def save_xlsx(leads: list[dict]):
     df = pd.DataFrame(leads, columns=FIELDNAMES)
@@ -213,23 +240,22 @@ def save_xlsx(leads: list[dict]):
             log(f"  ❌ Lỗi lưu Excel: {e}")
             break
 
-    alt_xlsx = OUTPUT_DIR / "fnb_hcm_hn_1500_leads_final.xlsx"
+    alt_xlsx = OUTPUT_DIR / "fnb_hcm_hn_leads_final.xlsx"
     try:
         df.to_excel(alt_xlsx, index=False, engine="openpyxl")
         log(f"⚠️ Đã lưu bản sao Excel vào {alt_xlsx.name}")
     except Exception as e:
         log(f"  ❌ Lỗi lưu file Excel dự phòng: {e}")
 
+
 # ─── PARSE HELPERS ───────────────────────────────────────────────────────────
 def parse_rating_reviews_from_aria(aria_label: str) -> tuple[float | None, int | None]:
     if not aria_label:
         return None, None
 
-    # Rating: số dạng X,X hoặc X.X
     rating_m = re.search(r"(\d[,\.]\d)", aria_label)
     rating = float(rating_m.group(1).replace(",", ".")) if rating_m else None
 
-    # Reviews: các chữ số liên tiếp
     reviews_m = re.findall(r"(\d[\d.,]*\d|\d)", aria_label)
     reviews = None
     for tok in reviews_m:
@@ -242,6 +268,7 @@ def parse_rating_reviews_from_aria(aria_label: str) -> tuple[float | None, int |
 
     return rating, reviews
 
+
 def parse_rating_reviews_from_text(text: str) -> tuple[float | None, int | None]:
     m = re.search(r"(\d[,\.]\d)\s*\(([0-9][0-9.]*)\)", text)
     if m:
@@ -249,6 +276,7 @@ def parse_rating_reviews_from_text(text: str) -> tuple[float | None, int | None]
         reviews = int(m.group(2).replace(".", "").replace(",", ""))
         return rating, reviews
     return None, None
+
 
 def extract_category_address(text: str, name: str) -> tuple[str, str, str]:
     """Trả về (category, address, phone)"""
@@ -258,7 +286,6 @@ def extract_category_address(text: str, name: str) -> tuple[str, str, str]:
 
     cleaned = re.sub(r"\d[,\.]\d\s*\([0-9.]+\)", "", cleaned)
 
-    # Tìm số điện thoại nếu có
     phone = ""
     phone_m = re.search(r"(?:\+84|0)(?:[ .\-]?\d){8,10}\b", text)
     if phone_m:
@@ -282,6 +309,7 @@ def extract_category_address(text: str, name: str) -> tuple[str, str, str]:
                 break
 
     return category, address, phone
+
 
 def detect_category(name: str, raw_category: str, keyword: str) -> str:
     src = (name + " " + raw_category + " " + keyword).lower()
@@ -308,6 +336,7 @@ def detect_category(name: str, raw_category: str, keyword: str) -> str:
         return "Nhà hàng"
     return "Quán ăn"
 
+
 def extract_district(address: str, district_hint: str, city: str) -> str:
     if not address:
         return district_hint
@@ -333,6 +362,7 @@ def extract_district(address: str, district_hint: str, city: str) -> str:
 
     return district_hint
 
+
 def normalize_url(href: str) -> str:
     if not href:
         return ""
@@ -340,6 +370,18 @@ def normalize_url(href: str) -> str:
     if "/data=" in base:
         base = base.split("/data=")[0]
     return base.strip()
+
+
+def is_captcha_blocked(url: str, body_text: str) -> bool:
+    u = (url or "").lower()
+    b = (body_text or "").lower()
+    return (
+        "sorry/index" in u
+        or "unusual traffic" in b
+        or "lưu lượng truy cập bất thường" in b
+        or "recaptcha" in b
+    )
+
 
 # ─── SCRAPE MỘT TRUY VẤN ────────────────────────────────────────────────────
 async def scrape_query(
@@ -356,16 +398,21 @@ async def scrape_query(
 
     try:
         await page.goto(search_url, wait_until="domcontentloaded", timeout=30000)
-        await asyncio.sleep(random.uniform(2.5, 3.8))
+        await asyncio.sleep(random.uniform(2.0, 3.2))
+
+        body_head = await page.evaluate("() => document.body ? document.body.innerText.slice(0, 1500) : ''")
+        if is_captcha_blocked(page.url, body_head):
+            raise CaptchaBlockedError(f"CAPTCHA detected at query '{query}' ({page.url})")
 
         try:
-            feed = await page.wait_for_selector('[role="feed"]', timeout=12000)
+            feed = await page.wait_for_selector('[role="feed"]', timeout=10000)
         except PlaywrightTimeoutError:
-            log(f"  No feed for: {query}")
             return results
 
         scroll_count = 0
         max_scrolls  = 25
+        prev_art_cnt = 0
+        stagnant     = 0
         while scroll_count < max_scrolls:
             await feed.evaluate("el => el.scrollBy(0, 1200)")
             await asyncio.sleep(random.uniform(SCROLL_DELAY_MIN, SCROLL_DELAY_MAX))
@@ -373,12 +420,24 @@ async def scrape_query(
 
             try:
                 body = await page.evaluate("document.body.innerText")
-                if ("đã xem hết" in body.lower() or
-                    "reached the end" in body.lower() or
-                    "you've reached" in body.lower()):
+                if is_captcha_blocked(page.url, body):
+                    raise CaptchaBlockedError(f"CAPTCHA detected during scroll at '{query}'")
+                low = body.lower()
+                if ("đã xem hết" in low or "reached the end" in low or "you've reached" in low):
                     break
+            except CaptchaBlockedError:
+                raise
             except Exception:
                 pass
+
+            cur_art_cnt = await page.eval_on_selector_all('[role="article"]', "els => els.length")
+            if cur_art_cnt == prev_art_cnt:
+                stagnant += 1
+                if stagnant >= 3:
+                    break
+            else:
+                stagnant = 0
+                prev_art_cnt = cur_art_cnt
 
         articles = await page.query_selector_all('[role="article"]')
 
@@ -396,7 +455,6 @@ async def scrape_query(
 
                 rating, reviews = None, None
 
-                # Cách 1: aria-label SPAN
                 span_aria = await art.query_selector(
                     'span[aria-label*="sao"], span[aria-label*="star"]'
                 )
@@ -404,7 +462,6 @@ async def scrape_query(
                     aria_label = await span_aria.get_attribute("aria-label") or ""
                     rating, reviews = parse_rating_reviews_from_aria(aria_label)
 
-                # Cách 2: Text fallback
                 if rating is None or reviews is None:
                     full_text = await art.text_content() or ""
                     r2, rv2 = parse_rating_reviews_from_text(full_text)
@@ -421,21 +478,17 @@ async def scrape_query(
                 if reviews < MIN_REVIEWS:
                     continue
 
-                # Parse category, address, phone
                 full_text = await art.text_content() or ""
                 raw_cat, address, phone = extract_category_address(full_text, name)
                 phan_loai = detect_category(name, raw_cat, keyword)
                 quan_huyen = extract_district(address, district, city)
 
-                # ── KHỬ TRÙNG LẶP (DEDUPLICATION) ─────────────────────────────
+                # Kiểm tra trùng nhanh trên tập dùng chung (lock cuối cùng sẽ chốt lại)
                 if url and url in existing_urls:
                     continue
-                name_addr_key = (name.lower(), address.lower()[:30])
+                name_addr_key = (name.strip().lower(), address.strip().lower()[:30])
                 if name_addr_key in existing_name_addr:
                     continue
-
-                existing_urls.add(url)
-                existing_name_addr.add(name_addr_key)
 
                 results.append({
                     "stt": 0,
@@ -453,28 +506,52 @@ async def scrape_query(
             except Exception:
                 pass
 
+    except CaptchaBlockedError:
+        raise
     except Exception as e:
         log(f"  Error query '{query}': {e}")
 
     return results
 
+
+async def create_browser_context(browser):
+    return await browser.new_context(
+        viewport={"width": 1366, "height": 768},
+        locale="vi-VN",
+        timezone_id="Asia/Ho_Chi_Minh",
+        user_agent=USER_AGENT,
+    )
+
+
 # ─── MAIN ───────────────────────────────────────────────────────────────────
 async def main():
+    parser = argparse.ArgumentParser(description="Google Maps F&B Lead Scraper")
+    parser.add_argument("--target", type=int, default=DEFAULT_TARGET_TOTAL, help="Tổng số quán mục tiêu")
+    parser.add_argument("--concurrency", type=int, default=DEFAULT_CONCURRENCY, help="Số tab chạy song song")
+    args = parser.parse_args()
+
+    target_total = args.target
+    concurrency  = max(1, args.concurrency)
+
     log("=" * 60)
-    log("SCRAPER F&B GOOGLE MAPS - PRODUCTION RESILIENT")
-    log(f"Target: {TARGET_TOTAL} | Rating: {MIN_RATING}-{MAX_RATING} | Reviews >= {MIN_REVIEWS}")
+    log("SCRAPER F&B GOOGLE MAPS - PRODUCTION RESILIENT (MULTI-TAB)")
+    log(f"Target: {target_total} | Concurrency: {concurrency} | Rating: {MIN_RATING}-{MAX_RATING} | Reviews >= {MIN_REVIEWS}")
     log("=" * 60)
 
     progress = load_progress()
     leads, existing_urls, existing_name_addr = load_existing_leads()
-    log(f"📂 Đã nạp thành công {len(leads)} quán từ file hiện tại")
+    initial_count = len(leads)
+    log(f"📂 Đã nạp thành công {initial_count} quán từ {CSV_FILE.name}")
     cnt_hcm = sum(1 for x in leads if x.get("thanh_pho") == "TP.HCM")
     cnt_hn  = sum(1 for x in leads if x.get("thanh_pho") == "Hà Nội")
     log(f"   Trong đó: TP.HCM = {cnt_hcm} quán | Hà Nội = {cnt_hn} quán")
 
+    if initial_count >= target_total:
+        log(f"✅ Đã đạt mục tiêu ({initial_count} >= {target_total}). Không cần cào thêm.")
+        return
+
     completed_set = set(progress.get("completed_queries", []))
 
-    # Tách truy vấn theo 2 thành phố
     queries_hn = []
     queries_hcm = []
     for kw in KEYWORDS_FB:
@@ -493,6 +570,10 @@ async def main():
 
     log(f"📋 Truy vấn còn lại: Hà Nội = {len(queries_hn)} | TP.HCM = {len(queries_hcm)}")
 
+    state_lock    = asyncio.Lock()
+    captcha_event = asyncio.Event()
+    query_step    = 0
+
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(
             headless=True,
@@ -505,84 +586,101 @@ async def main():
                 "--disable-gpu",
             ],
         )
-        context = await browser.new_context(
-            viewport={"width": 1366, "height": 768},
-            locale="vi-VN",
-            timezone_id="Asia/Ho_Chi_Minh",
-            user_agent=(
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                "AppleWebKit/537.36 (KHTML, like Gecko) "
-                "Chrome/131.0.0.0 Safari/537.36"
-            ),
-        )
-        page = await context.new_page()
 
-        query_step = 0
-        while len(leads) < TARGET_TOTAL and (queries_hn or queries_hcm):
-            # Cân bằng thông minh: ưu tiên thành phố đang có ít quán hơn
-            cnt_hcm = sum(1 for x in leads if x.get("thanh_pho") == "TP.HCM")
-            cnt_hn  = sum(1 for x in leads if x.get("thanh_pho") == "Hà Nội")
+        while len(leads) < target_total and (queries_hn or queries_hcm) and not captcha_event.is_set():
+            context = await create_browser_context(browser)
+            pages = [await context.new_page() for _ in range(concurrency)]
+            batch_dispatched = 0
 
-            if cnt_hn < cnt_hcm and queries_hn:
-                query_tuple = queries_hn.pop(0)
-            elif queries_hcm:
-                query_tuple = queries_hcm.pop(0)
-            elif queries_hn:
-                query_tuple = queries_hn.pop(0)
-            else:
-                break
+            async def worker(worker_id: int, page):
+                nonlocal batch_dispatched, query_step
+                while not captcha_event.is_set():
+                    async with state_lock:
+                        if len(leads) >= target_total or batch_dispatched >= CONTEXT_REFRESH_STEP:
+                            return
+                        cnt_hcm_cur = sum(1 for x in leads if x.get("thanh_pho") == "TP.HCM")
+                        cnt_hn_cur  = sum(1 for x in leads if x.get("thanh_pho") == "Hà Nội")
 
-            q, district, city, keyword = query_tuple
-            query_step += 1
-            remaining = TARGET_TOTAL - len(leads)
-            log(f"\n[Step {query_step}] '{q}' (HCM:{cnt_hcm} | HN:{cnt_hn}) | Còn thiếu: {remaining}")
+                        if cnt_hn_cur < cnt_hcm_cur and queries_hn:
+                            query_tuple = queries_hn.pop(0)
+                        elif cnt_hcm_cur < cnt_hn_cur and queries_hcm:
+                            query_tuple = queries_hcm.pop(0)
+                        elif queries_hcm:
+                            query_tuple = queries_hcm.pop(0)
+                        elif queries_hn:
+                            query_tuple = queries_hn.pop(0)
+                        else:
+                            return
 
-            new_items = await scrape_query(
-                page, q, district, city, keyword,
-                existing_urls, existing_name_addr,
-            )
+                        batch_dispatched += 1
+                        query_step += 1
+                        step_num = query_step
+                        remaining = target_total - len(leads)
 
-            if new_items:
-                start_stt = len(leads) + 1
-                for i, item in enumerate(new_items):
-                    item["stt"] = start_stt + i
-                leads.extend(new_items)
-                append_to_csv(new_items)
-                cnt_hcm_now = sum(1 for x in leads if x.get("thanh_pho") == "TP.HCM")
-                cnt_hn_now  = sum(1 for x in leads if x.get("thanh_pho") == "Hà Nội")
-                log(f"  ✅ +{len(new_items)} mới | Tổng: {len(leads)}/{TARGET_TOTAL} (HCM:{cnt_hcm_now}, HN:{cnt_hn_now})")
-            else:
-                log(f"  ➖ 0 quán thỏa điều kiện lọc")
+                    q, district, city, keyword = query_tuple
+                    log(f"[Step {step_num} | W{worker_id}] '{q}' (HCM:{cnt_hcm_cur} | HN:{cnt_hn_cur}) | Còn thiếu: {remaining}")
 
-            progress["completed_queries"].append(q)
-            progress["total_collected"] = len(leads)
-            save_progress(progress)
+                    try:
+                        candidates = await scrape_query(
+                            page, q, district, city, keyword,
+                            existing_urls, existing_name_addr,
+                        )
+                    except CaptchaBlockedError as ce:
+                        log(f"❌ STATUS=CAPTCHA_BLOCKED: {ce}")
+                        captcha_event.set()
+                        return
 
-            # Thử ghi lại pending nếu có
-            if pending_csv_rows:
-                append_to_csv([])
+                    async with state_lock:
+                        new_items = []
+                        for item in candidates:
+                            url = item["google_maps_url"]
+                            key = (item["ten_quan"].strip().lower(), item["dia_chi"].strip().lower()[:30])
+                            if url and url in existing_urls:
+                                continue
+                            if key in existing_name_addr:
+                                continue
+                            if url:
+                                existing_urls.add(url)
+                            existing_name_addr.add(key)
+                            new_items.append(item)
 
-            # Đổi context định kỳ mỗi 30 queries để giải phóng bộ nhớ
-            if query_step % 30 == 0:
-                log("🔄 Dọn dẹp bộ nhớ browser context định kỳ...")
+                        if new_items:
+                            start_stt = len(leads) + 1
+                            for i, item in enumerate(new_items):
+                                item["stt"] = start_stt + i
+                            leads.extend(new_items)
+                            append_to_csv(new_items)
+                            cnt_hcm_now = sum(1 for x in leads if x.get("thanh_pho") == "TP.HCM")
+                            cnt_hn_now  = sum(1 for x in leads if x.get("thanh_pho") == "Hà Nội")
+                            log(f"  ✅ [Step {step_num}] +{len(new_items)} mới | Tổng: {len(leads)}/{target_total} (HCM:{cnt_hcm_now}, HN:{cnt_hn_now})")
+                        else:
+                            log(f"  ➖ [Step {step_num}] 0 quán mới thỏa điều kiện")
+
+                        if q not in completed_set:
+                            completed_set.add(q)
+                            progress["completed_queries"].append(q)
+                        progress["total_collected"] = len(leads)
+                        save_progress(progress)
+
+                        if pending_csv_rows:
+                            append_to_csv([])
+
+                    await asyncio.sleep(random.uniform(QUERY_DELAY_MIN, QUERY_DELAY_MAX))
+
+            await asyncio.gather(*(worker(i + 1, p) for i, p in enumerate(pages)))
+
+            for p in pages:
                 try:
-                    await page.close()
-                    await context.close()
-                    context = await browser.new_context(
-                        viewport={"width": 1366, "height": 768},
-                        locale="vi-VN",
-                        timezone_id="Asia/Ho_Chi_Minh",
-                        user_agent=(
-                            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                            "AppleWebKit/537.36 (KHTML, like Gecko) "
-                            "Chrome/131.0.0.0 Safari/537.36"
-                        ),
-                    )
-                    page = await context.new_page()
-                except Exception as e:
-                    log(f"  Lỗi làm mới browser context: {e}")
+                    await p.close()
+                except Exception:
+                    pass
+            try:
+                await context.close()
+            except Exception:
+                pass
 
-            await asyncio.sleep(random.uniform(QUERY_DELAY_MIN, QUERY_DELAY_MAX))
+            if len(leads) < target_total and (queries_hn or queries_hcm) and not captcha_event.is_set():
+                log("🔄 Dọn dẹp bộ nhớ browser context định kỳ...")
 
         await browser.close()
 
@@ -593,16 +691,13 @@ async def main():
 
     if not leads:
         log("❌ Không có dữ liệu để xử lý!")
-        return
+        sys.exit(1)
 
-    # Nếu nhiều hơn 1500, lấy đúng 1500 dòng đầu tiên hoặc giữ tất cả
-    final_leads = leads[:TARGET_TOTAL] if len(leads) >= TARGET_TOTAL else leads
-
-    # Đánh lại STT chuẩn từ 1 đến N
+    # Giữ nguyên tuyệt đối các dòng cũ (0..initial_count-1) và cắt phần mới nếu vượt target_total
+    final_leads = leads[:target_total] if len(leads) >= target_total else leads
     for i, row in enumerate(final_leads, 1):
         row["stt"] = i
 
-    # Ghi toàn bộ dữ liệu ra CSV và XLSX
     rewrite_csv_full(final_leads)
     save_xlsx(final_leads)
 
@@ -628,10 +723,16 @@ async def main():
     log(f"  🏙️ TP. Hồ Chí Minh               : {cnt_hcm} quán")
     log(f"  🏛️ Hà Nội                        : {cnt_hn} quán")
 
-    if total >= TARGET_TOTAL and len(valid_rating) == total and len(valid_rev) == total and len(dup_urls) == 0:
-        log("\n🎉 HOÀN TẤT XUẤT SẮC! TOÀN BỘ 1.500 QUÁN ĐỀU ĐẠT CHUẨN.")
+    if captcha_event.is_set():
+        log("❌ Dừng sớm do gặp CAPTCHA.")
+        sys.exit(2)
+
+    if total >= target_total and len(valid_rating) == total and len(valid_rev) == total and len(dup_urls) == 0:
+        log(f"\n🎉 HOÀN TẤT XUẤT SẮC! TOÀN BỘ {total:,} QUÁN ĐỀU ĐẠT CHUẨN.")
     else:
-        log("\n⚠️ CẦN KIỂM TRA THÊM THEO LOG TRÊN.")
+        log("\n⚠️ CẦN KIỂM TRA THÊM THEO LOG TRÊN (chưa đủ mục tiêu hoặc có lỗi).")
+        if total < target_total:
+            sys.exit(3)
 
     log(f"\n📁 File CSV : {CSV_FILE}")
     log(f"📁 File XLSX: {XLSX_FILE}")

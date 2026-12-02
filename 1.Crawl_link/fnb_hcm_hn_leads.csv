@@ -1499,3 +1499,903 @@
 1498,TheRustCoffee,TP.HCM,Quận 5,Quán café,4.0,413,02-03 Đường D9Đang mở cửa,,https://www.google.com/maps/place/TheRustCoffee
 1499,Trung tâm cung ứng dịch vụ công phường An Đông,TP.HCM,Quận 5,Quán café,4.2,1842,105 Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Trung+t%C3%A2m+cung+%E1%BB%A9ng+d%E1%BB%8Bch+v%E1%BB%A5+c%C3%B4ng+ph%C6%B0%E1%BB%9Dng+An+%C4%90%C3%B4ng
 1500,Highlands Coffee Bàu Cát,TP.HCM,Quận 5,Quán café,4.2,1857,1-3-5 Đ. Bàu CátĐang mở cửa,,https://www.google.com/maps/place/Highlands+Coffee+B%C3%A0u+C%C3%A1t
+1501,Quán Bánh Cuốn Nóng Hà,Hà Nội,Hoài Đức,Tiệm bánh,4.1,577,8 Đ. Bùi Văn ThêmĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A1nh+Cu%E1%BB%91n+N%C3%B3ng+H%C3%A0
+1502,Mỳ Cay Sasin 7 Cấp Độ,Hà Nội,Thanh Xuân,Quán phở/bún,3.3,642,Đ. Nguyễn Ngọc Vũ/219 P.Trung HòaĐang mở cửa,+84967362396,https://www.google.com/maps/place/M%E1%BB%B3+Cay+Sasin+7+C%E1%BA%A5p+%C4%90%E1%BB%99
+1503,Mì cay Seoul,Hà Nội,Thanh Xuân,Quán phở/bún,3.0,1030,91 Trần Đại NghĩaQuán ăn bình dân phục vụ sushi và mì ramenĐang mở cửa,+84972868470,https://www.google.com/maps/place/M%C3%AC+cay+Seoul
+1504,Mì Cay SaSim,Hà Nội,Thanh Xuân,Quán phở/bún,3.5,729,75 P. Phạm Tuấn TàiĐang mở cửa,+84967147122,https://www.google.com/maps/place/M%C3%AC+Cay+SaSim
+1505,Quán Quen Mỳ Chua Cay,Hà Nội,Thanh Xuân,Quán phở/bún,4.4,421,"P113 Kí túc xá, 5A Ng. 167 P. Tây SơnĐang mở cửa",+84906167991,https://www.google.com/maps/place/Qu%C3%A1n+Quen+M%E1%BB%B3+Chua+Cay
+1506,Mì Cay SEOUL Trần Quốc Hoàn,Hà Nội,Thanh Xuân,Quán phở/bún,3.8,450,37 P. Trần Quốc HoànĐang mở cửa,+84936397983,https://www.google.com/maps/place/M%C3%AC+Cay+SEOUL+Tr%E1%BA%A7n+Qu%E1%BB%91c+Ho%C3%A0n
+1507,Quán Ốc 28,Hà Nội,Thanh Xuân,Quán ăn,4.2,447,"Hồ, Số 28, mặt hồ hạ đìnhĐang mở cửa",,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+28
+1508,BUFFET 123K NUONG NGON-SONG HANH,TP.HCM,Quận 12,Quán nướng/BBQ,4.2,717,45/2R Đ. Song HànhĐang mở cửa,,https://www.google.com/maps/place/BUFFET+123K+NUONG+NGON-SONG+HANH
+1509,Buffet Poseidon Gò Vấp,TP.HCM,Quận 12,Buffet,4.4,2097,"TTTM Vincom Plaza, 12 Đ. Phan Văn TrịSắp mở cửa",,https://www.google.com/maps/place/Buffet+Poseidon+G%C3%B2+V%E1%BA%A5p
+1510,D'Maris Cộng Hòa,TP.HCM,Quận 12,Buffet,4.4,3259,"Tòa nhà PICO PLAZA, 20 Cộng HòaĐang mở cửa",,https://www.google.com/maps/place/D%27Maris+C%E1%BB%99ng+H%C3%B2a
+1511,BUFFET BIỂN XANH,TP.HCM,Quận 12,Buffet,3.9,475,435 Đ. Thống NhấtĐang mở cửa,,https://www.google.com/maps/place/BUFFET+BI%E1%BB%82N+XANH
+1512,Buffet Lẩu Nướng Tèo Tí Tủn,TP.HCM,Quận 12,Quán lẩu,3.7,488,108 Đ. Song HànhĐang mở cửa,,https://www.google.com/maps/place/Buffet+L%E1%BA%A9u+N%C6%B0%E1%BB%9Bng+T%C3%A8o+T%C3%AD+T%E1%BB%A7n
+1513,Quán Cô Hồng - Phú Nhuận,TP.HCM,Tân Bình,Quán phở/bún,4.2,629,44 Trương Quốc DungĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+C%C3%B4+H%E1%BB%93ng+-+Ph%C3%BA+Nhu%E1%BA%ADn
+1514,Bún Riêu Cô Phương,TP.HCM,Tân Bình,Quán phở/bún,4.3,402,72 Ngô Thị Thu MinhĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+Ri%C3%AAu+C%C3%B4+Ph%C6%B0%C6%A1ng
+1515,Bún Bò Huế Hạnh,TP.HCM,Tân Bình,Quán phở/bún,4.1,890,135 Bành Văn TrânĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+H%E1%BA%A1nh
+1516,Bún chả Hà Nội Xuân Tứ,TP.HCM,Tân Bình,Quán phở/bún,4.0,1097,26A2 Bùi Thị XuânĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+Xu%C3%A2n+T%E1%BB%A9
+1517,Quán Bún Mọc Sườn,TP.HCM,Tân Bình,Quán phở/bún,4.1,304,308/13 Đ. Hoàng Văn ThụĐã đóng cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%BAn+M%E1%BB%8Dc+S%C6%B0%E1%BB%9Dn
+1518,Popeyes Thảo Điền,TP.HCM,Quận 2,Nhà hàng,4.2,1519,20 Thảo ĐiềnĐang mở cửa,,https://www.google.com/maps/place/Popeyes+Th%E1%BA%A3o+%C4%90i%E1%BB%81n
+1519,Jollibee Nguyễn Duy Trinh,TP.HCM,Quận 2,Nhà hàng,4.4,1295,503A Nguyễn Duy TrinhĐang mở cửa,,https://www.google.com/maps/place/Jollibee+Nguy%E1%BB%85n+Duy+Trinh
+1520,Gà rán Popeyes,TP.HCM,Quận 2,Nhà hàng,4.2,2490,67 Hẻm 69 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/G%C3%A0+r%C3%A1n+Popeyes
+1521,Texas Chicken Vincom Thảo Điền,TP.HCM,Quận 2,Nhà hàng,4.3,662,161 Võ Nguyên GiápĐang mở cửa,,https://www.google.com/maps/place/Texas+Chicken+Vincom+Th%E1%BA%A3o+%C4%90i%E1%BB%81n
+1522,Chivago Chicken - Gà rán Hàn Quốc & Bia,TP.HCM,Quận 2,Quán nhậu/Bar,4.1,1265,161 Nguyễn Thái HọcĐang mở cửa,,https://www.google.com/maps/place/Chivago+Chicken+-+G%C3%A0+r%C3%A1n+H%C3%A0n+Qu%E1%BB%91c+%26+Bia
+1523,Lotteria Mega Market An Phú,TP.HCM,Quận 2,Nhà hàng,4.2,784,Đóng cửa vào 21:30,,https://www.google.com/maps/place/Lotteria+Mega+Market+An+Ph%C3%BA
+1524,Sushidokoro Yutaka Restaurant,Hà Nội,Tây Hồ,Nhà hàng,4.3,575,95 Đ. Xuân DiệuĐang mở cửa,,https://www.google.com/maps/place/Sushidokoro+Yutaka+Restaurant
+1525,Tổ hợp Công viên 76,Hà Nội,Tây Hồ,Nhà hàng,4.3,447,36 76 Phố An DươngĐang mở cửa,,https://www.google.com/maps/place/T%E1%BB%95+h%E1%BB%A3p+C%C3%B4ng+vi%C3%AAn+76
+1526,CƠM TẤM TƯ MẬP - 241 THỤY KHUÊ,Hà Nội,Tây Hồ,Cơm niêu/Quán cơm,4.0,682,241 Đ. Thụy KhuêSắp mở cửa,,https://www.google.com/maps/place/C%C6%A0M+T%E1%BA%A4M+T%C6%AF+M%E1%BA%ACP+-+241+TH%E1%BB%A4Y+KHU%C3%8A
+1527,Nhất Cháo Quán,Hà Nội,Thanh Xuân,Nhà hàng,4.1,1113,18 P. Nguyễn Thị ĐịnhĐang mở cửa,,https://www.google.com/maps/place/Nh%E1%BA%A5t+Ch%C3%A1o+Qu%C3%A1n
+1528,Cháo 37 Trần Nhân Tông,Hà Nội,Thanh Xuân,Nhà hàng,4.1,833,P. Trần Nhân Tông/37 P. Bùi Thị XuânĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+37+Tr%E1%BA%A7n+Nh%C3%A2n+T%C3%B4ng
+1529,Cháo Trai Bà Trọng Nghĩa Tân,Hà Nội,Thanh Xuân,Nhà hàng,4.1,462,106A16 P. Nghĩa TânĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+Trai+B%C3%A0+Tr%E1%BB%8Dng+Ngh%C4%A9a+T%C3%A2n
+1530,Bún đậu Gốc Đa,Hà Nội,Hoàn Kiếm,Quán phở/bún,4.4,437,4 Ng. GạchĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+G%E1%BB%91c+%C4%90a
+1531,Chống Thấm Tại Quận Thanh Xuân,Hà Nội,Hoàn Kiếm,Quán phở/bún,4.0,1199,275 Nguyễn TrãiĐang mở cửa,,https://www.google.com/maps/place/Ch%E1%BB%91ng+Th%E1%BA%A5m+T%E1%BA%A1i+Qu%E1%BA%ADn+Thanh+Xu%C3%A2n
+1532,Bún Đậu Phố - Cốm Vòng,Hà Nội,Hoàn Kiếm,Quán phở/bún,3.6,300,"Số 73 Cốm Vòng, P. Dịch Vọng HậuĐang mở cửa",,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+Ph%E1%BB%91+-+C%E1%BB%91m+V%C3%B2ng
+1533,Bún Ốc Thúy,Hà Nội,Hoàn Kiếm,Quán phở/bún,4.3,304,11 Ng. Đồng XuânSắp đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+%E1%BB%90c+Th%C3%BAy
+1534,SAWASDEE - QUÁN NGON THÁI,Hà Nội,Đống Đa,Nhà hàng,4.2,571,56 Ng. 52 Đ. Tô Ngọc VânĐang mở cửa,,https://www.google.com/maps/place/SAWASDEE+-+QU%C3%81N+NGON+TH%C3%81I
+1535,Nhà Hàng Gusto Thái,Hà Nội,Đống Đa,Nhà hàng,4.3,534,9 P. Phan Chu TrinhĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Gusto+Th%C3%A1i
+1536,Mani Thai,Hà Nội,Đống Đa,Nhà hàng,4.4,430,16 P. Nguyễn Đình ChiểuSắp mở cửa,,https://www.google.com/maps/place/Mani+Thai
+1537,Quán Lẩu Thái Tomyum,Hà Nội,Đống Đa,Quán lẩu,4.0,300,38A Trần PhúĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+L%E1%BA%A9u+Th%C3%A1i+Tomyum
+1538,Chang - Modern Thai Cuisine Nguyễn Thị Định - Hà Nội,Hà Nội,Đống Đa,Nhà hàng,4.3,483,"Lô NV-B27, P. Nguyễn Thị ĐịnhĐang mở cửa",,https://www.google.com/maps/place/Chang+-+Modern+Thai+Cuisine+Nguy%E1%BB%85n+Th%E1%BB%8B+%C4%90%E1%BB%8Bnh+-+H%C3%A0+N%E1%BB%99i
+1539,McDonald's Thái Hà,Hà Nội,Đống Đa,Nhà hàng,4.2,973,1 P. Thái HàChuỗi bán bánh mì kẹp thịt và khoai tây chiênĐang mở cửa,,https://www.google.com/maps/place/McDonald%27s+Th%C3%A1i+H%C3%A0
+1540,Khun Thai - Nhà hàng Thái,Hà Nội,Đống Đa,Nhà hàng,4.1,435,Đóng cửa vào 22:00,,https://www.google.com/maps/place/Khun+Thai+-+Nh%C3%A0+h%C3%A0ng+Th%C3%A1i
+1541,Mỳ vằn thắn Thành Vy,Hà Nội,Hoàng Mai,Quán phở/bún,4.2,316,157a Trương ĐịnhĐang mở cửa,,https://www.google.com/maps/place/M%E1%BB%B3+v%E1%BA%B1n+th%E1%BA%AFn+Th%C3%A0nh+Vy
+1542,Nhà hàng Bếp Sạch,Hà Nội,Hoàng Mai,Nhà hàng,4.1,408,83 Ngõ 383 Tam TrinhĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+B%E1%BA%BFp+S%E1%BA%A1ch
+1543,Bún Chả Que Tre Bình Chung,Hà Nội,Hoàng Mai,Quán phở/bún,4.3,390,299 P. Bạch MaiĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+Que+Tre+B%C3%ACnh+Chung
+1544,Chợ Đại Từ,Hà Nội,Hoàng Mai,Quán ăn,4.1,687,Đóng cửa vào 21:00,,https://www.google.com/maps/place/Ch%E1%BB%A3+%C4%90%E1%BA%A1i+T%E1%BB%AB
+1545,Bến xe Giáp Bát,Hà Nội,Hoàng Mai,Quán ăn,4.1,3267,,,https://www.google.com/maps/place/B%E1%BA%BFn+xe+Gi%C3%A1p+B%C3%A1t
+1546,Mì Cay Naga Thủ Đức,TP.HCM,TP Thủ Đức,Quán phở/bún,4.0,1184,2 Hàn ThuyênĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Naga+Th%E1%BB%A7+%C4%90%E1%BB%A9c
+1547,Mì Cay SEOUL Đặng Văn Bi,TP.HCM,TP Thủ Đức,Quán phở/bún,4.2,507,185 Đặng Văn BiĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+SEOUL+%C4%90%E1%BA%B7ng+V%C4%83n+Bi
+1548,Mì cay Seoul Hiệp Bình,TP.HCM,TP Thủ Đức,Quán phở/bún,3.0,682,111 Đ. Hiệp BìnhĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+cay+Seoul+Hi%E1%BB%87p+B%C3%ACnh
+1549,MÌ CAY CHINNO,TP.HCM,TP Thủ Đức,Quán phở/bún,3.6,1071,101 Đ. Hoàng Diệu 2Đang mở cửa,,https://www.google.com/maps/place/M%C3%8C+CAY+CHINNO
+1550,Mì Cay Koreno,TP.HCM,TP Thủ Đức,Quán phở/bún,3.8,892,105 Đ. Hoàng Diệu 2Đang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Koreno
+1551,Mì Cay Seoul Dĩ An,TP.HCM,TP Thủ Đức,Quán phở/bún,4.0,902,96 Nguyễn An NinhĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+D%C4%A9+An
+1552,Mì Cay SEOUL Lê Văn Việt CN2,TP.HCM,TP Thủ Đức,Quán phở/bún,3.3,458,142 Đ. Lê Văn ViệtĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+SEOUL+L%C3%AA+V%C4%83n+Vi%E1%BB%87t+CN2
+1553,Mì Cay Seoul Đỗ Xuân Hợp,TP.HCM,TP Thủ Đức,Quán phở/bún,3.6,502,321 Đ. Đỗ Xuân HợpĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+%C4%90%E1%BB%97+Xu%C3%A2n+H%E1%BB%A3p
+1554,Trà Sữa APA,TP.HCM,Thủ Đức,Trà sữa,3.8,305,12 Tô Vĩnh DiệnĐang mở cửa,+842837221736,https://www.google.com/maps/place/Tr%C3%A0+S%E1%BB%AFa+APA
+1555,Cà Phê Mẹ Ơi - 19 Hồng Đức Bình Thọ Thủ Đức,TP.HCM,Thủ Đức,Quán café,4.4,436,19 Hồng ĐứcĐang mở cửa,+84903103575,https://www.google.com/maps/place/C%C3%A0+Ph%C3%AA+M%E1%BA%B9+%C6%A0i+-+19+H%E1%BB%93ng+%C4%90%E1%BB%A9c+B%C3%ACnh+Th%E1%BB%8D+Th%E1%BB%A7+%C4%90%E1%BB%A9c
+1556,Bánh Cuốn Quảng Châu - A Bảo,Hà Nội,Ba Đình,Tiệm bánh,3.9,307,36 P. Phan Kế BínhĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+Cu%E1%BB%91n+Qu%E1%BA%A3ng+Ch%C3%A2u+-+A+B%E1%BA%A3o
+1557,Bánh Cuốn Gia Truyền Thanh Vân,Hà Nội,Ba Đình,Tiệm bánh,4.3,819,14 P P. Hàng GàĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+Cu%E1%BB%91n+Gia+Truy%E1%BB%81n+Thanh+V%C3%A2n
+1558,Phở Nguyên,TP.HCM,Tân Bình,Quán phở/bún,4.1,318,163 Ngô Thị Thu MinhMở cả ngày,,https://www.google.com/maps/place/Ph%E1%BB%9F+Nguy%C3%AAn
+1559,Quán Đường phố,TP.HCM,Tân Bình,Quán phở/bún,4.1,524,1191 Hoàng SaĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%C4%90%C6%B0%E1%BB%9Dng+ph%E1%BB%91
+1560,Bún đậu A Chảnh,TP.HCM,Quận 10,Quán phở/bún,4.0,1721,175 Đ. Thành TháiĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+A+Ch%E1%BA%A3nh
+1561,Bún Đậu Mắm Tôm Cô Ba Anh,TP.HCM,Quận 10,Quán phở/bún,4.2,409,Đ. GS16Đang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BA%AFm+T%C3%B4m+C%C3%B4+Ba+Anh
+1562,Bún Đậu Mắm Tôm Chí Phèo,TP.HCM,Quận 10,Quán phở/bún,3.8,418,37 Nguyễn An NinhĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BA%AFm+T%C3%B4m+Ch%C3%AD+Ph%C3%A8o
+1563,Bún Đậu Tỵ,TP.HCM,Quận 10,Quán phở/bún,3.7,323,65 Đường Số 11Đang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+T%E1%BB%B5
+1564,Bún đậu mắm tôm Tiến Hải,TP.HCM,Quận 10,Quán phở/bún,4.1,2886,409 Nguyễn Tri PhươngĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+Ti%E1%BA%BFn+H%E1%BA%A3i
+1565,Nhà Hàng Cafe Cổ Gia Quý,TP.HCM,Nhà Bè,Quán café,4.2,639,850 Nguyễn Văn TạoĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Cafe+C%E1%BB%95+Gia+Qu%C3%BD
+1566,Bonchon Vietnam - Saigon South,TP.HCM,Nhà Bè,Nhà hàng,4.3,416,Đóng cửa vào 22:00,,https://www.google.com/maps/place/Bonchon+Vietnam+-+Saigon+South
+1567,Quán Ốc Người Anh Em,TP.HCM,Nhà Bè,Nhà hàng,3.8,323,840 Đường Lê Văn LươngĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Ng%C6%B0%E1%BB%9Di+Anh+Em
+1568,iSushi Triệu Việt Vương,Hà Nội,Hai Bà Trưng,Buffet,4.2,1103,158 P. Triệu Việt VươngĐang mở cửa,,https://www.google.com/maps/place/iSushi+Tri%E1%BB%87u+Vi%E1%BB%87t+V%C6%B0%C6%A1ng
+1569,Góc Hà Nội Quán,Hà Nội,Cầu Giấy,Nhà hàng,3.9,2535,259 P. Tô HiệuĐang mở cửa,,https://www.google.com/maps/place/G%C3%B3c+H%C3%A0+N%E1%BB%99i+Qu%C3%A1n
+1570,Nét Huế - Nguyễn Văn Huyên,Hà Nội,Cầu Giấy,Nhà hàng,4.0,622,Đóng cửa vào 22:00,,https://www.google.com/maps/place/N%C3%A9t+Hu%E1%BA%BF+-+Nguy%E1%BB%85n+V%C4%83n+Huy%C3%AAn
+1571,Bánh Mì Chảo Cột Điện Quán Nghĩa Tân,Hà Nội,Cầu Giấy,Tiệm bánh,4.0,685,"khu tập thể C3, P. Nghĩa TânĐang mở cửa",,https://www.google.com/maps/place/B%C3%A1nh+M%C3%AC+Ch%E1%BA%A3o+C%E1%BB%99t+%C4%90i%E1%BB%87n+Qu%C3%A1n+Ngh%C4%A9a+T%C3%A2n
+1572,Bò Né Lệ Hồng,Hà Nội,Đông Anh,Nhà hàng,4.1,716,489/29/20 Huỳnh Văn BánhĐang mở cửa,,https://www.google.com/maps/place/Bo%CC%80+Ne%CC%81+L%C3%AA%CC%A3+H%C3%B4%CC%80ng
+1573,Bún bò Huế O Xuân,Hà Nội,Tây Hồ,Quán phở/bún,4.0,1103,5d P. Quang TrungĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+b%C3%B2+Hu%E1%BA%BF+O+Xu%C3%A2n
+1574,Quán Bún bò Giò heo Anh Cường,Hà Nội,Tây Hồ,Quán phở/bún,4.1,463,74 P. Võ Thị SáuĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%BAn+b%C3%B2+Gi%C3%B2+heo+Anh+C%C6%B0%E1%BB%9Dng
+1575,Chợ Xuân La,Hà Nội,Tây Hồ,Quán phở/bún,4.0,446,Ng. 28 Đ. Xuân LaĐang mở cửa,,https://www.google.com/maps/place/Ch%E1%BB%A3+Xu%C3%A2n+La
+1576,Nhà Hàng Anh Hòa 1,Hà Nội,Tây Hồ,Quán phở/bún,4.1,1112,429 Đ. Âu CơĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Anh+H%C3%B2a+1
+1577,Kaana Coffee,Hà Nội,Hà Đông,Quán café,4.4,398,XQHR+6MRĐang mở cửa,,https://www.google.com/maps/place/Kaana+Coffee
+1578,Cafe Cúc Cu Quán,Hà Nội,Hà Đông,Quán café,4.4,533,B4 BT1Đang mở cửa,,https://www.google.com/maps/place/Cafe+C%C3%BAc+Cu+Qu%C3%A1n
+1579,Highlands Coffee FiviMart Ha Dong,Hà Nội,Hà Đông,Quán café,3.9,398,Đ. Quang Trung/8 P. Nguyễn TrãiĐang mở cửa,,https://www.google.com/maps/place/Highlands+Coffee+FiviMart+Ha+Dong
+1580,Xanh Cafe,Hà Nội,Hà Đông,Quán café,4.1,1158,Đóng cửa vào 23:00,,https://www.google.com/maps/place/Xanh+Cafe
+1581,Nhà Gỗ,Hà Nội,Hà Đông,Quán café,4.2,1009,18 BT1BĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+G%E1%BB%97
+1582,E’mu Café,Hà Nội,Hà Đông,Quán café,4.1,533,"BT L15-L20, KĐTĐang mở cửa",,https://www.google.com/maps/place/E%E2%80%99mu+Caf%C3%A9
+1583,Highlands Coffee Mường Thanh Xa La,Hà Nội,Hà Đông,Quán café,4.1,866,Đóng cửa vào 23:00,,https://www.google.com/maps/place/Highlands+Coffee+M%C6%B0%E1%BB%9Dng+Thanh+Xa+La
+1584,Highlands Coffee BT5 Van Quan,Hà Nội,Hà Đông,Quán café,4.2,642,BT5Đang mở cửa,,https://www.google.com/maps/place/Highlands+Coffee+BT5+Van+Quan
+1585,Quán Mì Vịt Tiềm,TP.HCM,Hóc Môn,Tiệm bánh,3.8,326,34/12 Lê Thị HàĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+M%C3%AC+V%E1%BB%8Bt+Ti%E1%BB%81m
+1586,Go,TP.HCM,Hóc Môn,Tiệm bánh,4.2,10649,"VQQG+Q89 siêu thị Go dĩ an, QL1KĐang mở cửa",,https://www.google.com/maps/place/Go
+1587,Chợ Hóc Môn,TP.HCM,Hóc Môn,Tiệm bánh,4.2,5807,,,https://www.google.com/maps/place/Ch%E1%BB%A3+H%C3%B3c+M%C3%B4n
+1588,Tiệm bánh mì Những Chàng Trai Tô Ký,TP.HCM,Hóc Môn,Tiệm bánh,3.6,850,12/3 Tô KýĐang mở cửa,,https://www.google.com/maps/place/Ti%E1%BB%87m+b%C3%A1nh+m%C3%AC+Nh%E1%BB%AFng+Ch%C3%A0ng+Trai+T%C3%B4+K%C3%BD
+1589,Kichi-Kichi Vincom Ocean Park,Hà Nội,Gia Lâm,Buffet,4.4,394,Đóng cửa vào 22:00  Đặt bàn,,https://www.google.com/maps/place/Kichi-Kichi+Vincom+Ocean+Park
+1590,Dookki Buffet Tokpokki,Hà Nội,Gia Lâm,Buffet,4.4,2029,Đóng cửa vào 22:00,,https://www.google.com/maps/place/Dookki+Buffet+Tokpokki
+1591,Hàng Dương Quán,TP.HCM,Quận 12,Nhà hàng,4.2,2946,132 Đường số 65Đang mở cửa,,https://www.google.com/maps/place/H%C3%A0ng+D%C6%B0%C6%A1ng+Qu%C3%A1n
+1592,Hanuri - Quán ăn Hàn Quốc - Nguyễn Đình Chiểu,TP.HCM,Quận 12,Nhà hàng,4.2,3329,284A Đường Nguyễn Đình ChiểuNhà hàng thức ăn nhanh nhộn nhịp kiểu Hàn QuốcĐang mở cửa,,https://www.google.com/maps/place/Hanuri+-+Qu%C3%A1n+%C4%83n+H%C3%A0n+Qu%E1%BB%91c+-+Nguy%E1%BB%85n+%C4%90%C3%ACnh+Chi%E1%BB%83u
+1593,Kimbap Hoàng Tử - Bùi Thị Xuân,TP.HCM,Quận 12,Nhà hàng,4.4,810,229/39 Bùi Thị XuânĐang mở cửa,,https://www.google.com/maps/place/Kimbap+Ho%C3%A0ng+T%E1%BB%AD+-+B%C3%B9i+Th%E1%BB%8B+Xu%C3%A2n
+1594,Bún Đậu Ngõ Nhỏ Phố Nhỏ,TP.HCM,Quận 6,Quán phở/bún,4.0,671,158 PasteurĐang mở cửa,+84904128585,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+Ng%C3%B5+Nh%E1%BB%8F+Ph%E1%BB%91+Nh%E1%BB%8F
+1595,Bún Đậu Mắm Tôm - VUA ĐẬU & BÚN ĐẬU NHÀ VUA - 90 Nguyễn Gia Trí,TP.HCM,Quận 6,Quán phở/bún,4.4,1986,90 Nguyễn Gia TríĐang mở cửa,+84868611245,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BA%AFm+T%C3%B4m+-+VUA+%C4%90%E1%BA%ACU+%26+B%C3%9AN+%C4%90%E1%BA%ACU+NH%C3%80+VUA+-+90+Nguy%E1%BB%85n+Gia+Tr%C3%AD
+1596,Bún Đậu A Vừng,TP.HCM,Quận 6,Quán phở/bún,4.0,886,6A-B Đ. Lương Hữu KhánhĐang mở cửa,+842839251939,https://www.google.com/maps/place/Bu%CC%81n+%C4%90%C3%A2%CC%A3u+A+V%C6%B0%CC%80ng
+1597,Hẻm Đậu- Bún Đậu Mắm Tôm,TP.HCM,Quận 6,Quán phở/bún,3.8,991,140e Lý Chính ThắngĐang mở cửa,+84903067175,https://www.google.com/maps/place/H%E1%BA%BBm+%C4%90%E1%BA%ADu-+B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BA%AFm+T%C3%B4m
+1598,Bún Đậu Mắm Tôm - Ăn là nghiền,TP.HCM,Quận 6,Quán phở/bún,3.4,419,27 Hẻm Cư Xá Phú LâmĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BA%AFm+T%C3%B4m+-+%C4%82n+l%C3%A0+nghi%E1%BB%81n
+1599,Bún đậu mắm tôm chí phèo - cn1,TP.HCM,Quận 6,Quán phở/bún,3.9,935,149 Nguyễn Gia TríĐang mở cửa,+84945124823,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+ch%C3%AD+ph%C3%A8o+-+cn1
+1600,Đậu Homemade - Bún đậu mắm tôm,TP.HCM,Quận 6,Quán phở/bún,4.2,2789,6 Hồng HàĐang mở cửa,+84938088284,https://www.google.com/maps/place/%C4%90%E1%BA%ADu+Homemade+-+B%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m
+1601,Bún Đậu Mắm Tôm - Làng Vòng,TP.HCM,Quận 6,Quán phở/bún,4.3,977,236 Phan Huy ÍchĐang mở cửa,+84903991422,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BA%AFm+T%C3%B4m+-+L%C3%A0ng+V%C3%B2ng
+1602,Bún đậu mắm tôm Mạc Văn Khoa,TP.HCM,Quận 6,Quán phở/bún,4.0,1296,76 QL13Đang mở cửa,+84859342222,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+M%E1%BA%A1c+V%C4%83n+Khoa
+1603,Gánh Đậu,TP.HCM,Quận 6,Quán phở/bún,4.0,779,119B Đ. Nguyễn Văn QuáĐang mở cửa,+842866833331,https://www.google.com/maps/place/G%C3%A1nh+%C4%90%E1%BA%ADu
+1604,A Đậu Quán - Bún đậu mắm tôm,TP.HCM,Quận 6,Quán phở/bún,4.1,580,554 Nguyễn Thị ĐịnhĐang mở cửa,+84983214691,https://www.google.com/maps/place/A+%C4%90%E1%BA%ADu+Qu%C3%A1n+-+B%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m
+1605,Bún Đậu A Chảnh,TP.HCM,Quận 6,Quán phở/bún,4.2,521,DD34 Bạch MãĐang mở cửa,+84902369737,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+A+Ch%E1%BA%A3nh
+1606,Đệ Nhất Mì Kéo CN 2,TP.HCM,Quận 6,Quán phở/bún,4.0,422,220-224 Đường GS1Đang mở cửa,+84878613939,https://www.google.com/maps/place/%C4%90%E1%BB%87+Nh%E1%BA%A5t+M%C3%AC+K%C3%A9o+CN+2
+1607,Bún Đậu Cầu Gỗ,TP.HCM,Quận 6,Quán phở/bún,3.5,1224,444 Phan Xích LongĐang mở cửa,+84908335778,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+C%E1%BA%A7u+G%E1%BB%97
+1608,MÁ HEO NGỌC YẾN,TP.HCM,Quận 6,Quán phở/bún,4.2,855,51 Đ. số 10Đang mở cửa,+84967967177,https://www.google.com/maps/place/M%C3%81+HEO+NG%E1%BB%8CC+Y%E1%BA%BEN
+1609,Bún Đậu Cô Khàn,TP.HCM,Quận 6,Quán phở/bún,3.6,1221,+84 28 3837 7309Đường đi,+842838377309,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+C%C3%B4+Kh%C3%A0n
+1610,Nhà Hàng Chay Đóa Sen Vàng Trần Hưng Đạo,TP.HCM,Tân Bình,Nhà hàng,4.1,776,5 Đ. Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Chay+%C4%90%C3%B3a+Sen+V%C3%A0ng+Tr%E1%BA%A7n+H%C6%B0ng+%C4%90%E1%BA%A1o
+1611,"Thiền Tâm Sài Gòn - Nhà Hàng Chay, Trà Đạo",TP.HCM,Tân Bình,Nhà hàng,4.3,425,75 Đường số 7Đang mở cửa,,"https://www.google.com/maps/place/Thi%E1%BB%81n+T%C3%A2m+S%C3%A0i+G%C3%B2n+-+Nh%C3%A0+H%C3%A0ng+Chay,+Tr%C3%A0+%C4%90%E1%BA%A1o"
+1612,TIỆM LẨU NHÚNG HÒA BÌNH CN TÂN BÌNH,TP.HCM,Tân Bình,Quán lẩu,4.3,397,9 Lê Trung NghĩaĐang mở cửa,,https://www.google.com/maps/place/TI%E1%BB%86M+L%E1%BA%A8U+NH%C3%9ANG+H%C3%92A+B%C3%8CNH+CN+T%C3%82N+B%C3%8CNH
+1613,Quán Chay Quan Âm,TP.HCM,Tân Bình,Nhà hàng,4.4,459,137/7 Đ. Bình TiênĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Chay+Quan+%C3%82m
+1614,TEAYOO Hoàng Hoa Thám Tân Bình,TP.HCM,Tân Bình,Quán café,4.4,359,132 Hoàng Hoa ThámĐang mở cửa,,https://www.google.com/maps/place/TEAYOO+Ho%C3%A0ng+Hoa+Th%C3%A1m+T%C3%A2n+B%C3%ACnh
+1615,Tama River,TP.HCM,Quận 2,Nhà hàng,4.3,599,14E1 Thảo ĐiềnĐang mở cửa,,https://www.google.com/maps/place/Tama+River
+1616,Sushi Nhí,TP.HCM,Quận 2,Nhà hàng,4.4,1346,210 Đường Trần NãoĐang mở cửa,,https://www.google.com/maps/place/Sushi+Nh%C3%AD
+1617,Tokyo Deli Sushi Song Hành,TP.HCM,Quận 2,Nhà hàng,4.1,2001,34 Song HànhĐang mở cửa,,https://www.google.com/maps/place/Tokyo+Deli+Sushi+Song+H%C3%A0nh
+1618,Sushi Hokkaido Sachi - Estella Place,TP.HCM,Quận 2,Nhà hàng,4.4,599,"Estella Place, TTTM Estella Place, 88 Song HànhĐang mở cửa",,https://www.google.com/maps/place/Sushi+Hokkaido+Sachi+-+Estella+Place
+1619,Ebisu District 2,TP.HCM,Quận 2,Quán phở/bún,4.4,763,66 Song HànhĐang mở cửa,,https://www.google.com/maps/place/Ebisu+District+2
+1620,Ẩm thực Nhật Bản Ajido Thủ Đức,TP.HCM,Quận 2,Nhà hàng,4.0,337,105 Dân ChủĐang mở cửa,,https://www.google.com/maps/place/%E1%BA%A8m+th%E1%BB%B1c+Nh%E1%BA%ADt+B%E1%BA%A3n+Ajido+Th%E1%BB%A7+%C4%90%E1%BB%A9c
+1621,Tokyo Deli Sushi Sala,TP.HCM,Quận 2,Nhà hàng,4.4,307,60 Đ. B2Đang mở cửa,,https://www.google.com/maps/place/Tokyo+Deli+Sushi+Sala
+1622,Bún Bò Huế - Mỳ Quảng Thu Sương (cs Khuất Duy Tiến),Hà Nội,Thanh Trì,Quán phở/bún,4.1,620,107D1 Khuất Duy TiếnĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+-+M%E1%BB%B3+Qu%E1%BA%A3ng+Thu+S%C6%B0%C6%A1ng+%28cs+Khu%E1%BA%A5t+Duy+Ti%E1%BA%BFn%29
+1623,Bún Bò Ba Nghị ( VP đào tạo và tư vấn ),Hà Nội,Thanh Trì,Quán phở/bún,4.2,431,66/15B Bà HạtĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Ba+Ngh%E1%BB%8B+%28+VP+%C4%91%C3%A0o+t%E1%BA%A1o+v%C3%A0+t%C6%B0+v%E1%BA%A5n+%29
+1624,Gà Rán Popeyes - Nguyễn Văn Cừ,Hà Nội,Long Biên,Nhà hàng,4.3,333,449 Đ. Nguyễn Văn CừĐang mở cửa,,https://www.google.com/maps/place/G%C3%A0+R%C3%A1n+Popeyes+-+Nguy%E1%BB%85n+V%C4%83n+C%E1%BB%AB
+1625,Lotteria AeonMall Long Biên,Hà Nội,Long Biên,Nhà hàng,4.3,769,27 Đ. Cổ LinhĐang mở cửa,,https://www.google.com/maps/place/Lotteria+AeonMall+Long+Bi%C3%AAn
+1626,McDonald's Aeon Mall Long Biên,Hà Nội,Long Biên,Nhà hàng,4.2,487,27 Đ. Cổ LinhChuỗi bán bánh mì kẹp thịt và khoai tây chiênĐang mở cửa,,https://www.google.com/maps/place/McDonald%27s+Aeon+Mall+Long+Bi%C3%AAn
+1627,Lotteria Tasco Mall B1,Hà Nội,Long Biên,Nhà hàng,4.3,518,7 - 9 Đ. Nguyễn Văn LinhĐang mở cửa,,https://www.google.com/maps/place/Lotteria+Tasco+Mall+B1
+1628,Domino's Pizza AEON,Hà Nội,Long Biên,Nhà hàng,4.3,380,"Lô 150 tầng 1 khu thương mại AEON MALL, 27 Đ. Cổ LinhĐang mở cửa",,https://www.google.com/maps/place/Domino%27s+Pizza+AEON
+1629,Nem nướng Hoa Béo,Hà Nội,Long Biên,Quán nướng/BBQ,4.1,492,56b Ng. 154 Đ. Ngọc LâmĐang mở cửa,,https://www.google.com/maps/place/Nem+n%C6%B0%E1%BB%9Bng+Hoa+B%C3%A9o
+1630,Donchicken Hoàn Kiếm,Hà Nội,Long Biên,Nhà hàng,4.4,1824,250 P. Hàng BôngĐang mở cửa,,https://www.google.com/maps/place/Donchicken+Ho%C3%A0n+Ki%E1%BA%BFm
+1631,Chè Ngọc Thạch - Sài Đồng,Hà Nội,Long Biên,Nhà hàng,3.8,304,Đóng cửa vào 21:30,,https://www.google.com/maps/place/Ch%C3%A8+Ng%E1%BB%8Dc+Th%E1%BA%A1ch+-+S%C3%A0i+%C4%90%E1%BB%93ng
+1632,GO! Long Biên,Hà Nội,Long Biên,Quán ăn,4.2,7887,"Trung tâm thương mại Tasco Mall, Tầng hầm, 9 Đ. Nguyễn Văn LinhĐang mở cửa",,https://www.google.com/maps/place/GO!+Long+Bi%C3%AAn
+1633,Mì Cay Seoul,Hà Nội,Cầu Giấy,Quán phở/bún,3.2,622,57 Đ. Nguyễn Khánh ToànĐang mở cửa,+84988163126,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul
+1634,MM,Hà Nội,Cầu Giấy,Quán phở/bún,4.0,365,38 Đ. Nguyễn Phong SắcĐang mở cửa,+84862376314,https://www.google.com/maps/place/MM
+1635,Nhan Sushi Ha Noi,Hà Nội,Đống Đa,Nhà hàng,4.3,642,290 P. Kim MãĐang mở cửa,,https://www.google.com/maps/place/Nhan+Sushi+Ha+Noi
+1636,Sushi Việt Gỏi Cuốn Việt - Tô Hiệu,Hà Nội,Đống Đa,Nhà hàng,4.4,783,211 P. Tô HiệuĐang mở cửa,,https://www.google.com/maps/place/Sushi+Vi%E1%BB%87t+G%E1%BB%8Fi+Cu%E1%BB%91n+Vi%E1%BB%87t+-+T%C3%B4+Hi%E1%BB%87u
+1637,Nhà Hàng Sushi House,Hà Nội,Đống Đa,Nhà hàng,4.1,412,6 P. Vạn PhúcĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Sushi+House
+1638,Súp Cua Hoa,Hà Nội,Đống Đa,Quán ăn,3.8,382,66 Phố Duy TânĐang mở cửa,,https://www.google.com/maps/place/S%C3%BAp+Cua+Hoa
+1639,Quán Hưng Ốc,Hà Nội,Hoàng Mai,Nhà hàng,3.8,332,7 P. Lương Định CủaĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+H%C6%B0ng+%E1%BB%90c
+1640,Chợ Cá Yên Sở,Hà Nội,Hoàng Mai,Quán ăn,4.2,1228,,,https://www.google.com/maps/place/Ch%E1%BB%A3+C%C3%A1+Y%C3%AAn+S%E1%BB%9F
+1641,Bánh Đúc Nóng Trung Tự (từ 1996) - Hùng Minh,Hà Nội,Đống Đa,Tiệm bánh,4.3,598,103b5 Ng. 46C P. Phạm Ngọc ThạchĐang mở cửa,+84936990068,https://www.google.com/maps/place/B%C3%A1nh+%C4%90%C3%BAc+N%C3%B3ng+Trung+T%E1%BB%B1+%28t%E1%BB%AB+1996%29+-+H%C3%B9ng+Minh
+1642,Quán Chè Dừa Thái Lan,Hà Nội,Bắc Từ Liêm,Quán ăn,4.0,337,25 Đ. Nguyễn Phong SắcĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Ch%C3%A8+D%E1%BB%ABa+Th%C3%A1i+Lan
+1643,Chè Ngon Hà Nội 297 Tô Hiệu,Hà Nội,Bắc Từ Liêm,Quán ăn,3.5,415,297 P. Tô HiệuĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Ngon+H%C3%A0+N%E1%BB%99i+297+T%C3%B4+Hi%E1%BB%87u
+1644,Chè Ngon93 - Hương Hải Foods - dessert,Hà Nội,Bắc Từ Liêm,Quán ăn,4.3,932,85 P. Hàng BạcĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Ngon93+-+H%C6%B0%C6%A1ng+H%E1%BA%A3i+Foods+-+dessert
+1645,Chè Thập Cẩm 1976,Hà Nội,Bắc Từ Liêm,Quán ăn,3.7,346,72g Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Th%E1%BA%ADp+C%E1%BA%A9m+1976
+1646,Chè Bốn Mùa,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.0,2935,4 P. Hàng CânĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+B%E1%BB%91n+M%C3%B9a
+1647,Lươn xứ nghệ ruby quán,Hà Nội,Bắc Từ Liêm,Quán ăn,4.0,552,"Chợ phú diễn mới, 193 Phú DiễnMở cả ngày",,https://www.google.com/maps/place/L%C6%B0%C6%A1n+x%E1%BB%A9+ngh%E1%BB%87+ruby+qu%C3%A1n
+1648,Sushila,Hà Nội,Đống Đa,Nhà hàng,4.4,620,4 P. Trúc KhêSắp mở cửa,,https://www.google.com/maps/place/Sushila
+1649,Street Sushi,Hà Nội,Đống Đa,Nhà hàng,4.3,382,464 Đội CấnĐang mở cửa,,https://www.google.com/maps/place/Street+Sushi
+1650,Let's Sushi Trần Đại Nghĩa,Hà Nội,Đống Đa,Nhà hàng,4.3,472,303 Trần Đại NghĩaĐang mở cửa,,https://www.google.com/maps/place/Let%27s+Sushi+Tr%E1%BA%A7n+%C4%90%E1%BA%A1i+Ngh%C4%A9a
+1651,iSushi Nguyễn Chí Thanh,Hà Nội,Đống Đa,Nhà hàng,4.3,1457,16 Đ. Nguyễn Chí ThanhĐang mở cửa,,https://www.google.com/maps/place/iSushi+Nguy%E1%BB%85n+Ch%C3%AD+Thanh
+1652,Nhà hàng Hanayuki,Hà Nội,Đống Đa,Nhà hàng,4.2,410,15 P. Đào TấnĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Hanayuki
+1653,Nhà Hàng Nhật Bản Kimono,Hà Nội,Đống Đa,Nhà hàng,4.4,658,52-54 Lý Thường KiệtĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Nh%E1%BA%ADt+B%E1%BA%A3n+Kimono
+1654,Quán Cơm Tay Cầm - Bún bò Huế,Hà Nội,Hoàn Kiếm,Quán phở/bún,4.4,306,4 Ng. Tràng TiềnĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+C%C6%A1m+Tay+C%E1%BA%A7m+-+B%C3%BAn+b%C3%B2+Hu%E1%BA%BF
+1655,Bánh Xèo Zòn Pancake,Hà Nội,Hoàn Kiếm,Tiệm bánh,4.2,458,25 P. Lò SũĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+X%C3%A8o+Z%C3%B2n+Pancake
+1656,Quán Cơm 142,TP.HCM,Ba Đình,Cơm niêu/Quán cơm,4.1,1235,142 Ba ĐìnhQuán ăn nhộn nhịp ven đường có món gà chiênĐang mở cửa,+84777142142,https://www.google.com/maps/place/Qu%C3%A1n+C%C6%A1m+142
+1657,Mì Cay Seoul Nguyễn Văn Tăng,TP.HCM,Bình Chánh,Quán phở/bún,4.3,1049,309 Nguyễn Văn TăngĐang mở cửa,+84968478668,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+Nguy%E1%BB%85n+V%C4%83n+T%C4%83ng
+1658,Ramen ENO,TP.HCM,Bình Chánh,Nhà hàng,3.9,516,54E Đ. Hoàng Diệu 2Đang mở cửa,+84977547077,https://www.google.com/maps/place/Ramen+ENO
+1659,Nhà hàng Thị Tấm,TP.HCM,Bình Chánh,Nhà hàng,4.4,1898,38 D5Đang mở cửa,+84901110006,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Th%E1%BB%8B+T%E1%BA%A5m
+1660,Galaxy Cinema Co.opXtra Linh Trung,TP.HCM,Bình Chánh,Quán ăn,4.3,962,934 QL1A+84 1900 2224Trang webĐường đi,+8419002224,https://www.google.com/maps/place/Galaxy+Cinema+Co.opXtra+Linh+Trung
+1661,Chợ Bà Lát,TP.HCM,Bình Chánh,Quán ăn,4.1,673,246 /4 Trần Văn GiàuĐang mở cửa,,https://www.google.com/maps/place/Ch%E1%BB%A3+B%C3%A0+L%C3%A1t
+1662,Phở Mười Hai,TP.HCM,Bình Chánh,Quán phở/bún,3.4,302,104 ( E8/3 Đ. Tân TúcĐã đóng cửa,+84819281111,https://www.google.com/maps/place/Ph%E1%BB%9F+M%C6%B0%E1%BB%9Di+Hai
+1663,Quán Sông Trăng,TP.HCM,Bình Thạnh,Nhà hàng,4.1,1348,233A Bình QuớiĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+S%C3%B4ng+Tr%C4%83ng
+1664,Bánh Canh Cua Hiền,TP.HCM,Bình Thạnh,Tiệm bánh,4.3,860,395 Bùi Đình TuýĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+Canh+Cua+Hi%E1%BB%81n
+1665,CÙ LAO | ẨM THỰC MIỀN TRUNG | ẨM THỰC CÙ LAO BÌNH THẠNH,TP.HCM,Bình Thạnh,Nhà hàng,3.8,336,21 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/CU%CC%80+LAO+%7C+%C3%82%CC%89M+TH%C6%AF%CC%A3C+MI%C3%8A%CC%80N+TRUNG+%7C+%C3%82%CC%89M+TH%C6%AF%CC%A3C+CU%CC%80+LAO+BI%CC%80NH+THA%CC%A3NH
+1666,Mì Quảng Một Góc Nhà,TP.HCM,Bình Thạnh,Quán phở/bún,4.4,367,439A Bạch ĐằngĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+M%E1%BB%99t+G%C3%B3c+Nh%C3%A0
+1667,Há cảo 45,TP.HCM,Bình Thạnh,Nhà hàng,4.1,394,45 Nguyễn Văn LạcĐang mở cửa,,https://www.google.com/maps/place/H%C3%A1+c%E1%BA%A3o+45
+1668,Nhà hàng Phong Cua 2,TP.HCM,Bình Thạnh,Quán phở/bún,3.9,4836,1067 Bình QuớiĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Phong+Cua+2
+1669,Nhà hàng Văn Thánh,TP.HCM,Bình Thạnh,Nhà hàng,3.9,1146,48/10 Điện Biên PhủĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+V%C4%83n+Th%C3%A1nh
+1670,Cơm gà Nha Trang,TP.HCM,Bình Thạnh,Cơm niêu/Quán cơm,4.3,655,313 Bùi Đình TuýĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+g%C3%A0+Nha+Trang
+1671,BÚN MẮM 444,TP.HCM,Bình Thạnh,Quán phở/bún,4.2,1600,375 Lê Quang ĐịnhĐang mở cửa,,https://www.google.com/maps/place/B%C3%9AN+M%E1%BA%AEM+444
+1672,Nhà Hàng Bánh Tráng Trảng Bàng Hoàng Ty 1,TP.HCM,Bình Thạnh,Tiệm bánh,3.8,1451,133/9 Bình QuớiĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+B%C3%A1nh+Tr%C3%A1ng+Tr%E1%BA%A3ng+B%C3%A0ng+Ho%C3%A0ng+Ty+1
+1673,Cơm Tấm Phúc Lộc Thọ - Nơ Trang Long,TP.HCM,Bình Thạnh,Cơm niêu/Quán cơm,4.2,1263,478 Nơ Trang LongĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+Ph%C3%BAc+L%E1%BB%99c+Th%E1%BB%8D+-+N%C6%A1+Trang+Long
+1674,Mì Phục Hưng,TP.HCM,Bình Thạnh,Quán phở/bún,4.2,559,2A Chu Văn AnĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Ph%E1%BB%A5c+H%C6%B0ng
+1675,Quán cháo vịt Thanh Đa (Gốc Nhà Lá),TP.HCM,Bình Thạnh,Nhà hàng,4.0,2322,120 Bình QuớiĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+ch%C3%A1o+v%E1%BB%8Bt+Thanh+%C4%90a+%28G%E1%BB%91c+Nh%C3%A0+L%C3%A1%29
+1676,Mr.Ox Steak House - Chi nhánh 1,TP.HCM,Bình Thạnh,Nhà hàng,4.2,419,40/13 Nguyễn Văn ĐậuĐang mở cửa,,https://www.google.com/maps/place/Mr.Ox+Steak+House+-+Chi+nh%C3%A1nh+1
+1677,Cháo Vịt A Phát,TP.HCM,Bình Thạnh,Nhà hàng,4.3,383,229 Bùi Đình TuýĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+V%E1%BB%8Bt+A+Ph%C3%A1t
+1678,Cơm Tấm 321,TP.HCM,Bình Thạnh,Cơm niêu/Quán cơm,4.1,735,333 - 335 Lê Quang ĐịnhĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+321
+1679,Mì cay Ha Se Yo,TP.HCM,Bình Thạnh,Quán phở/bún,4.0,645,"99 Nguyễn Gia Trí, Thạnh Mỹ Tây, TPHCM, 99 Nguyễn Gia TríĐang mở cửa",,https://www.google.com/maps/place/M%C3%AC+cay+Ha+Se+Yo
+1680,Mì Vịt Tiềm Hữu Ký,TP.HCM,Bình Thạnh,Quán phở/bún,4.1,1049,84 Nguyễn Văn LạcĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+V%E1%BB%8Bt+Ti%E1%BB%81m+H%E1%BB%AFu+K%C3%BD
+1681,BÁNH CUỐN TÂY SƠN MsSmile FOOD Quận Gò Vấp,TP.HCM,Gò Vấp,Tiệm bánh,4.3,649,132 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/B%C3%81NH+CU%E1%BB%90N+T%C3%82Y+S%C6%A0N+MsSmile+FOOD+Qu%E1%BA%ADn+G%C3%B2+V%E1%BA%A5p
+1682,"Quán Tui - Bánh Căn , Bánh Xèo Phan Rang",TP.HCM,Gò Vấp,Tiệm bánh,4.3,530,22 Đ. Phạm Huy ThôngĐang mở cửa,,"https://www.google.com/maps/place/Qu%C3%A1n+Tui+-+B%C3%A1nh+C%C4%83n+,+B%C3%A1nh+X%C3%A8o+Phan+Rang"
+1683,Bánh Flan Thanh Thúy - Ẩm Thực Miền Trung,TP.HCM,Gò Vấp,Tiệm bánh,3.8,527,679 Quang TrungĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+Flan+Thanh+Th%C3%BAy+-+%E1%BA%A8m+Th%E1%BB%B1c+Mi%E1%BB%81n+Trung
+1684,Quán Bánh Xèo Cô Nguyệt,TP.HCM,Gò Vấp,Tiệm bánh,4.0,479,774 Quang TrungĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A1nh+X%C3%A8o+C%C3%B4+Nguy%E1%BB%87t
+1685,Tân Hải Vân Chinese Restaurant,TP.HCM,Gò Vấp,Tiệm bánh,4.3,780,503 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/T%C3%A2n+H%E1%BA%A3i+V%C3%A2n+Chinese+Restaurant
+1686,Bún bò Huế Sông Hương,TP.HCM,Tân Phú,Quán phở/bún,4.0,543,65 Đ. Gò DầuĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+b%C3%B2+Hu%E1%BA%BF+S%C3%B4ng+H%C6%B0%C6%A1ng
+1687,BÚN BÒ GỐC HUẾ 33,TP.HCM,Tân Phú,Quán phở/bún,3.4,425,41 Lê NiệmĐang mở cửa,,https://www.google.com/maps/place/B%C3%9AN+B%C3%92+G%E1%BB%90C+HU%E1%BA%BE+33
+1688,Bún Bò O Thiện,TP.HCM,Tân Phú,Quán phở/bún,4.1,395,297 Nguyễn Trọng TuyểnĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+O+Thi%E1%BB%87n
+1689,Quán Bún Bò Số 13,TP.HCM,Tân Phú,Quán phở/bún,4.3,308,15 Diệp Minh ChâuĐã đóng cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%BAn+B%C3%B2+S%E1%BB%91+13
+1690,BÚN BÒ NGA BÙI,TP.HCM,Tân Phú,Quán phở/bún,4.3,761,114-116-118 Bắc HảiĐang mở cửa,,https://www.google.com/maps/place/B%C3%9AN+B%C3%92+NGA+B%C3%99I
+1691,Bún bò Gốc Huế O Mai,TP.HCM,Tân Phú,Quán phở/bún,4.3,405,212 Đ. Bàu CátĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+b%C3%B2+G%E1%BB%91c+Hu%E1%BA%BF+O+Mai
+1692,Bún Bò O Tấm,TP.HCM,Tân Phú,Quán phở/bún,4.1,300,179B Đồng ĐenĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+O+T%E1%BA%A5m
+1693,Bún bò A Hùng,TP.HCM,Tân Phú,Quán phở/bún,4.3,870,68/106 Đ. Đồng NaiĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+b%C3%B2+A+H%C3%B9ng
+1694,Ốc Trang,Hà Nội,Bắc Từ Liêm,Nhà hàng,3.7,318,43 P. Thiên HiềnĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Trang
+1695,Ốc Trang Hải phòng,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.4,459,114 d1 P. Đặng Văn NgữĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Trang+H%E1%BA%A3i+ph%C3%B2ng
+1696,Quán Ốc Đức Anh,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.2,444,17 Ngõ 167 Dương Quảng HàmĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+%C4%90%E1%BB%A9c+Anh
+1697,Lẩu Ốc Bà Lương,Hà Nội,Bắc Từ Liêm,Quán lẩu,4.1,929,"34 và 64, 64 Ng. 189 P. Khương ThượngĐang mở cửa",,https://www.google.com/maps/place/L%E1%BA%A9u+%E1%BB%90c+B%C3%A0+L%C6%B0%C6%A1ng
+1698,Quán Ốc 109,Hà Nội,Bắc Từ Liêm,Quán ăn,3.9,617,109 P. Yên HòaĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+109
+1699,Hường Ốc,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.0,309,33 P. An TrạchĐang mở cửa,,https://www.google.com/maps/place/H%C6%B0%E1%BB%9Dng+%E1%BB%90c
+1700,Quán cay SVLC,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.0,364,,,https://www.google.com/maps/place/Qu%C3%A1n+cay+SVLC
+1701,Bò Né Bà Nũi,Hà Nội,Đống Đa,Quán ăn,4.2,2053,94 Nguyễn Thái BìnhĐang mở cửa,+84906837878,https://www.google.com/maps/place/B%C3%B2+N%C3%A9+B%C3%A0+N%C5%A9i
+1702,Bò né 3 ngon,Hà Nội,Đống Đa,Quán ăn,3.5,1446,60 Đ. Ung Văn KhiêmĐang mở cửa,+84917680579,https://www.google.com/maps/place/B%C3%B2+n%C3%A9+3+ngon
+1703,Bò né 3 Ngon,Hà Nội,Đống Đa,Quán ăn,3.9,489,102 Phan Xích LongĐang mở cửa,+84982432488,https://www.google.com/maps/place/B%C3%B2+n%C3%A9+3+Ngon
+1704,Bò Né 3 Ngon,Hà Nội,Đống Đa,Nhà hàng,4.2,562,18 Đinh Tiên HoàngĐang mở cửa,+84336795279,https://www.google.com/maps/place/B%C3%B2+N%C3%A9+3+Ngon
+1705,Bò Bít Tết Cao Nguyên Đỏ,Hà Nội,Đống Đa,Nhà hàng,3.9,736,43 Dân ChủĐang mở cửa,+84908375276,https://www.google.com/maps/place/B%C3%B2+B%C3%ADt+T%E1%BA%BFt+Cao+Nguy%C3%AAn+%C4%90%E1%BB%8F
+1706,Bít Tết Ngọc Hiếu 3,Hà Nội,Đống Đa,Nhà hàng,3.9,671,Đóng cửa vào 22:00,+842435558464,https://www.google.com/maps/place/B%C3%ADt+T%E1%BA%BFt+Ng%E1%BB%8Dc+Hi%E1%BA%BFu+3
+1707,Nhà Hàng Bít Tết Luna,Hà Nội,Đống Đa,Nhà hàng,4.1,709,236 Đội CấnĐang mở cửa,+84914362182,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+B%C3%ADt+T%E1%BA%BFt+Luna
+1708,Gia đình BB Giảng Võ,Hà Nội,Đống Đa,Nhà hàng,4.0,690,101k1 P. Giảng VõĐang mở cửa,+84967718868,https://www.google.com/maps/place/Gia+%C4%91%C3%ACnh+BB+Gi%E1%BA%A3ng+V%C3%B5
+1709,Cube Beefsteak & Drinks,Hà Nội,Đống Đa,Nhà hàng,4.1,346,"20 Ngõ, 211 P. Xã ĐànTạm thời đóng cửa",+84838609986,https://www.google.com/maps/place/Cube+Beefsteak+%26+Drinks
+1710,Bún riêu tóp mỡ mọc giòn Cô Hương Béo - 68 Hai Bà Trưng,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.0,468,68 P. Hai Bà TrưngĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+ri%C3%AAu+t%C3%B3p+m%E1%BB%A1+m%E1%BB%8Dc+gi%C3%B2n+C%C3%B4+H%C6%B0%C6%A1ng+B%C3%A9o+-+68+Hai+B%C3%A0+Tr%C6%B0ng
+1711,Bún Bò Huế Thu Thùy,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.2,569,18 Đ. Đại Cồ ViệtĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+Thu+Th%C3%B9y
+1712,Bún bò Huế O Xuân Cơ Sở 2,Hà Nội,Hai Bà Trưng,Quán phở/bún,3.8,412,25 P. Tuệ TĩnhĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+b%C3%B2+Hu%E1%BA%BF+O+Xu%C3%A2n+C%C6%A1+S%E1%BB%9F+2
+1713,Bún Ốc Tóp Mỡ Cô Lý,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.4,385,"18 ngõ, 433 P. Bạch MaiĐã đóng cửa",,https://www.google.com/maps/place/B%C3%BAn+%E1%BB%90c+T%C3%B3p+M%E1%BB%A1+C%C3%B4+L%C3%BD
+1714,Bún riêu Ngà,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.3,473,6 Ng. Đình ĐạiĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+ri%C3%AAu+Ng%C3%A0
+1715,Mỳ Vằn Thắn - Mỳ gia Quảng Đông Kố Kiên,Hà Nội,Hai Bà Trưng,Quán phở/bún,3.8,400,40 P. Tuệ TĩnhĐang mở cửa,,https://www.google.com/maps/place/M%E1%BB%B3+V%E1%BA%B1n+Th%E1%BA%AFn+-+M%E1%BB%B3+gia+Qu%E1%BA%A3ng+%C4%90%C3%B4ng+K%E1%BB%91+Ki%C3%AAn
+1716,Miến Lươn Tân Tân,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.2,301,P. Tuệ Tĩnh/16 Nguyễn DuĐang mở cửa,,https://www.google.com/maps/place/Mi%E1%BA%BFn+L%C6%B0%C6%A1n+T%C3%A2n+T%C3%A2n
+1717,Sushila- Japanese Cuisine 78 Bùi Thị Xuân,Hà Nội,Hai Bà Trưng,Nhà hàng,4.4,551,78 P. Bùi Thị XuânĐang mở cửa,,https://www.google.com/maps/place/Sushila-+Japanese+Cuisine+78+B%C3%B9i+Th%E1%BB%8B+Xu%C3%A2n
+1718,Ốc Lê La,Hà Nội,Hai Bà Trưng,Nhà hàng,4.3,304,67 Ngô Thì NhậmĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+L%C3%AA+La
+1719,Som Tum Thai - Hai Bà Trưng HN,Hà Nội,Hai Bà Trưng,Nhà hàng,4.2,1045,11B P. Hai Bà TrưngĐang mở cửa,,https://www.google.com/maps/place/Som+Tum+Thai+-+Hai+B%C3%A0+Tr%C6%B0ng+HN
+1720,SpaghettiBox,Hà Nội,Hai Bà Trưng,Nhà hàng,4.3,1134,49 P. Lê Ngọc HânNhà hàng bình dân phục vụ các món Ý đặc trưngĐang mở cửa,,https://www.google.com/maps/place/SpaghettiBox
+1721,Mirai Sushi & Sake Tràng Thi,Hà Nội,Hoàn Kiếm,Nhà hàng,4.1,433,35-37 P. Tràng ThiĐang mở cửa,,https://www.google.com/maps/place/Mirai+Sushi+%26+Sake+Tr%C3%A0ng+Thi
+1722,Sushi Hokkaido Sachi,Hà Nội,Hoàn Kiếm,Nhà hàng,4.2,797,33 Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Sushi+Hokkaido+Sachi
+1723,Tadioto,Hà Nội,Hoàn Kiếm,Nhà hàng,4.3,473,24b P. Tông ĐảnKhông gian sáng tạo có sushi và cocktailĐang mở cửa,,https://www.google.com/maps/place/Tadioto
+1724,Lotteria Nguyễn Tuân,Hà Nội,Thanh Xuân,Nhà hàng,4.1,771,"Tòa Nhà Thống Nhất, 82 Đ. Nguyễn TuânĐang mở cửa",,https://www.google.com/maps/place/Lotteria+Nguy%E1%BB%85n+Tu%C3%A2n
+1725,Gà Rán KucCu,Hà Nội,Thanh Xuân,Nhà hàng,4.1,565,23 Ng. 26 P. Đỗ QuangĐang mở cửa,,https://www.google.com/maps/place/Ga%CC%80+Ra%CC%81n+KucCu
+1726,Lotteria Vincom Mega Mall Royal City,Hà Nội,Thanh Xuân,Nhà hàng,4.3,765,"B2.R2, 17 TTTM/72A Nguyễn TrãiĐang mở cửa",,https://www.google.com/maps/place/Lotteria+Vincom+Mega+Mall+Royal+City
+1727,Anji - Đồ ăn nhanh Hàn Quốc - Hoàng Ngân,Hà Nội,Thanh Xuân,Nhà hàng,4.2,321,51 P. Hoàng NgânĐang mở cửa,,https://www.google.com/maps/place/Anji+-+%C4%90%E1%BB%93+%C4%83n+nhanh+H%C3%A0n+Qu%E1%BB%91c+-+Ho%C3%A0ng+Ng%C3%A2n
+1728,Mukbang - Đồ Ăn Hàn Quốc,Hà Nội,Thanh Xuân,Nhà hàng,4.1,926,119 Lương Thế VinhĐang mở cửa,,https://www.google.com/maps/place/Mukbang+-+%C4%90%E1%BB%93+%C4%82n+H%C3%A0n+Qu%E1%BB%91c
+1729,Dimsum Mr. Hào,Hà Nội,Thanh Trì,Quán ăn,4.3,543,175 Trần Tuấn KhảiĐang mở cửa,+84908111830,https://www.google.com/maps/place/Dimsum+Mr.+H%C3%A0o
+1730,Baoz Dimsum,Hà Nội,Thanh Trì,Nhà hàng,4.4,9397,82 - 84 - 86 - 88 Nguyễn Tri PhươngĐang mở cửa,+841900545480,https://www.google.com/maps/place/Baoz+Dimsum
+1731,Hào Huê Quán - Dimsum & Alacarte,Hà Nội,Thanh Trì,Nhà hàng,4.0,374,412 Trần PhúĐang mở cửa,+84797881386,https://www.google.com/maps/place/H%C3%A0o+Hu%C3%AA+Qu%C3%A1n+-+Dimsum+%26+Alacarte
+1732,San Tai Fung,Hà Nội,Thanh Trì,Nhà hàng,4.4,446,723 Kha Vạn CânTạm thời đóng cửa,+84782063888,https://www.google.com/maps/place/San+Tai+Fung
+1733,Phát Ký - Mỳ Gia Sài Gòn,Hà Nội,Thanh Trì,Nhà hàng,4.3,327,116 P.Trung HòaĐang mở cửa,+84901169393,https://www.google.com/maps/place/Ph%C3%A1t+K%C3%BD+-+M%E1%BB%B3+Gia+S%C3%A0i+G%C3%B2n
+1734,Phát Ký - Mỳ gia Sài Gòn,Hà Nội,Thanh Trì,Nhà hàng,4.3,624,42C Lý Thường KiệtĐang mở cửa,+84937439933,https://www.google.com/maps/place/Ph%C3%A1t+K%C3%BD+-+M%E1%BB%B3+gia+S%C3%A0i+G%C3%B2n
+1735,Dim Sum Corner Trung Hòa,Hà Nội,Thanh Trì,Nhà hàng,3.9,605,17 P.Trung HòaĐang mở cửa,+84963668475,https://www.google.com/maps/place/Dim+Sum+Corner+Trung+H%C3%B2a
+1736,TAO LI Canting,Hà Nội,Thanh Trì,Nhà hàng,3.9,652,2 Lý Thường KiệtĐang mở cửa,+84919163232,https://www.google.com/maps/place/TAO+LI+Canting
+1737,Điểm Tâm Sú Ky - Há cảo & Xíu mại - 58/1A Âu Cơ,Hà Nội,Thanh Trì,Nhà hàng,4.0,332,Mở cửa lúc 6:30 Thứ 7,+84877226857,https://www.google.com/maps/place/%C4%90i%E1%BB%83m+T%C3%A2m+S%C3%BA+Ky+-+H%C3%A1+c%E1%BA%A3o+%26+X%C3%ADu+m%E1%BA%A1i+-+58%2F1A+%C3%82u+C%C6%A1
+1738,Chi Dao Bao Dimsum - Trần Khắc Chân,Hà Nội,Thanh Trì,Nhà hàng,4.4,426,26-28 Trần Khắc ChânĐang mở cửa,+84901368360,https://www.google.com/maps/place/Chi+Dao+Bao+Dimsum+-+Tr%E1%BA%A7n+Kh%E1%BA%AFc+Ch%C3%A2n
+1739,Dimsum Ông Sủi,Hà Nội,Thanh Trì,Nhà hàng,4.0,967,26 Đ. Châu Văn LiêmĐang mở cửa,+84878026026,https://www.google.com/maps/place/Dimsum+%C3%94ng+S%E1%BB%A7i
+1740,Tim Ho Wan - LOTTE HOTEL HANOI,Hà Nội,Thanh Trì,Nhà hàng,4.3,1225,"Khách sạn LOTTE, 54 P. Liễu GiaiĐang mở cửa",+842433331725,https://www.google.com/maps/place/Tim+Ho+Wan+-+LOTTE+HOTEL+HANOI
+1741,A Mà Kitchen,Hà Nội,Thanh Trì,Nhà hàng,4.3,2880,62 Võ Văn TầnNhà hàng nhộn nhịp có các món Hoa đặc trưngĐang mở cửa,+84328088813,https://www.google.com/maps/place/A+M%C3%A0+Kitchen
+1742,Nhà hàng Hải Cảng,Hà Nội,Thanh Trì,Nhà hàng,4.2,325,"tòa nhà M5, 91 Đ. Nguyễn Chí ThanhĐã đóng cửa",+84964706666,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+H%E1%BA%A3i+C%E1%BA%A3ng
+1743,Học Lạc Dimsum,Hà Nội,Thanh Trì,Nhà hàng,4.0,765,38B Đ. Học LạcĐang mở cửa,,https://www.google.com/maps/place/H%E1%BB%8Dc+L%E1%BA%A1c+Dimsum
+1744,Đệ Nhất Mì Kéo - Thủ Đức (Chi nhánh 6),Hà Nội,Thanh Trì,Quán phở/bún,4.3,578,30 Thống NhấtĐang mở cửa,+84878613939,https://www.google.com/maps/place/%C4%90%E1%BB%87+Nh%E1%BA%A5t+M%C3%AC+K%C3%A9o+-+Th%E1%BB%A7+%C4%90%E1%BB%A9c+%28Chi+nh%C3%A1nh+6%29
+1745,Cửu Long Quán,Hà Nội,Thanh Trì,Nhà hàng,4.3,2323,76 Đ. Bùi Hữu NghĩaĐang mở cửa,+84938276864,https://www.google.com/maps/place/C%E1%BB%ADu+Long+Qu%C3%A1n
+1746,Điểm tâm 259 Hồng Bàng,Hà Nội,Thanh Trì,Nhà hàng,4.2,620,259 Đ. Hồng BàngĐã đóng cửa,,https://www.google.com/maps/place/%C4%90i%E1%BB%83m+t%C3%A2m+259+H%E1%BB%93ng+B%C3%A0ng
+1747,San Fu Lou Restaurant Phan Chu Trinh,Hà Nội,Thanh Trì,Nhà hàng,4.2,542,6 P. Phan Chu TrinhTạm thời đóng cửa,+842432055886,https://www.google.com/maps/place/San+Fu+Lou+Restaurant+Phan+Chu+Trinh
+1748,Tokyo Deli Sushi Phan Xích Long,TP.HCM,Phú Nhuận,Nhà hàng,4.3,1514,242 - 244 Phan Xích LongĐang mở cửa,+842835172777,https://www.google.com/maps/place/Tokyo+Deli+Sushi+Phan+X%C3%ADch+Long
+1749,Sushi Hokkaido Sachi Phan Xích Long,TP.HCM,Phú Nhuận,Nhà hàng,4.4,2276,163 Phan Xích LongNhà hàng sáng sủa phục vụ đặc sản Nhật BảnĐang mở cửa,+842836367327,https://www.google.com/maps/place/Sushi+Hokkaido+Sachi+Phan+X%C3%ADch+Long
+1750,Cơm Niêu Chú Chen - Quận 1,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.4,548,283 Nguyễn TrãiĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+Ni%C3%AAu+Ch%C3%BA+Chen+-+Qu%E1%BA%ADn+1
+1751,Cơm Niêu D2 - Vietnamese Clay Pot Rice,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.2,998,157/36 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+Ni%C3%AAu+D2+-+Vietnamese+Clay+Pot+Rice
+1752,Cơm quê Mười Khó,TP.HCM,Quận 10,Cơm niêu/Quán cơm,3.8,1772,27 Trần Quốc ThảoĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+qu%C3%AA+M%C6%B0%E1%BB%9Di+Kh%C3%B3
+1753,Cơm Niêu Việt 36D2,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.2,881,36 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+Ni%C3%AAu+Vi%E1%BB%87t+36D2
+1754,Cơm Niêu Thiên Lý Vietnamese Restaurant,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.4,1376,16 Đường Nguyễn Đình ChiểuĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+Ni%C3%AAu+Thi%C3%AAn+L%C3%BD+Vietnamese+Restaurant
+1755,Quán Cơm Niêu Huyền Sương,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.0,700,Đóng cửa vào 20:00,,https://www.google.com/maps/place/Qu%C3%A1n+C%C6%A1m+Ni%C3%AAu+Huy%E1%BB%81n+S%C6%B0%C6%A1ng
+1756,Cơm Niêu Út Thảo,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.4,356,Đ. Tên Lửa/344 BĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+Ni%C3%AAu+%C3%9At+Th%E1%BA%A3o
+1757,Quán Cơm Hạnh Thu,TP.HCM,Quận 10,Cơm niêu/Quán cơm,4.0,783,10 Trường SơnĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+C%C6%A1m+H%E1%BA%A1nh+Thu
+1758,Quán Hà Nội Chất | Quán nhậu Hồ Chí Minh – Quán nhậu Gò Vấp,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.2,337,86 Đ. Lê Đức ThọĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+H%C3%A0+N%E1%BB%99i+Ch%E1%BA%A5t+%7C+Qu%C3%A1n+nh%E1%BA%ADu+H%E1%BB%93+Ch%C3%AD+Minh+%E2%80%93+Qu%C3%A1n+nh%E1%BA%ADu+G%C3%B2+V%E1%BA%A5p
+1759,Lộ Thiên Quán,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.4,867,222 Nguyễn OanhĐang mở cửa,,https://www.google.com/maps/place/L%E1%BB%99+Thi%C3%AAn+Qu%C3%A1n
+1760,Quán Ăn Núi Ngự,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.1,809,245 25 Đường số 20Đang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%C4%82n+N%C3%BAi+Ng%E1%BB%B1
+1761,Tá Lả Quán - Quán Ăn Ngon Phạm Văn Đồng,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.2,465,339 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/T%C3%A1+L%E1%BA%A3+Qu%C3%A1n+-+Qu%C3%A1n+%C4%82n+Ngon+Ph%E1%BA%A1m+V%C4%83n+%C4%90%E1%BB%93ng
+1762,Nhà Hàng Hải Sản Hòn Thơm,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.0,756,259 Đ. Nguyễn Văn LượngĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+H%E1%BA%A3i+S%E1%BA%A3n+H%C3%B2n+Th%C6%A1m
+1763,Nhà Hàng Làng Hoa,TP.HCM,Gò Vấp,Quán nhậu/Bar,3.9,315,906/32 Đ. Thống NhấtĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+L%C3%A0ng+Hoa
+1764,Quán Ốc Nam Việt,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.2,304,,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Nam+Vi%E1%BB%87t
+1765,Nhà hàng Vườn Cau 2,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.3,1845,171 Đ. Nguyễn Thái SơnĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+V%C6%B0%E1%BB%9Dn+Cau+2
+1766,Quán Ốc Lẩu Cây Bàng,TP.HCM,Gò Vấp,Quán lẩu,3.9,1386,440 Dương Quảng HàmĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+L%E1%BA%A9u+C%C3%A2y+B%C3%A0ng
+1767,210 Lẩu Bò Mông Cổ,TP.HCM,Gò Vấp,Quán lẩu,4.4,510,246 Đ. Nguyễn Văn LượngĐang mở cửa,,https://www.google.com/maps/place/210+L%E1%BA%A9u+B%C3%B2+M%C3%B4ng+C%E1%BB%95
+1768,Dê Tươi Hiệp Thành 1,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.1,615,161 Đ.Nguyễn Văn NghiĐang mở cửa,,https://www.google.com/maps/place/D%C3%AA+T%C6%B0%C6%A1i+Hi%E1%BB%87p+Th%C3%A0nh+1
+1769,Quán Ốc Hoàng 2,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.0,451,115 Dương Quảng HàmĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Ho%C3%A0ng+2
+1770,Bò Tơ - Gà Ta 69 (chú Thành),TP.HCM,Gò Vấp,Quán nhậu/Bar,4.3,938,110/39 Số 30Đang mở cửa,,https://www.google.com/maps/place/B%C3%B2+T%C6%A1+-+G%C3%A0+Ta+69+%28ch%C3%BA+Th%C3%A0nh%29
+1771,Quán Lẩu Đồng Quê 3B,TP.HCM,Gò Vấp,Quán lẩu,4.1,691,171 Nguyễn Văn KhốiĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+L%E1%BA%A9u+%C4%90%E1%BB%93ng+Qu%C3%AA+3B
+1772,Ốc Lắc Cô Mai,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.4,731,114 Đ. Lê Thị HồngĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+L%E1%BA%AFc+C%C3%B4+Mai
+1773,Gyu Shige - Ngưu Phồn - Phan Văn Trị,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.3,848,463 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Gyu+Shige+-+Ng%C6%B0u+Ph%E1%BB%93n+-+Phan+V%C4%83n+Tr%E1%BB%8B
+1774,Sáu Hiếu 1 - Lẩu Ếch,TP.HCM,Gò Vấp,Quán lẩu,4.2,352,429/9 Quang TrungĐang mở cửa,,https://www.google.com/maps/place/S%C3%A1u+Hi%E1%BA%BFu+1+-+L%E1%BA%A9u+%E1%BA%BEch
+1775,Cơm Tấm Tài,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.3,1423,100 Đ.Nguyễn Văn NghiĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+T%C3%A0i
+1776,Mì Quảng Vinh,TP.HCM,Gò Vấp,Quán phở/bún,4.2,407,111/23 Đ. Số 8Đang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+Vinh
+1777,Tokyo Deli Sushi Phan Văn Trị,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.2,1024,366A3 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Tokyo+Deli+Sushi+Phan+V%C4%83n+Tr%E1%BB%8B
+1778,Nhà Hàng Tiệc Cưới The Chateau,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.1,1572,26 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Ti%E1%BB%87c+C%C6%B0%E1%BB%9Bi+The+Chateau
+1779,Lẩu cua Đất Mũi,TP.HCM,Gò Vấp,Quán lẩu,4.2,710,4 Hẻm 17 Nguyễn Văn LượngĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+cua+%C4%90%E1%BA%A5t+M%C5%A9i
+1780,Nhà Hàng Tiệc Cưới Jolie 2_Gò Vấp,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.1,491,1 Quang TrungĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Ti%E1%BB%87c+C%C6%B0%E1%BB%9Bi+Jolie+2_G%C3%B2+V%E1%BA%A5p
+1781,Nhà hàng tiệc cưới ngoài trời Đồng Xanh,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.2,1237,1320 Đ. Lê Đức ThọĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+ti%E1%BB%87c+c%C6%B0%E1%BB%9Bi+ngo%C3%A0i+tr%E1%BB%9Di+%C4%90%E1%BB%93ng+Xanh
+1782,Công viên Làng hoa Gò Vấp,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.4,9163,191 Đ. Lê Văn ThọCông viên thành phố tổ chức các lễ hội hoaMở cả ngày,,https://www.google.com/maps/place/C%C3%B4ng+vi%C3%AAn+L%C3%A0ng+hoa+G%C3%B2+V%E1%BA%A5p
+1783,Popeyes Thống Nhất,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.3,1091,405 Đ. Thống NhấtĐang mở cửa,,https://www.google.com/maps/place/Popeyes+Th%E1%BB%91ng+Nh%E1%BA%A5t
+1784,GO! Gò Vấp,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.1,6506,792 Nguyễn KiệmĐang mở cửa,,https://www.google.com/maps/place/GO!+G%C3%B2+V%E1%BA%A5p
+1785,Jollibee Lê Đức Thọ,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.4,1183,688 Đ. Lê Đức ThọĐang mở cửa,,https://www.google.com/maps/place/Jollibee+L%C3%AA+%C4%90%E1%BB%A9c+Th%E1%BB%8D
+1786,Quán Bún Bò Huế O Lê,TP.HCM,Gò Vấp,Quán phở/bún,3.8,1073,642 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+O+L%C3%AA
+1787,Ốc Chánh,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.1,485,55/5 Đ. Nguyễn Văn CôngTạm thời đóng cửa,,https://www.google.com/maps/place/%E1%BB%90c+Ch%C3%A1nh
+1788,Quán Thịt Chó Cây Xoài,TP.HCM,Gò Vấp,Quán nhậu/Bar,3.7,345,A47 Bạch ĐằngĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Th%E1%BB%8Bt+Ch%C3%B3+C%C3%A2y+Xo%C3%A0i
+1789,Siêu thị Emart - Phan Văn Trị,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.4,22335,366 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Si%C3%AAu+th%E1%BB%8B+Emart+-+Phan+V%C4%83n+Tr%E1%BB%8B
+1790,Vincom Phan Văn Trị,TP.HCM,Gò Vấp,Quán nhậu/Bar,4.3,8249,12 Đ. Phan Văn TrịTrung tâm mua sắm có rạp chiếu phim và siêu thịĐang mở cửa,,https://www.google.com/maps/place/Vincom+Phan+V%C4%83n+Tr%E1%BB%8B
+1791,Quán Bò Bít Tết Nguyên Thảo,TP.HCM,Quận 5,Nhà hàng,4.4,343,101/2 Nguyễn Văn ĐậuĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%B2+B%C3%ADt+T%E1%BA%BFt+Nguy%C3%AAn+Th%E1%BA%A3o
+1792,Beef Steak Hai Con Bò,TP.HCM,Quận 5,Nhà hàng,3.9,1141,496C Nguyễn Thị Minh KhaiĐang mở cửa,,https://www.google.com/maps/place/Beef+Steak+Hai+Con+B%C3%B2
+1793,Beefsteak Củ Hành Tây,TP.HCM,Quận 5,Nhà hàng,4.4,747,391/6 Sư Vạn HạnhĐang mở cửa,,https://www.google.com/maps/place/Beefsteak+C%E1%BB%A7+H%C3%A0nh+T%C3%A2y
+1794,Bít Tết Nam Sơn,TP.HCM,Quận 5,Nhà hàng,3.6,1782,200 Nguyễn Thị Minh KhaiĐang mở cửa,,https://www.google.com/maps/place/B%C3%ADt+T%E1%BA%BFt+Nam+S%C6%A1n
+1795,Beef Steak 100g,TP.HCM,Quận 5,Nhà hàng,4.4,2194,"2/108, 108 Nguyễn Gia ThiềuNhà hàng bình dân có các món bít tếtĐang mở cửa",,https://www.google.com/maps/place/Beef+Steak+100g
+1796,Nhà hàng Mì Ý Double B,TP.HCM,Quận 5,Quán phở/bún,4.3,2539,TK40/24 Trần Hưng ĐạoNhà hàng bình dị bán món ÝĐang mở cửa,,https://www.google.com/maps/place/Nha%CC%80+ha%CC%80ng+M%C3%AC+%C3%9D+Double+B
+1797,A Tùng Bánh mì bò nướng bơ Campuchia,TP.HCM,Quận 5,Tiệm bánh,4.2,3719,171 Đ. Cống QuỳnhĐang mở cửa,,https://www.google.com/maps/place/A+T%C3%B9ng+B%C3%A1nh+m%C3%AC+b%C3%B2+n%C6%B0%E1%BB%9Bng+b%C6%A1+Campuchia
+1798,Lẩu Bò Tí Chuột - 1,TP.HCM,Quận 5,Quán lẩu,3.9,1281,3 Đ. Cao Bá NhạĐang mở cửa,,https://www.google.com/maps/place/L%C3%A2%CC%89u+Bo%CC%80+Ti%CC%81+Chu%C3%B4%CC%A3t+-+1
+1799,Chảo Bánh Mì,TP.HCM,Quận 5,Tiệm bánh,3.6,799,31 Trần Quang DiệuĐang mở cửa,,https://www.google.com/maps/place/Ch%E1%BA%A3o+B%C3%A1nh+M%C3%AC
+1800,Quán Bò Bít Tết “ Aussie Meat”,TP.HCM,Quận 5,Nhà hàng,4.1,842,595/29A3 Cách Mạng Tháng TámĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%B2+B%C3%ADt+T%E1%BA%BFt+%E2%80%9C+Aussie+Meat%E2%80%9D
+1801,Cơm tấm Sài Gòn Nam Phương,Hà Nội,Hai Bà Trưng,Quán nướng/BBQ,3.6,304,111E5 P. Tạ Quang BửuĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+t%E1%BA%A5m+S%C3%A0i+G%C3%B2n+Nam+Ph%C6%B0%C6%A1ng
+1802,Cơm Tấm Ba Há,Hà Nội,Hai Bà Trưng,Cơm niêu/Quán cơm,4.3,455,389 Đ. Hưng PhúĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+Ba+H%C3%A1
+1803,Cơm sườn phố cổ BBQ,Hà Nội,Hai Bà Trưng,Quán nướng/BBQ,3.9,590,241 Trần Đại NghĩaĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+s%C6%B0%E1%BB%9Dn+ph%E1%BB%91+c%E1%BB%95+BBQ
+1804,Trung tâm thương mại Thanh Trì,Hà Nội,Thanh Trì,Quán ăn,3.9,761,267 Ngọc HồiĐang mở cửa,,https://www.google.com/maps/place/Trung+t%C3%A2m+th%C6%B0%C6%A1ng+m%E1%BA%A1i+Thanh+Tr%C3%AC
+1805,Quán Ốc Béo Hà Nội,Hà Nội,Gia Lâm,Nhà hàng,4.3,764,10 Bàn CờĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+B%C3%A9o+H%C3%A0+N%E1%BB%99i
+1806,Lẩu Ếch 36 (Cá Mai Anh),Hà Nội,Cầu Giấy,Quán lẩu,4.1,338,Đ. Nguyễn Văn Huyên/06 P. Dịch VọngĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+%E1%BA%BEch+36+%28C%C3%A1+Mai+Anh%29
+1807,Quán nhỏ,Hà Nội,Cầu Giấy,Quán lẩu,4.4,740,118 Đ. Nguyễn Khánh ToànMở cả ngày,,https://www.google.com/maps/place/Qu%C3%A1n+nh%E1%BB%8F
+1808,Umai29,Hà Nội,Cầu Giấy,Quán lẩu,4.2,498,123 P. Trung KínhĐang mở cửa,,https://www.google.com/maps/place/Umai29
+1809,Lẩu ốc Bà Téo,Hà Nội,Cầu Giấy,Quán lẩu,3.6,763,104 - C6 P. Tô HiệuĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+%E1%BB%91c+B%C3%A0+T%C3%A9o
+1810,Trâu Kinh Bắc Thành Thái,Hà Nội,Cầu Giấy,Quán lẩu,3.8,819,"Toà D'office, 28 P. Thành TháiĐang mở cửa",,https://www.google.com/maps/place/Tr%C3%A2u+Kinh+B%E1%BA%AFc+Th%C3%A0nh+Th%C3%A1i
+1811,Vuvuzela Sunrise Trần Thái Tông,Hà Nội,Cầu Giấy,Quán lẩu,4.4,739,"Tòa nhà Sunrise 90, Trần Thái TôngĐang mở cửa",,https://www.google.com/maps/place/Vuvuzela+Sunrise+Tr%E1%BA%A7n+Th%C3%A1i+T%C3%B4ng
+1812,Don Chicken,Hà Nội,Cầu Giấy,Quán lẩu,4.1,958,Số 9 P. Vũ Phạm HàmĐang mở cửa,,https://www.google.com/maps/place/Don+Chicken
+1813,Bách Hợp Quán,Hà Nội,Cầu Giấy,Quán lẩu,4.1,898,281 P. Yên HòaMở cả ngày,,https://www.google.com/maps/place/B%C3%A1ch+H%E1%BB%A3p+Qu%C3%A1n
+1814,Vịt Cỏ Hạnh Béo,Hà Nội,Cầu Giấy,Quán lẩu,4.0,381,108 Đ. Nguyễn KhangĐang mở cửa,,https://www.google.com/maps/place/V%E1%BB%8Bt+C%E1%BB%8F+H%E1%BA%A1nh+B%C3%A9o
+1815,YAKIMONO Trung Hòa - Quán Thịt Nướng Nhật Bản,Hà Nội,Cầu Giấy,Quán lẩu,4.4,2352,75 P.Trung HòaSắp mở cửa,,https://www.google.com/maps/place/YAKIMONO+Trung+H%C3%B2a+-+Qu%C3%A1n+Th%E1%BB%8Bt+N%C6%B0%E1%BB%9Bng+Nh%E1%BA%ADt+B%E1%BA%A3n
+1816,Khrua Baan Thai - 02 Trần Kim Xuyến,Hà Nội,Cầu Giấy,Quán lẩu,4.4,520,2 P. Trần Kim XuyếnĐã đóng cửa,,https://www.google.com/maps/place/Khrua+Baan+Thai+-+02+Tr%E1%BA%A7n+Kim+Xuy%E1%BA%BFn
+1817,Quán Ốc Thành Long,Hà Nội,Thanh Trì,Nhà hàng,4.1,889,98/29 Trương ĐịnhĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Th%C3%A0nh+Long
+1818,Gong Cha - Hoàng Đạo Thúy,Hà Nội,Cầu Giấy,Trà sữa,4.1,681,Đóng cửa vào 22:00,+84865355286,https://www.google.com/maps/place/Gong+Cha+-+Ho%C3%A0ng+%C4%90%E1%BA%A1o+Th%C3%BAy
+1819,Nhà Hàng Hải Sản Mỹ Hạnh,Hà Nội,Hà Đông,Nhà hàng,3.9,324,102 P. Tố HữuĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+H%E1%BA%A3i+S%E1%BA%A3n+M%E1%BB%B9+H%E1%BA%A1nh
+1820,Bánh Mỳ Trâm - 30 Đình Ngang,Hà Nội,Ba Đình,Tiệm bánh,4.3,526,30 P. Đình NgangĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+M%E1%BB%B3+Tr%C3%A2m+-+30+%C4%90%C3%ACnh+Ngang
+1821,Bánh mì Bảy Hổ,Hà Nội,Ba Đình,Tiệm bánh,4.1,831,25 Huỳnh Khương NinhĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+m%C3%AC+B%E1%BA%A3y+H%E1%BB%95
+1822,Bít Tết 20 Ngon Cơ sở 1 tại 20A Hòe Nhai,Hà Nội,Ba Đình,Tiệm bánh,4.2,798,20 P. Hoè NhaiĐang mở cửa,,https://www.google.com/maps/place/B%C3%ADt+T%E1%BA%BFt+20+Ngon+C%C6%A1+s%E1%BB%9F+1+t%E1%BA%A1i+20A+H%C3%B2e+Nhai
+1823,Cửa Hàng Ô Mai Ngọc Mai,Hà Nội,Ba Đình,Tiệm bánh,4.0,718,Hàng Than/5 P. Nguyễn Trung TrựcMở cả ngày,,https://www.google.com/maps/place/C%E1%BB%ADa+H%C3%A0ng+%C3%94+Mai+Ng%E1%BB%8Dc+Mai
+1824,The Pizza Company Nguyễn Cơ Thạch,Hà Nội,Nam Từ Liêm,Nhà hàng,4.1,577,"Golden Field Building:, 24 P. Nguyễn Cơ ThạchNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa",,https://www.google.com/maps/place/The+Pizza+Company+Nguy%E1%BB%85n+C%C6%A1+Th%E1%BA%A1ch
+1825,A Choén,Hà Nội,Gia Lâm,Quán nướng/BBQ,4.3,660,93 P. Võ Thị SáuĐang mở cửa,,https://www.google.com/maps/place/A+Cho%C3%A9n
+1826,Tranquil,Hà Nội,Ba Đình,Quán café,4.4,925,19 P. Cao Bá QuátĐang mở cửa,,https://www.google.com/maps/place/Tranquil
+1827,Phê La - Núi Trúc,Hà Nội,Ba Đình,Quán café,4.0,1612,2 P. Núi TrúcĐang mở cửa,,https://www.google.com/maps/place/Ph%C3%AA+La+-+N%C3%BAi+Tr%C3%BAc
+1828,Phê Đây,Hà Nội,Ba Đình,Quán café,4.1,436,1 P. Phan Đình PhùngĐang mở cửa,,https://www.google.com/maps/place/Ph%C3%AA+%C4%90%C3%A2y
+1829,Cafe Nhà Của Mậu,Hà Nội,Ba Đình,Quán café,4.3,314,7 Ng. Núi TrúcĐang mở cửa,,https://www.google.com/maps/place/Cafe+Nh%C3%A0+C%E1%BB%A7a+M%E1%BA%ADu
+1830,Gạt Tàn Coffee,Hà Nội,Ba Đình,Quán café,4.2,486,114 P. Trấn VũĐang mở cửa,,https://www.google.com/maps/place/G%E1%BA%A1t+T%C3%A0n+Coffee
+1831,Cà Phê Quất,Hà Nội,Ba Đình,Quán café,4.0,478,102 P. Trấn VũĐang mở cửa,,https://www.google.com/maps/place/C%C3%A0+Ph%C3%AA+Qu%E1%BA%A5t
+1832,Top of Hanoi,Hà Nội,Ba Đình,Quán café,4.2,394,"Khách sạn LOTTE, 54 P. Liễu GiaiĐang mở cửa",,https://www.google.com/maps/place/Top+of+Hanoi
+1833,Trung Nguyên Legend Café,Hà Nội,Ba Đình,Quán café,4.3,527,27-29 P. Lê Hồng PhongĐang mở cửa,,https://www.google.com/maps/place/Trung+Nguy%C3%AAn+Legend+Caf%C3%A9
+1834,Cơm tấm Nhớ,TP.HCM,Quận 7,Cơm niêu/Quán cơm,3.8,455,609 Nguyễn Thị ThậpĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+t%E1%BA%A5m+Nh%E1%BB%9B
+1835,Cơm Tấm Bà Hai,TP.HCM,Quận 7,Cơm niêu/Quán cơm,4.1,306,133 Huỳnh Tấn PhátĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+B%C3%A0+Hai
+1836,Cơm Tấm Thuận Kiều - Phú Mỹ Hưng,TP.HCM,Quận 7,Cơm niêu/Quán cơm,4.0,555,52 Đặng Đức ThuậtĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+Thu%E1%BA%ADn+Ki%E1%BB%81u+-+Ph%C3%BA+M%E1%BB%B9+H%C6%B0ng
+1837,Cơm tấm Minh Long,TP.HCM,Quận 7,Cơm niêu/Quán cơm,3.9,476,607 Nguyễn Thị ThậpĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+t%E1%BA%A5m+Minh+Long
+1838,Cơm Tấm 240A Lê Văn Lương,TP.HCM,Quận 7,Cơm niêu/Quán cơm,3.8,325,240 Đường Lê Văn LươngĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+240A+L%C3%AA+V%C4%83n+L%C6%B0%C6%A1ng
+1839,Cơm Tấm Phúc Lộc Thọ - 223 Nguyễn Thị Thập,TP.HCM,Quận 7,Cơm niêu/Quán cơm,4.4,1778,223 Nguyễn Thị ThậpĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+Ph%C3%BAc+L%E1%BB%99c+Th%E1%BB%8D+-+223+Nguy%E1%BB%85n+Th%E1%BB%8B+Th%E1%BA%ADp
+1840,Cơm tấm Phúc Lộc Thọ - Lê Văn Việt,TP.HCM,Quận 7,Cơm niêu/Quán cơm,4.1,1676,31-33 Đ. Lê Văn ViệtĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+t%E1%BA%A5m+Ph%C3%BAc+L%E1%BB%99c+Th%E1%BB%8D+-+L%C3%AA+V%C4%83n+Vi%E1%BB%87t
+1841,Bún đậu Mẹt,TP.HCM,Quận 7,Quán phở/bún,4.0,834,554 Đường Lê Văn LươngĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+M%E1%BA%B9t
+1842,Bún Đậu Hẻm Đậu,TP.HCM,Quận 7,Quán phở/bún,3.3,339,157 Số 17Đang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+H%E1%BA%BBm+%C4%90%E1%BA%ADu
+1843,Bún Đậu Xưa,TP.HCM,Quận 7,Quán phở/bún,3.9,715,111B Đường số 79Đang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+X%C6%B0a
+1844,Bún Đậu - Bún Chả Đệ Nhất Quán chi nhánh 1 ( since 2016 ),TP.HCM,Quận 7,Quán phở/bún,3.8,747,7 Trần Trọng CungĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+-+B%C3%BAn+Ch%E1%BA%A3+%C4%90%E1%BB%87+Nh%E1%BA%A5t+Qu%C3%A1n+chi+nh%C3%A1nh+1+%28+since+2016+%29
+1845,Bún Đậu Dân Dã,TP.HCM,Quận 7,Quán phở/bún,3.9,367,80 Đường số 79Đang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+D%C3%A2n+D%C3%A3
+1846,Minh Anh Quán Lẩu Cua,Hà Nội,Ba Đình,Quán lẩu,4.0,732,8 Nguyễn BiểuĐã đóng cửa,,https://www.google.com/maps/place/Minh+Anh+Qu%C3%A1n+L%E1%BA%A9u+Cua
+1847,Lẩu Ếch Hà My,Hà Nội,Ba Đình,Quán lẩu,3.8,542,70 Ng. 36 Giang Văn MinhĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+%E1%BA%BEch+H%C3%A0+My
+1848,King Koi Coffee Bình Tân,TP.HCM,Bình Tân,Quán café,4.2,2235,"116 118 Đường số 7Quán cà phê đẹp mắt có món ăn, đồ uống độc đáoĐang mở cửa",,https://www.google.com/maps/place/King+Koi+Coffee+B%C3%ACnh+T%C3%A2n
+1849,Yên Acoustic,TP.HCM,Bình Tân,Quán café,4.3,1323,108A Đ. Tây LânĐang mở cửa,,https://www.google.com/maps/place/Y%C3%AAn+Acoustic
+1850,Swebi Coffee,TP.HCM,Bình Tân,Quán café,4.4,599,250 Đ. Tên LửaĐang mở cửa,,https://www.google.com/maps/place/Swebi+Coffee
+1851,SV COFFEE,TP.HCM,Bình Tân,Quán café,4.2,417,1 Đ. Số 1Đang mở cửa,,https://www.google.com/maps/place/SV+COFFEE
+1852,Violette Cafe - Quán Cafe Tân Bình,TP.HCM,Bình Tân,Quán café,4.0,505,149/12 Bành Văn TrânĐang mở cửa,,https://www.google.com/maps/place/Violette+Cafe+-+Qu%C3%A1n+Cafe+T%C3%A2n+B%C3%ACnh
+1853,Nova coffee,TP.HCM,Bình Tân,Quán café,4.0,407,11 Đ. A8Đang mở cửa,,https://www.google.com/maps/place/Nova+coffee
+1854,FC Good Coffee,TP.HCM,Bình Tân,Quán café,4.2,930,1F Phạm Đăng GiảngĐang mở cửa,,https://www.google.com/maps/place/FC+Good+Coffee
+1855,Cà Phê Sao Đêm,TP.HCM,Bình Tân,Quán café,4.0,303,105 Đ. Vành Đai TrongĐang mở cửa,,https://www.google.com/maps/place/C%C3%A0+Ph%C3%AA+Sao+%C4%90%C3%AAm
+1856,Highlands Coffee Ten Lua HCM,TP.HCM,Bình Tân,Quán café,4.2,431,185 Đ. Tên LửaĐang mở cửa,,https://www.google.com/maps/place/Highlands+Coffee+Ten+Lua+HCM
+1857,Highlands Coffee Aeon Mall Binh Tan,TP.HCM,Bình Tân,Quán café,4.2,714,164 Đường Số 17AĐang mở cửa,,https://www.google.com/maps/place/Highlands+Coffee+Aeon+Mall+Binh+Tan
+1858,Quán cafe sân vườn,TP.HCM,Bình Tân,Quán café,4.1,370,MHM6+4PCMở cả ngày,,https://www.google.com/maps/place/Qu%C3%A1n+cafe+s%C3%A2n+v%C6%B0%E1%BB%9Dn
+1859,Bún đậu mắm tôm A chảnh Xô Viết Nghệ Tĩnh,Hà Nội,Nam Từ Liêm,Quán phở/bún,3.8,778,87 Xô Viết Nghệ TĩnhĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+A+ch%E1%BA%A3nh+X%C3%B4+Vi%E1%BA%BFt+Ngh%E1%BB%87+T%C4%A9nh
+1860,Cơm Tấm Cô Kiều Sóc Trăng,Hà Nội,Tây Hồ,Cơm niêu/Quán cơm,3.3,552,258A Đ. Thụy KhuêĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+C%C3%B4+Ki%E1%BB%81u+S%C3%B3c+Tr%C4%83ng
+1861,JIDAI by Cerenote Coffee,Hà Nội,Cầu Giấy,Quán café,4.2,577,20 Ng. 165 Đ. Cầu GiấyMở cả ngày,,https://www.google.com/maps/place/JIDAI+by+Cerenote+Coffee
+1862,Tiny Post Cafe,Hà Nội,Cầu Giấy,Quán café,4.2,382,251 Đ. Nguyễn KhangĐang mở cửa,,https://www.google.com/maps/place/Tiny+Post+Cafe
+1863,Café de Măng Đen,Hà Nội,Cầu Giấy,Quán café,4.4,440,126 P. Nguyễn ChánhĐang mở cửa,,https://www.google.com/maps/place/Caf%C3%A9+de+M%C4%83ng+%C4%90en
+1864,hôm nào cà phê?,Hà Nội,Cầu Giấy,Quán café,4.4,482,10 ngõ 82Đang mở cửa,,https://www.google.com/maps/place/h%C3%B4m+n%C3%A0o+c%C3%A0+ph%C3%AA%3F
+1865,Loc Tai House - Chè Lộc Tài,Hà Nội,Tây Hồ,Nhà hàng,4.4,1015,Hàng Điếu/76 P. Cửa ĐôngĐang mở cửa,,https://www.google.com/maps/place/Loc+Tai+House+-+Ch%C3%A8+L%E1%BB%99c+T%C3%A0i
+1866,Trung Thành Bít Tết & Bánh Mì Chảo,Hà Nội,Cầu Giấy,Tiệm bánh,3.8,410,221 Trần Đăng NinhĐang mở cửa,,https://www.google.com/maps/place/Trung+Th%C3%A0nh+B%C3%ADt+T%E1%BA%BFt+%26+B%C3%A1nh+M%C3%AC+Ch%E1%BA%A3o
+1867,Phở Dũng Minh Hải,Hà Nội,Gia Lâm,Quán phở/bún,3.9,336,33 P. Thành TrungMở cả ngày,,https://www.google.com/maps/place/Ph%E1%BB%9F+D%C5%A9ng+Minh+H%E1%BA%A3i
+1868,Nhà Hàng Bia Thu Hằng Mỹ Đình,Hà Nội,Bắc Từ Liêm,Quán nhậu/Bar,3.7,361,18 Đ. Lê Đức Thọ,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Bia+Thu+H%E1%BA%B1ng+M%E1%BB%B9+%C4%90%C3%ACnh
+1869,Đông Ba - Bún Bò Huế (Hue Beef Noodle),Hà Nội,Đông Anh,Quán phở/bún,3.9,1413,207B Nguyễn Văn ThủĐang mở cửa,,https://www.google.com/maps/place/%C4%90%C3%B4ng+Ba+-+B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+%28Hue+Beef+Noodle%29
+1870,Sushi Gõ,Hà Nội,Cầu Giấy,Nhà hàng,4.4,416,34 Mê LinhĐang mở cửa,,https://www.google.com/maps/place/Sushi+G%C3%B5
+1871,Mỳ cay sasin,Hà Nội,Hoàng Mai,Quán phở/bún,3.9,1238,121 Trần Đại NghĩaMở cả ngày,,https://www.google.com/maps/place/M%E1%BB%B3+cay+sasin
+1872,Hàng Cuốn AEON Mall Hà Đông,Hà Nội,Hà Đông,Nhà hàng,4.0,311,Đóng cửa vào 22:00  Đặt bàn,,https://www.google.com/maps/place/H%C3%A0ng+Cu%E1%BB%91n+AEON+Mall+H%C3%A0+%C4%90%C3%B4ng
+1873,K-FOOD KITCHEN -106 TÔ VĨNH DIỆN,Hà Nội,Hoàng Mai,Cơm niêu/Quán cơm,4.4,645,106 Tô Vĩnh DiệnĐang mở cửa,+84935488231,https://www.google.com/maps/place/K-FOOD+KITCHEN+-106+T%C3%94+V%C4%A8NH+DI%E1%BB%86N
+1874,Nhà hàng Mỹ Tường Viên,Hà Nội,Hai Bà Trưng,Nhà hàng,4.4,1221,23B P. Hai Bà TrưngBị đóng vĩnh viễn,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+M%E1%BB%B9+T%C6%B0%E1%BB%9Dng+Vi%C3%AAn
+1875,Cơm Sườn Đào Duy Từ,Hà Nội,Hoàn Kiếm,Cơm niêu/Quán cơm,3.8,1122,47 P. Đào Duy TừQuán ăn bình dân phục vụ món ViệtĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+S%C6%B0%E1%BB%9Dn+%C4%90%C3%A0o+Duy+T%E1%BB%AB
+1876,Nhà hàng Cơm Chay Nàng Tấm,Hà Nội,Hoàn Kiếm,Cơm niêu/Quán cơm,4.2,632,79A Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+C%C6%A1m+Chay+N%C3%A0ng+T%E1%BA%A5m
+1877,Bếp Cơm Tấm,Hà Nội,Hoàn Kiếm,Cơm niêu/Quán cơm,3.5,342,292 P. Thái HàĐang mở cửa,,https://www.google.com/maps/place/B%E1%BA%BFp+C%C6%A1m+T%E1%BA%A5m
+1878,Ngon Sài Gòn,Hà Nội,Hoàn Kiếm,Cơm niêu/Quán cơm,4.4,1064,8 P. Dã TượngĐang mở cửa,,https://www.google.com/maps/place/Ngon+S%C3%A0i+G%C3%B2n
+1879,Pizza Fast Feel,TP.HCM,TP Thủ Đức,Nhà hàng,4.4,450,104 Đặng Văn BiĐang mở cửa,,https://www.google.com/maps/place/Pizza+Fast+Feel
+1880,Grill & Cheer Gigamall Thủ Đức,TP.HCM,Thủ Đức,Quán nướng/BBQ,3.8,461,242 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/Grill+%26+Cheer+Gigamall+Th%E1%BB%A7+%C4%90%E1%BB%A9c
+1881,King BBQ Buffet Gigamall,TP.HCM,Thủ Đức,Quán nướng/BBQ,4.4,1041,242 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/King+BBQ+Buffet+Gigamall
+1882,Quán Gió Chiều,TP.HCM,Thủ Đức,Quán nướng/BBQ,3.9,1508,58 Đ. số 10Đang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Gi%C3%B3+Chi%E1%BB%81u
+1883,Yuhua - Taiwanese Hotpot Paradise ( Lê Văn Sỹ ),TP.HCM,Tân Bình,Quán lẩu,4.3,2514,291b Đ. Lê Văn SỹĐang mở cửa,,https://www.google.com/maps/place/Yuhua+-+Taiwanese+Hotpot+Paradise+%28+L%C3%AA+V%C4%83n+S%E1%BB%B9+%29
+1884,Buffet Poseidon Celadon Tân Phú,TP.HCM,Tân Bình,Buffet,4.3,781,02 D2Đang mở cửa,,https://www.google.com/maps/place/Buffet+Poseidon+Celadon+T%C3%A2n+Ph%C3%BA
+1885,Buffet Sushi Kunimoto Trương Công Định,TP.HCM,Tân Bình,Buffet,4.3,369,196 Trương Công ĐịnhĐang mở cửa,,https://www.google.com/maps/place/Buffet+Sushi+Kunimoto+Tr%C6%B0%C6%A1ng+C%C3%B4ng+%C4%90i%CC%A3nh
+1886,Bún Bò Huế Nam Giao - Since 1991,TP.HCM,Quận 5,Quán phở/bún,4.3,573,242 Đề ThámĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+Nam+Giao+-+Since+1991
+1887,Quán Bún Bò Huế Nhân Trí,TP.HCM,Quận 5,Quán phở/bún,3.4,908,295 Lê Hồng PhongĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+Nh%C3%A2n+Tr%C3%AD
+1888,Nhà hàng chay và cà phê Bông Súng Vegetarian Food & Coffee,TP.HCM,Quận 3,Quán café,4.4,1210,4 Bà Huyện Thanh QuanĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+chay+v%C3%A0+c%C3%A0+ph%C3%AA+B%C3%B4ng+S%C3%BAng+Vegetarian+Food+%26+Coffee
+1889,Nhà Hàng Hoan Hỷ Chay,TP.HCM,Quận 3,Nhà hàng,4.3,620,290/7 Nam Kỳ Khởi NghĩaĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Hoan+H%E1%BB%B7+Chay
+1890,Việt Chay,TP.HCM,Quận 3,Nhà hàng,4.4,550,290/21A Nam Kỳ Khởi NghĩaĐang mở cửa,,https://www.google.com/maps/place/Vi%E1%BB%87t+Chay
+1891,Vườn Chay Diệu Giác,TP.HCM,Quận 3,Nhà hàng,4.1,439,177 Trần NãoĐang mở cửa,,https://www.google.com/maps/place/V%C6%B0%E1%BB%9Dn+Chay+Di%E1%BB%87u+Gi%C3%A1c
+1892,Cơm Tấm Phúc Lộc Thọ - Tô Ngọc Vân,Hà Nội,Bắc Từ Liêm,Cơm niêu/Quán cơm,4.2,1323,132 Đ. Tô Ngọc VânĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+Ph%C3%BAc+L%E1%BB%99c+Th%E1%BB%8D+-+T%C3%B4+Ng%E1%BB%8Dc+V%C3%A2n
+1893,Nhà thi đấu Gia Lâm,Hà Nội,Gia Lâm,Quán ăn,4.2,529,453 Nguyễn Đức ThuậnMở cả ngày,,https://www.google.com/maps/place/Nh%C3%A0+thi+%C4%91%E1%BA%A5u+Gia+L%C3%A2m
+1894,Kiều Hoa Quán,Hà Nội,Cầu Giấy,Nhà hàng,4.1,671,291 P. Tô HiệuĐang mở cửa,,https://www.google.com/maps/place/Ki%E1%BB%81u+Hoa+Qu%C3%A1n
+1895,Nhà Hàng Thực Vi Thiên,Hà Nội,Cầu Giấy,Nhà hàng,4.0,551,60 P.Trung HòaĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Th%E1%BB%B1c+Vi+Thi%C3%AAn
+1896,Chè Thanh,Hà Nội,Đống Đa,Quán ăn,3.9,898,77 P. Vĩnh HồĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Thanh
+1897,Thai Express Aeon Mall Hà Đông,Hà Nội,Hà Đông,Nhà hàng,4.4,492,Đóng cửa vào 22:00,,https://www.google.com/maps/place/Thai+Express+Aeon+Mall+H%C3%A0+%C4%90%C3%B4ng
+1898,Cơm Tấm Sài Gòn,Hà Nội,Thanh Xuân,Cơm niêu/Quán cơm,3.7,311,46 Ng. 116 P. Nhân HòaBị đóng vĩnh viễn,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+S%C3%A0i+G%C3%B2n
+1899,Bún Chả Hà Thành,Hà Nội,Nam Từ Liêm,Quán phở/bún,4.2,767,"CT1-2 KĐT Mễ Trì Hạ, Đ. Mễ TrìĐang mở cửa",,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+H%C3%A0+Th%C3%A0nh
+1900,Don Chicken Hàm Nghi,Hà Nội,Nam Từ Liêm,Cơm niêu/Quán cơm,4.4,925,"TT04-31 Dự án Hải Đăng City, Quận NamĐang mở cửa",,https://www.google.com/maps/place/Don+Chicken+H%C3%A0m+Nghi
+1901,Vịt 34 Mỹ Đình,Hà Nội,Nam Từ Liêm,Cơm niêu/Quán cơm,4.4,2642,34B Đ. Mỹ ĐìnhĐang mở cửa,,https://www.google.com/maps/place/V%E1%BB%8Bt+34+M%E1%BB%B9+%C4%90%C3%ACnh
+1902,Nhà Hàng Lẩu Nấm Hoàng Gia,Hà Nội,Nam Từ Liêm,Quán lẩu,4.1,417,"CT5 Sudico, Đường Phạm HùngĐang mở cửa",,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+L%E1%BA%A9u+N%E1%BA%A5m+Ho%C3%A0ng+Gia
+1903,Nhà Hàng Nhân Duyên,Hà Nội,Nam Từ Liêm,Cơm niêu/Quán cơm,4.3,721,"Lô 103 TT3, Hoàng Trọng Mậu/KĐT Đ. Mỹ ĐìnhĐang mở cửa",,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Nh%C3%A2n+Duy%C3%AAn
+1904,Lotteria Vinhomes Gardenia,Hà Nội,Nam Từ Liêm,Cơm niêu/Quán cơm,4.2,723,01 P. Hàm NghiĐang mở cửa,,https://www.google.com/maps/place/Lotteria+Vinhomes+Gardenia
+1905,Lotteria Mỹ Đình,Hà Nội,Nam Từ Liêm,Cơm niêu/Quán cơm,4.2,1205,P. Nguyễn Cơ Thạch/C2 KđtĐang mở cửa,,https://www.google.com/maps/place/Lotteria+M%E1%BB%B9+%C4%90%C3%ACnh
+1906,Pizza Ông Tây,Hà Nội,Gia Lâm,Nhà hàng,4.0,703,45 P. Đỗ QuangĐang mở cửa,,https://www.google.com/maps/place/Pizza+%C3%94ng+T%C3%A2y
+1907,Tamai Hanoi,Hà Nội,Hoàn Kiếm,Quán café,4.3,658,"2nd &3rd floor, 84 P. Quán SứĐang mở cửa",,https://www.google.com/maps/place/Tamai+Hanoi
+1908,Mr.Dakgalbi phan boi chau,Hà Nội,Hoàn Kiếm,Nhà hàng,4.2,466,16 P. Phan Bội ChâuĐang mở cửa,,https://www.google.com/maps/place/Mr.Dakgalbi+phan+boi+chau
+1909,Bánh Mỳ Đức Long Kebab,Hà Nội,Hoàn Kiếm,Tiệm bánh,4.3,636,5 P. Lương Ngọc QuyếnĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+M%E1%BB%B3+%C4%90%E1%BB%A9c+Long+Kebab
+1910,Nhất Cỗ Restaurant,Hà Nội,Hoàn Kiếm,Nhà hàng,4.1,638,77 P. Cầu ĐấtĐang mở cửa,,https://www.google.com/maps/place/Nh%E1%BA%A5t+C%E1%BB%97+Restaurant
+1911,Fukatsu Japanese Noodles Style,TP.HCM,Bình Thạnh,Quán phở/bún,4.2,801,45D/5 D5Đang mở cửa,,https://www.google.com/maps/place/Fukatsu+Japanese+Noodles+Style
+1912,KYOICHI RAMEN IZAKAYA 京いち,TP.HCM,Bình Thạnh,Quán phở/bún,4.2,444,34 Phạm Viết ChánhĐang mở cửa,,https://www.google.com/maps/place/KYOICHI+RAMEN+IZAKAYA+%E4%BA%AC%E3%81%84%E3%81%A1
+1913,Ateya,TP.HCM,Bình Thạnh,Nhà hàng,4.4,354,50 Mê LinhĐang mở cửa,,https://www.google.com/maps/place/Ateya
+1914,PADTHAI-THI NGHE,TP.HCM,Bình Thạnh,Nhà hàng,3.9,421,26A Xô Viết Nghệ TĩnhĐang mở cửa,,https://www.google.com/maps/place/PADTHAI-THI+NGHE
+1915,Sushi Tei Việt Nam,TP.HCM,Quận 3,Nhà hàng,4.3,1161,26 Cao ThắngĐang mở cửa,,https://www.google.com/maps/place/Sushi+Tei+Vi%E1%BB%87t+Nam
+1916,iSushi Cao Thắng,TP.HCM,Quận 3,Nhà hàng,4.4,1433,112 Cao ThắngĐang mở cửa,,https://www.google.com/maps/place/iSushi+Cao+Th%E1%BA%AFng
+1917,Tròn Kitchen,TP.HCM,Quận 3,Nhà hàng,4.3,479,262c Đ. Lê Văn SỹĐang mở cửa,,https://www.google.com/maps/place/Tr%C3%B2n+Kitchen
+1918,Sushi Hokkaido Sachi Pasteur,TP.HCM,Quận 3,Nhà hàng,4.4,1794,180 PasteurĐang mở cửa,,https://www.google.com/maps/place/Sushi+Hokkaido+Sachi+Pasteur
+1919,Matsu Sushi,TP.HCM,Quận 3,Nhà hàng,4.1,333,886 Trường SaĐang mở cửa,,https://www.google.com/maps/place/Matsu+Sushi
+1920,Quán Sushi Cô Chủ Nhỏ 57 Thành Thái,TP.HCM,Quận 3,Nhà hàng,4.1,759,"57 Đ. Thành TháiNhà hàng bình dân, nhộn nhịp phục vụ món NhậtĐang mở cửa",,https://www.google.com/maps/place/Qu%C3%A1n+Sushi+C%C3%B4+Ch%E1%BB%A7+Nh%E1%BB%8F+57+Th%C3%A0nh+Th%C3%A1i
+1921,Sushi Hokkaido Sachi Đông Du,TP.HCM,Quận 3,Nhà hàng,4.3,2618,Đóng cửa vào 23:00  Đặt bàn,,https://www.google.com/maps/place/Sushi+Hokkaido+Sachi+%C4%90%C3%B4ng+Du
+1922,Nhân Sushi-Bito,TP.HCM,Quận 3,Nhà hàng,4.3,379,62 Ngô Đức KếĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A2n+Sushi-Bito
+1923,Tokyo Deli Sushi Nguyễn Văn Bá,TP.HCM,Quận 3,Nhà hàng,4.4,930,11 Đ. Nguyễn Văn BáĐang mở cửa,,https://www.google.com/maps/place/Tokyo+Deli+Sushi+Nguy%E1%BB%85n+V%C4%83n+B%C3%A1
+1924,Sushi Sun,TP.HCM,Quận 3,Nhà hàng,4.4,381,46 Nguyễn Cư TrinhĐang mở cửa,,https://www.google.com/maps/place/Sushi+Sun
+1925,AKAKOI Japanese Dining,TP.HCM,Quận 3,Nhà hàng,4.4,308,Đ. Phan Văn Trị/549 Đ. An NhơnĐang mở cửa,,https://www.google.com/maps/place/AKAKOI+Japanese+Dining
+1926,Chiyoda Sushi Bến Thành,TP.HCM,Quận 3,Nhà hàng,4.4,1881,256 Lê Thánh TônĐang mở cửa,,https://www.google.com/maps/place/Chiyoda+Sushi+B%E1%BA%BFn+Th%C3%A0nh
+1927,SUSHI BA,TP.HCM,Quận 3,Nhà hàng,4.3,392,3 Nguyễn Công TrứĐang mở cửa,,https://www.google.com/maps/place/SUSHI+BA
+1928,Nhà hàng Sushi Hokkaido Sachi,TP.HCM,Quận 3,Nhà hàng,4.2,583,"Saigon Centre, 65 Lê LợiĐang mở cửa",,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Sushi+Hokkaido+Sachi
+1929,BÁNH CUỐN BA MIỀN,TP.HCM,Tân Bình,Tiệm bánh,3.5,430,243 Trường ChinhMở cả ngày,,https://www.google.com/maps/place/B%C3%81NH+CU%E1%BB%90N+BA+MI%E1%BB%80N
+1930,Buffet Poseidon Quận 11,TP.HCM,Quận 11,Buffet,4.4,1265,184 Lê Đại HànhĐang mở cửa,,https://www.google.com/maps/place/Buffet+Poseidon+Qu%E1%BA%ADn+11
+1931,Ẩm Thực Chay-Mặn Hạnh Dung,TP.HCM,Quận 11,Cơm niêu/Quán cơm,4.4,1341,113 Âu CơĐang mở cửa,,https://www.google.com/maps/place/%E1%BA%A8m+Th%E1%BB%B1c+Chay-M%E1%BA%B7n+H%E1%BA%A1nh+Dung
+1932,NHÀ HÀNG NGON,TP.HCM,Quận 11,Nhà hàng,4.0,11502,160 PasteurĐang mở cửa,,https://www.google.com/maps/place/NH%C3%80+H%C3%80NG+NGON
+1933,Quán Nghĩa Phát 20,TP.HCM,Quận 11,Nhà hàng,4.0,1593,20 Đ. Lữ GiaĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Ngh%C4%A9a+Ph%C3%A1t+20
+1934,Nhà Hàng Đại Thống,TP.HCM,Quận 11,Nhà hàng,3.7,352,46-48 Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+%C4%90%E1%BA%A1i+Th%E1%BB%91ng
+1935,Domino's Pizza Co.opmart Hà Đông,Hà Nội,Hà Đông,Nhà hàng,4.4,306,"Tầng 1, Siêu thị Co.opmart, 16 Trần Phú, P. Mộ Lao, Q. Hà Đông, Hà Nội Ha Noi Hanoi CityĐang mở cửa",,https://www.google.com/maps/place/Domino%27s+Pizza+Co.opmart+H%C3%A0+%C4%90%C3%B4ng
+1936,The Pizza Company Nguyễn Văn Lộc,Hà Nội,Hà Đông,Nhà hàng,4.1,501,"Biệt Thự, 16 P. Nguyễn Văn LộcNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa",,https://www.google.com/maps/place/The+Pizza+Company+Nguy%E1%BB%85n+V%C4%83n+L%E1%BB%99c
+1937,Mipec Long Biên,Hà Nội,Long Biên,Tiệm bánh,4.2,4066,"P. Long Biên 1Địa điểm có khu mua sắm, ăn uống và xem phimĐang mở cửa",,https://www.google.com/maps/place/Mipec+Long+Bi%C3%AAn
+1938,Highlands Coffee Aeon HN,Hà Nội,Long Biên,Quán café,4.1,1029,"Aeon Mall, 27 Đ. Cổ LinhĐang mở cửa",,https://www.google.com/maps/place/Highlands+Coffee+Aeon+HN
+1939,Highlands Coffee Vincom Long Biên,Hà Nội,Long Biên,Quán café,4.0,350,2 P. Chu Huy Mân,,https://www.google.com/maps/place/Highlands+Coffee+Vincom+Long+Bi%C3%AAn
+1940,Cháo Hồng Lương Sử,Hà Nội,Hoàn Kiếm,Nhà hàng,4.4,378,37 Lương Sử CĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+H%E1%BB%93ng+L%C6%B0%C6%A1ng+S%E1%BB%AD
+1941,Quán Lòng Bà Lương,Hà Nội,Hoàn Kiếm,Nhà hàng,3.9,308,26 P. Phan Chu TrinhĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+L%C3%B2ng+B%C3%A0+L%C6%B0%C6%A1ng
+1942,Hải Sản Lẩu Cua 1,Hà Nội,Hoàn Kiếm,Quán lẩu,4.1,411,1 P. Lý Thái TổĐang mở cửa,,https://www.google.com/maps/place/H%E1%BA%A3i+S%E1%BA%A3n+L%E1%BA%A9u+Cua+1
+1943,Cau Go Vietnamese Cuisine,Hà Nội,Hoàn Kiếm,Quán lẩu,4.4,2685,9 Đinh Tiên HoàngĐang mở cửa,,https://www.google.com/maps/place/Cau+Go+Vietnamese+Cuisine
+1944,Miến Lạnh Kang Nam,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.2,1493,CT5 P. Đỗ Đình ThiệnĐang mở cửa,,https://www.google.com/maps/place/Mi%E1%BA%BFn+L%E1%BA%A1nh+Kang+Nam
+1945,Quán Tấm Cám - Bia hơi Hà Nội,Hà Nội,Hoài Đức,Quán nhậu/Bar,4.2,454,66-68-70 Trần LựuĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+T%E1%BA%A5m+C%C3%A1m+-+Bia+h%C6%A1i+H%C3%A0+N%E1%BB%99i
+1946,Dê thật hoàng diệu 2,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,4.1,1194,127 Đ. Hoàng Diệu 2Đang mở cửa,,https://www.google.com/maps/place/D%C3%AA+th%E1%BA%ADt+ho%C3%A0ng+di%E1%BB%87u+2
+1947,Dookki Vincom Thủ Đức,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,4.3,1493,216 Đ. Võ Văn NgânĐang mở cửa,,https://www.google.com/maps/place/Dookki+Vincom+Th%E1%BB%A7+%C4%90%E1%BB%A9c
+1948,Cơm Tấm Hẻm 33,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,4.3,607,33/16 Đ. Nguyễn Đình ChínhĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+H%E1%BA%BBm+33
+1949,Gà Ngon Bảo Sơn,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,3.7,592,Đóng cửa vào 22:00,,https://www.google.com/maps/place/G%C3%A0+Ngon+B%E1%BA%A3o+S%C6%A1n
+1950,Hải Sản Quảng Ninh .Vn - Chi Nhánh Bảo Sơn,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,3.9,627,Đóng cửa vào 22:00,,https://www.google.com/maps/place/H%E1%BA%A3i+S%E1%BA%A3n+Qu%E1%BA%A3ng+Ninh+.Vn+-+Chi+Nh%C3%A1nh+B%E1%BA%A3o+S%C6%A1n
+1951,Nhà Hàng Cơm 123,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,4.0,1095,482 P. Xã ĐànĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+C%C6%A1m+123
+1952,Cơm Tấm Tài - Không Chi Nhánh,Hà Nội,Hoài Đức,Cơm niêu/Quán cơm,4.2,1873,1 Nguyễn An NinhĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+T%E1%BA%A5m+T%C3%A0i+-+Kh%C3%B4ng+Chi+Nh%C3%A1nh
+1953,Popeyes Lê Thanh Nghị,Hà Nội,Hai Bà Trưng,Nhà hàng,4.1,663,104 P. Lê Thanh NghịĐang mở cửa,,https://www.google.com/maps/place/Popeyes+L%C3%AA+Thanh+Ngh%E1%BB%8B
+1954,Trà Sữa ToCoToCo HH4C Linh Đàm,Hà Nội,Hoàng Mai,Trà sữa,4.0,303,"Kios 54-56 Linh Đàm HH4C, P. Linh ĐườngĐang mở cửa",+84848648373,https://www.google.com/maps/place/Tr%C3%A0+S%E1%BB%AFa+ToCoToCo+HH4C+Linh+%C4%90%C3%A0m
+1955,The Coffee House - Rice City,Hà Nội,Hoàng Mai,Quán café,4.3,604,"Tầng G1, Tòa Nhà Trung, Rice City Linh Đàm, Quận Hoàng Mai, Hà Nội, Quận Hoàng MaiĐang mở cửa",+842473039079,https://www.google.com/maps/place/The+Coffee+House+-+Rice+City
+1956,An Nam Gourmet Nguyễn Văn Trỗi,TP.HCM,Quận 12,Tiệm bánh,3.8,370,184 Đường Nguyễn Văn TrỗiĐang mở cửa,,https://www.google.com/maps/place/An+Nam+Gourmet+Nguy%E1%BB%85n+V%C4%83n+Tr%E1%BB%97i
+1957,Tiệm Bánh Những Chàng Trai_Lê Văn Khương,TP.HCM,Quận 12,Tiệm bánh,3.7,907,84 Lê Văn KhươngĐang mở cửa,,https://www.google.com/maps/place/Ti%E1%BB%87m+B%C3%A1nh+Nh%C6%B0%CC%83ng+Cha%CC%80ng+Trai_L%C3%AA+V%C4%83n+Kh%C6%B0%C6%A1ng
+1958,Truyền thuyết ChamPong Thủ Đức 전설의짬뽕 투득점,TP.HCM,Quận 4,Nhà hàng,4.4,1060,27 Đường Hoàng Diệu 2Đang mở cửa,,https://www.google.com/maps/place/Truy%E1%BB%81n+thuy%E1%BA%BFt+ChamPong+Th%E1%BB%A7+%C4%90%E1%BB%A9c+%EC%A0%84%EC%84%A4%EC%9D%98%EC%A7%AC%EB%BD%95+%ED%88%AC%EB%93%9D%EC%A0%90
+1959,Kore House - Mì Cay và Món Ăn Hàn Quốc,TP.HCM,Quận 4,Quán phở/bún,3.9,487,18 D. Lê LợiĐang mở cửa,,https://www.google.com/maps/place/Kore+House+-+M%C3%AC+Cay+v%C3%A0+M%C3%B3n+%C4%82n+H%C3%A0n+Qu%E1%BB%91c
+1960,Hanuri,TP.HCM,Quận 4,Nhà hàng,4.3,1541,121 Xô Viết Nghệ TĩnhĐang mở cửa,,https://www.google.com/maps/place/Hanuri
+1961,Kimbap City,TP.HCM,Quận 4,Nhà hàng,4.3,1461,134/16 Cách Mạng Tháng TámĐang mở cửa,,https://www.google.com/maps/place/Kimbap+City
+1962,Busan Korean Food Đồng Nai,TP.HCM,Quận 4,Nhà hàng,3.4,1051,4 Đ. Đồng NaiĐang mở cửa,,https://www.google.com/maps/place/Busan+Korean+Food+%C4%90%E1%BB%93ng+Nai
+1963,Hanuri - Quán ăn Hàn Quốc - Cộng Hòa,TP.HCM,Quận 4,Nhà hàng,4.2,1650,51 Cộng HòaĐang mở cửa,,https://www.google.com/maps/place/Hanuri+-+Qu%C3%A1n+%C4%83n+H%C3%A0n+Qu%E1%BB%91c+-+C%E1%BB%99ng+H%C3%B2a
+1964,Chicken Plus Tôn Đản,TP.HCM,Quận 4,Nhà hàng,4.0,484,241 Tôn ĐảnĐang mở cửa,,https://www.google.com/maps/place/Chicken+Plus+T%C3%B4n+%C4%90%E1%BA%A3n
+1965,Busan Korean Food Lê Văn Sỹ,TP.HCM,Quận 4,Nhà hàng,3.9,1689,346 Đ. Lê Văn SỹNhà hàng món Hàn bình dânĐang mở cửa,,https://www.google.com/maps/place/Busan+Korean+Food+L%C3%AA+V%C4%83n+S%E1%BB%B9
+1966,Hancook Korean Fast Food,TP.HCM,Quận 4,Nhà hàng,4.0,1532,263 Nguyễn Tri PhươngĐang mở cửa,,https://www.google.com/maps/place/Hancook+Korean+Fast+Food
+1967,Hallyu Korean Fast Food,TP.HCM,Quận 4,Nhà hàng,4.3,691,125 Trần Minh QuyềnĐang mở cửa,,https://www.google.com/maps/place/Hallyu+Korean+Fast+Food
+1968,Busan Korean Food Lê Văn Duyệt,TP.HCM,Quận 4,Nhà hàng,3.7,988,5 Lê Văn DuyệtĐang mở cửa,,https://www.google.com/maps/place/Busan+Korean+Food+L%C3%AA+V%C4%83n+Duy%E1%BB%87t
+1969,Spicybox Vincom Thảo Điền,TP.HCM,Quận 4,Nhà hàng,4.4,809,161 Võ Nguyên GiápĐang mở cửa,,https://www.google.com/maps/place/Spicybox+Vincom+Th%E1%BA%A3o+%C4%90i%E1%BB%81n
+1970,Ốc Tô,TP.HCM,Quận 4,Quán ăn,4.1,353,224 Xóm ChiếuĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+T%C3%B4
+1971,Dookki Nowzone,TP.HCM,Quận 4,Nhà hàng,4.2,1372,235 Nguyễn Văn CừĐang mở cửa,,https://www.google.com/maps/place/Dookki+Nowzone
+1972,Hanuri Phan Văn Trị,TP.HCM,Quận 4,Nhà hàng,4.1,1347,530-532 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Hanuri+Phan+V%C4%83n+Tr%E1%BB%8B
+1973,MEAT & MEET,TP.HCM,Quận 4,Quán nướng/BBQ,4.1,3933,8 Lê Thị RiêngNhà hàng thời thượng nổi tiếng với món nướng HànĐang mở cửa,,https://www.google.com/maps/place/MEAT+%26+MEET
+1974,Cơm tấm Mai,TP.HCM,Quận 4,Cơm niêu/Quán cơm,4.2,571,129 Đoàn Văn BơĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+t%E1%BA%A5m+Mai
+1975,Hẻm Kitchen - Bếp Hẻm - Thai Food,TP.HCM,Quận 8,Nhà hàng,4.4,1468,157/36 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/H%E1%BA%BBm+Kitchen+-+B%E1%BA%BFp+H%E1%BA%BBm+-+Thai+Food
+1976,Nhà Hàng Con Voi Vàng,TP.HCM,Hai Bà Trưng,Nhà hàng,4.4,1188,34 Hai Bà TrưngĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Con+Voi+V%C3%A0ng
+1977,Som ตำ Thai (Som Tum Thai),TP.HCM,Quận 8,Nhà hàng,4.0,1436,29 Lê Thánh TônĐang mở cửa,,https://www.google.com/maps/place/Som+%E0%B8%95%E0%B8%B3+Thai+%28Som+Tum+Thai%29
+1978,Lạc Thái Restaurant,TP.HCM,Quận 8,Nhà hàng,4.3,1842,71/2 Mạc Thị BưởiĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A1c+Th%C3%A1i+Restaurant
+1979,Mama Thái,TP.HCM,Quận 8,Nhà hàng,3.8,1254,150/10 Nguyễn TrãiĐang mở cửa,,https://www.google.com/maps/place/Mama+Th%C3%A1i
+1980,TukTuk Thai Bistro,TP.HCM,Quận 8,Nhà hàng,4.4,1826,38 Lý Tự TrọngĐang mở cửa,,https://www.google.com/maps/place/TukTuk+Thai+Bistro
+1981,Thai House Restaurant,TP.HCM,Quận 8,Nhà hàng,4.2,881,47 Hậu GiangĐang mở cửa,,https://www.google.com/maps/place/Thai+House+Restaurant
+1982,Chilli Thái Thiso Mall Sala,TP.HCM,Quận 8,Nhà hàng,4.1,667,10 Mai Chí ThọĐang mở cửa,,https://www.google.com/maps/place/Chilli+Th%C3%A1i+Thiso+Mall+Sala
+1983,Nathalie's Thái Restaurant,TP.HCM,Quận 8,Nhà hàng,4.2,838,23 Bùi Bằng ĐoànĐang mở cửa,,https://www.google.com/maps/place/Nathalie%27s+Th%C3%A1i+Restaurant
+1984,Chang Cao Thắng,TP.HCM,Quận 8,Nhà hàng,4.2,858,6 Cao ThắngĐang mở cửa,,https://www.google.com/maps/place/Chang+Cao+Th%E1%BA%AFng
+1985,Gõ - Thai Noodles,TP.HCM,Quận 8,Quán phở/bún,3.7,409,94 Xuân ThủyĐang mở cửa,,https://www.google.com/maps/place/G%C3%B5+-+Thai+Noodles
+1986,Chilli Thái Vincom Thảo Điền,TP.HCM,Quận 8,Nhà hàng,4.1,402,161 Võ Nguyên GiápĐang mở cửa,,https://www.google.com/maps/place/Chilli+Th%C3%A1i+Vincom+Th%E1%BA%A3o+%C4%90i%E1%BB%81n
+1987,Chilli Thai - 93 Ly Tu Trong - Thai restaurant,TP.HCM,Quận 8,Nhà hàng,3.8,1404,93 Lý Tự TrọngĐang mở cửa,,https://www.google.com/maps/place/Chilli+Thai+-+93+Ly+Tu+Trong+-+Thai+restaurant
+1988,Ốc Tuyết quận 8,TP.HCM,Quận 8,Nhà hàng,4.1,1104,18 Đường số 4Đang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Tuy%E1%BA%BFt+qu%E1%BA%ADn+8
+1989,Chang - Modern Thai Cuisine Nguyễn Đức Cảnh,TP.HCM,Quận 8,Nhà hàng,4.1,449,"Mỹ Khánh 2, Nguyễn Đức CảnhĐang mở cửa",,https://www.google.com/maps/place/Chang+-+Modern+Thai+Cuisine+Nguy%E1%BB%85n+%C4%90%E1%BB%A9c+C%E1%BA%A3nh
+1990,Mì Cay Seoul Quận 8,TP.HCM,Quận 8,Quán phở/bún,4.0,829,90 Dương Quang ĐôngĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+Qu%E1%BA%ADn+8
+1991,Chilli Thái - Aeon Mall Tân Phú Celadon,TP.HCM,Quận 8,Nhà hàng,4.3,609,30 Tân ThắngĐang mở cửa,,https://www.google.com/maps/place/Chilli+Th%C3%A1i+-+Aeon+Mall+T%C3%A2n+Ph%C3%BA+Celadon
+1992,Chè Thái Ý Phương,TP.HCM,Quận 8,Quán ăn,3.7,4237,382 Nguyễn Tri PhươngQuán ăn cổ truyền bán chè địa phươngĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Th%C3%A1i+%C3%9D+Ph%C6%B0%C6%A1ng
+1993,Quán Ốc Thảo Quận 8 - (870 Tạ Quang Bửu),TP.HCM,Quận 8,Nhà hàng,4.1,1171,870 Tạ Quang BửuĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Th%E1%BA%A3o+Qu%E1%BA%ADn+8+-+%28870+T%E1%BA%A1+Quang+B%E1%BB%ADu%29
+1994,Popeyes Dương Bá Trạc,TP.HCM,Quận 8,Nhà hàng,4.2,1148,222 Bá TrạcĐang mở cửa,,https://www.google.com/maps/place/Popeyes+D%C6%B0%C6%A1ng+B%C3%A1+Tr%E1%BA%A1c
+1995,Gàu Vàng - Bún Thái Tomyum Kiểu HongKong,TP.HCM,Quận 8,Quán phở/bún,4.0,449,Đóng cửa vào 22:00,,https://www.google.com/maps/place/G%C3%A0u+V%C3%A0ng+-+B%C3%BAn+Th%C3%A1i+Tomyum+Ki%E1%BB%83u+HongKong
+1996,Làng Ốc,TP.HCM,Quận 8,Nhà hàng,4.2,646,"290C/43, Bá TrạcĐang mở cửa",,https://www.google.com/maps/place/L%C3%A0ng+%E1%BB%90c
+1997,Trung Tâm Văn hóa - Thể Thao Quận 8,TP.HCM,Quận 8,Quán ăn,4.2,597,6 Dương Quang ĐôngĐang mở cửa,,https://www.google.com/maps/place/Trung+T%C3%A2m+V%C4%83n+h%C3%B3a+-+Th%E1%BB%83+Thao+Qu%E1%BA%ADn+8
+1998,Papaxốt - Cơm xèo và bò nướng chảo - Phạm Hùng,TP.HCM,Quận 8,Quán nướng/BBQ,3.9,344,8A Đ. Phạm HùngĐang mở cửa,,https://www.google.com/maps/place/Papax%E1%BB%91t+-+C%C6%A1m+x%C3%A8o+v%C3%A0+b%C3%B2+n%C6%B0%E1%BB%9Bng+ch%E1%BA%A3o+-+Ph%E1%BA%A1m+H%C3%B9ng
+1999,POPEYES TUNG THIEN VUONG,TP.HCM,Quận 8,Nhà hàng,4.4,1312,311 Đ.Tùng Thiện VươngĐang mở cửa,,https://www.google.com/maps/place/POPEYES+TUNG+THIEN+VUONG
+2000,White Palace Phạm Văn Đồng,TP.HCM,Bình Chánh,Nhà hàng,4.3,3347,588 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/White+Palace+Ph%E1%BA%A1m+V%C4%83n+%C4%90%E1%BB%93ng
+2001,Bến Tàu Thủy Hiệp Bình Chánh,TP.HCM,Bình Chánh,Nhà hàng,4.2,473,70 Đ. số 10Đang mở cửa,,https://www.google.com/maps/place/B%E1%BA%BFn+T%C3%A0u+Th%E1%BB%A7y+Hi%E1%BB%87p+B%C3%ACnh+Ch%C3%A1nh
+2002,Cà Phê Chợt Nhớ,TP.HCM,Bình Chánh,Quán café,3.9,731,97 Đ. Số 23Đang mở cửa,,https://www.google.com/maps/place/C%C3%A0+Ph%C3%AA+Ch%E1%BB%A3t+Nh%E1%BB%9B
+2003,Bánh Ướt Lòng Gà Minh,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.0,358,877a Kha Vạn CânĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+%C6%AF%E1%BB%9Bt+L%C3%B2ng+G%C3%A0+Minh
+2004,Bánh cuốn Hải Nam,Hà Nội,Nam Từ Liêm,Tiệm bánh,3.8,1348,11A Cao ThắngĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+cu%E1%BB%91n+H%E1%BA%A3i+Nam
+2005,Bánh cuốn Nam Việt | Bánh cuốn Nguyễn Biểu | Bánh cuốn ngon quận 5,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.1,401,152 Nguyễn BiểuĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+cu%E1%BB%91n+Nam+Vi%E1%BB%87t+%7C+B%C3%A1nh+cu%E1%BB%91n+Nguy%E1%BB%85n+Bi%E1%BB%83u+%7C+B%C3%A1nh+cu%E1%BB%91n+ngon+qu%E1%BA%ADn+5
+2006,Bún Bò Huế Ngự Bình,Hà Nội,Cầu Giấy,Quán phở/bún,4.1,525,52 P. Dịch Vọng HậuĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+Ng%E1%BB%B1+B%C3%ACnh
+2007,Bún Bò Huế Trịnh - cs2,Hà Nội,Cầu Giấy,Quán phở/bún,4.3,2066,Đóng cửa vào 23:00,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+Tr%E1%BB%8Bnh+-+cs2
+2008,Bún Bò Huế Trịnh- CS1,Hà Nội,Cầu Giấy,Quán phở/bún,4.0,335,108BC2Đang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+Tr%E1%BB%8Bnh-+CS1
+2009,Bún Bò Huế O Hiền 2,Hà Nội,Cầu Giấy,Quán phở/bún,3.9,876,62 P. Trung KínhĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+O+Hi%E1%BB%81n+2
+2010,Bún Bò Huế 2Bro,Hà Nội,Cầu Giấy,Quán phở/bún,4.1,303,35 Trần Thái TôngĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+2Bro
+2011,Bún Chả Việt - Cầu Giấy - Cơ Sở 1,Hà Nội,Cầu Giấy,Quán phở/bún,3.9,519,2 Cầu GiấyĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+Vi%E1%BB%87t+-+C%E1%BA%A7u+Gi%E1%BA%A5y+-+C%C6%A1+S%E1%BB%9F+1
+2012,Bún chả Sinh Từ,Hà Nội,Cầu Giấy,Quán phở/bún,4.0,903,48 Trần Thái TôngĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+Sinh+T%E1%BB%AB
+2013,Bún chả sinh từ,Hà Nội,Cầu Giấy,Quán phở/bún,4.1,889,"Tòa A - Udic complex N04, P. Hoàng Đạo Thúy Trung HoàĐang mở cửa",,https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+sinh+t%E1%BB%AB
+2014,Quán Bò Nhúng Dấm 999,Hà Nội,Hai Bà Trưng,Quán phở/bún,3.7,932,48 P. Trần Xuân SoạnĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%B2+Nh%C3%BAng+D%E1%BA%A5m+999
+2015,Phở Lành,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.4,363,4 P. Nguyễn Thượng HiềnĐang mở cửa,,https://www.google.com/maps/place/Ph%E1%BB%9F+L%C3%A0nh
+2016,Kem Bơ Bánh Bèo,Hà Nội,Hai Bà Trưng,Quán café,4.4,439,90 P. Tô Hiến ThànhĐang mở cửa,,https://www.google.com/maps/place/Kem+B%C6%A1+B%C3%A1nh+B%C3%A8o
+2017,Nhà hàng 123 Kim Mã,Hà Nội,Ba Đình,Cơm niêu/Quán cơm,4.0,1211,365 P. Kim MãĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+123+Kim+M%C3%A3
+2018,Cơm niêu Singapore KOMBO - 46 Trần Đại Nghĩa,Hà Nội,Ba Đình,Cơm niêu/Quán cơm,3.7,786,46 Trần Đại NghĩaĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+ni%C3%AAu+Singapore+KOMBO+-+46+Tr%E1%BA%A7n+%C4%90%E1%BA%A1i+Ngh%C4%A9a
+2019,Nhà hàng Gia,Hà Nội,Gia Lâm,Nhà hàng,4.4,529,61 P. Văn MiếuSắp mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Gia
+2020,Trà Sữa ToCoToCo 104 Nhân Hòa,Hà Nội,Thanh Xuân,Trà sữa,4.1,312,104 P. Nhân HòaĐang mở cửa,+84845856674,https://www.google.com/maps/place/Tr%C3%A0+S%E1%BB%AFa+ToCoToCo+104+Nh%C3%A2n+H%C3%B2a
+2021,Starbucks Royal City,Hà Nội,Thanh Xuân,Quán café,4.2,408,"Tòa R3, SO-18, Phố Nguyễn TrãiĐang mở cửa",+842466664402,https://www.google.com/maps/place/Starbucks+Royal+City
+2022,Trung Tâm Sửa Chữa Điện Thoại 60s,Hà Nội,Thanh Xuân,Trà sữa,3.8,473,308 Nguyễn TrãiĐang mở cửa,+84964308308,https://www.google.com/maps/place/Trung+T%C3%A2m+S%E1%BB%ADa+Ch%E1%BB%AFa+%C4%90i%E1%BB%87n+Tho%E1%BA%A1i+60s
+2023,Ký Túc Xá Mễ Trì,Hà Nội,Thanh Xuân,Trà sữa,4.3,879,182 Lương Thế Vinh+84 24 3854 4466Trang webĐường đi,+842438544466,https://www.google.com/maps/place/K%C3%BD+T%C3%BAc+X%C3%A1+M%E1%BB%85+Tr%C3%AC
+2024,Circle K Giải Phóng,Hà Nội,Thanh Xuân,Trà sữa,3.3,341,288 Đ. Giải PhóngMở cả ngày,+842437100317,https://www.google.com/maps/place/Circle+K+Gi%E1%BA%A3i+Ph%C3%B3ng
+2025,Al Fresco's Láng Hạ,Hà Nội,Ba Đình,Nhà hàng,4.3,656,108K1 Láng HạĐang mở cửa,,https://www.google.com/maps/place/Al+Fresco%27s+L%C3%A1ng+H%E1%BA%A1
+2026,Domino's Pizza Giảng Võ,Hà Nội,Ba Đình,Nhà hàng,4.2,602,"Tầng 1, khu tập thể, C4 P. Giảng VõĐang mở cửa",,https://www.google.com/maps/place/Domino%27s+Pizza+Gi%E1%BA%A3ng+V%C3%B5
+2027,Daluva Restaurant,Hà Nội,Ba Đình,Nhà hàng,4.2,568,381 Đ. Nguyễn Văn CừĐang mở cửa,,https://www.google.com/maps/place/Daluva+Restaurant
+2028,Domino's Pizza Hàng Gai,Hà Nội,Ba Đình,Nhà hàng,4.0,1012,5-7 P. Hàng GaiĐang mở cửa,,https://www.google.com/maps/place/Domino%27s+Pizza+H%C3%A0ng+Gai
+2029,Al Fresco's Trần Thái Tông,Hà Nội,Ba Đình,Nhà hàng,4.4,769,"Số 106 lô C ô D5 khu ĐTM, Trần Thái TôngĐang mở cửa",,https://www.google.com/maps/place/Al+Fresco%27s+Tr%E1%BA%A7n+Th%C3%A1i+T%C3%B4ng
+2030,Hot Rock Cafe,Hà Nội,Ba Đình,Quán café,4.1,388,117A1 P. Giảng VõĐang mở cửa,,https://www.google.com/maps/place/Hot+Rock+Cafe
+2031,Muoi charcoal kitchen & bar,Hà Nội,Ba Đình,Quán nhậu/Bar,4.3,321,59C P. Nguyễn Khắc HiếuĐang mở cửa,,https://www.google.com/maps/place/Muoi+charcoal+kitchen+%26+bar
+2032,Al Fresco's Hoàng Ngân,Hà Nội,Ba Đình,Quán phở/bún,4.3,648,240 P. Hoàng NgânĐang mở cửa,,https://www.google.com/maps/place/Al+Fresco%27s+Ho%C3%A0ng+Ng%C3%A2n
+2033,LOTTE Mart Hà Nội Center,Hà Nội,Ba Đình,Quán ăn,4.3,6534,"Lotte Center HàNội, 54 đường P. Liễu GiaiĐang mở cửa",,https://www.google.com/maps/place/LOTTE+Mart+H%C3%A0+N%E1%BB%99i+Center
+2034,Pizza Hut,Hà Nội,Ba Đình,Nhà hàng,4.0,599,409 P. Kim MãBị đóng vĩnh viễn,,https://www.google.com/maps/place/Pizza+Hut
+2035,Showtime D12 Giảng Võ,Hà Nội,Ba Đình,Nhà hàng,4.3,463,D12 P. Giảng VõTạm thời đóng cửa,,https://www.google.com/maps/place/Showtime+D12+Gi%E1%BA%A3ng+V%C3%B5
+2036,Nuri Chicken,Hà Nội,Nam Từ Liêm,Nhà hàng,4.4,378,1 Ng. 120 P. Trần BìnhĐang mở cửa,,https://www.google.com/maps/place/Nuri+Chicken
+2037,Barsak Restaurant,Hà Nội,Nam Từ Liêm,Quán nhậu/Bar,4.0,556,"CT9 Sudico, 4 Đ. Đình ThônĐang mở cửa",,https://www.google.com/maps/place/Barsak+Restaurant
+2038,Papas' Chicken Mỹ Đình,Hà Nội,Nam Từ Liêm,Nhà hàng,4.1,641,B004Bị đóng vĩnh viễn,,https://www.google.com/maps/place/Papas%27+Chicken+M%E1%BB%B9+%C4%90%C3%ACnh
+2039,Manwah Aeon Mall Hà Đông,Hà Nội,Hà Đông,Nhà hàng,4.4,656,Unit T252 - 253Đang mở cửa,,https://www.google.com/maps/place/Manwah+Aeon+Mall+H%C3%A0+%C4%90%C3%B4ng
+2040,Tê Tê Chicken,Hà Nội,Hà Đông,Nhà hàng,3.1,616,156 P. Nguyễn Văn LộcĐang mở cửa,,https://www.google.com/maps/place/T%C3%AA+T%C3%AA+Chicken
+2041,Lotteria Tân Mai,Hà Nội,Hoàng Mai,Nhà hàng,4.1,752,"Toà Nhà Hòa Phát, 99 P. Tân MaiĐang mở cửa",,https://www.google.com/maps/place/Lotteria+T%C3%A2n+Mai
+2042,Lotteria Hoàng Cầu,Hà Nội,Hoàng Mai,Nhà hàng,4.2,1088,36 P. Hoàng CầuĐang mở cửa,,https://www.google.com/maps/place/Lotteria+Ho%C3%A0ng+C%E1%BA%A7u
+2043,Nhà Hàng Gà Mạnh Hoạch Cốm Vòng Duy Tân,Hà Nội,Hoàng Mai,Nhà hàng,3.9,300,51 Cốm VòngĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+G%C3%A0+M%E1%BA%A1nh+Ho%E1%BA%A1ch+C%E1%BB%91m+V%C3%B2ng+Duy+T%C3%A2n
+2044,Lotteria Hoàng Quốc Việt,Hà Nội,Hoàng Mai,Nhà hàng,4.1,487,391 Hoàng Quốc ViệtĐang mở cửa,,https://www.google.com/maps/place/Lotteria+Ho%C3%A0ng+Qu%E1%BB%91c+Vi%E1%BB%87t
+2045,Lotteria Bạch Mai,Hà Nội,Hoàng Mai,Nhà hàng,4.3,1621,437 P. Bạch MaiĐang mở cửa,,https://www.google.com/maps/place/Lotteria+B%E1%BA%A1ch+Mai
+2046,Hansarang Korean Fast Food,Hà Nội,Hoàng Mai,Nhà hàng,4.1,390,464 P. Bạch MaiĐang mở cửa,,https://www.google.com/maps/place/Hansarang+Korean+Fast+Food
+2047,Lotteria Hoàng Đạo Thúy,Hà Nội,Hoàng Mai,Nhà hàng,4.4,985,"Lô Thương Mại Tầng 1 - Tòa Nhà 17T3, 29 P. Hoàng Đạo ThúyĐang mở cửa",,https://www.google.com/maps/place/Lotteria+Ho%C3%A0ng+%C4%90%E1%BA%A1o+Th%C3%BAy
+2048,Lotteria Lĩnh Nam,Hà Nội,Hoàng Mai,Nhà hàng,4.1,865,87 Đ. Lĩnh NamĐang mở cửa,,https://www.google.com/maps/place/Lotteria+L%C4%A9nh+Nam
+2049,Lotteria Nguyễn Khánh Toàn,Hà Nội,Hoàng Mai,Nhà hàng,4.4,2006,118 Đ. Nguyễn Khánh ToànĐang mở cửa,,https://www.google.com/maps/place/Lotteria+Nguy%E1%BB%85n+Kh%C3%A1nh+To%C3%A0n
+2050,Cháo sườn Ông Tạ,TP.HCM,Tân Phú,Quán ăn,3.9,315,302 Phạm Văn HaiĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+s%C6%B0%E1%BB%9Dn+%C3%94ng+T%E1%BA%A1
+2051,Quán Cháo Lòng 374,TP.HCM,Tân Phú,Nhà hàng,3.9,851,374 Đ. Lê Văn SỹĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Ch%C3%A1o+L%C3%B2ng+374
+2052,Phở Dũng,TP.HCM,Quận 8,Quán phở/bún,4.2,343,23 Đ. Dã TượngĐang mở cửa,,https://www.google.com/maps/place/Ph%E1%BB%9F+D%C5%A9ng
+2053,Nướng Tự Do,Hà Nội,Hai Bà Trưng,Quán nướng/BBQ,4.3,1189,67 Phó Đức ChínhĐang mở cửa,,https://www.google.com/maps/place/N%C6%B0%E1%BB%9Bng+T%E1%BB%B1+Do
+2054,Quán nhậu Tự Do,Hà Nội,Hai Bà Trưng,Quán nhậu/Bar,4.4,855,505 P. Minh KhaiĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+nh%E1%BA%ADu+T%E1%BB%B1+Do
+2055,Roxa Beer,Hà Nội,Hai Bà Trưng,Quán nhậu/Bar,4.0,332,478 P. Minh KhaiĐang mở cửa,,https://www.google.com/maps/place/Roxa+Beer
+2056,Miss Homemade cơ sở 1,Hà Nội,Hai Bà Trưng,Quán nhậu/Bar,3.9,305,71A P. Hồng MaiĐang mở cửa,,https://www.google.com/maps/place/Miss+Homemade+c%C6%A1+s%E1%BB%9F+1
+2057,BÒ NÉ 68 THÀNH NHÂN,TP.HCM,Quận 1,Nhà hàng,3.7,681,285 Hẻm 47/52 Bùi Đình TúyĐang mở cửa,,https://www.google.com/maps/place/B%C3%92+N%C3%89+68+TH%C3%80NH+NH%C3%82N
+2058,Nhà hàng Trung Hoa SHANG GARDEN PHÚ MỸ HƯNG,TP.HCM,Nhà Bè,Nhà hàng,4.2,374,23 Nguyễn Khắc ViệnĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Trung+Hoa+SHANG+GARDEN+PH%C3%9A+M%E1%BB%B8+H%C6%AFNG
+2059,Dim Tu Tac Topaz City,TP.HCM,Nhà Bè,Nhà hàng,4.4,3048,"Toà B2, Topaz City, 39 Cao LỗĐang mở cửa",,https://www.google.com/maps/place/Dim+Tu+Tac+Topaz+City
+2060,Nhà hàng hải sản & lẩu Yeebo (Quận 7) - Yeebo Seafood and Hotpot Restaurant (District 7),TP.HCM,Nhà Bè,Quán lẩu,4.2,734,109 Đ. Tôn Dật TiênĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+h%E1%BA%A3i+s%E1%BA%A3n+%26+l%E1%BA%A9u+Yeebo+%28Qu%E1%BA%ADn+7%29+-+Yeebo+Seafood+and+Hotpot+Restaurant+%28District+7%29
+2061,Golden Jade,TP.HCM,Nhà Bè,Nhà hàng,4.2,976,1058 Đường Nguyễn Văn LinhĐang mở cửa,,https://www.google.com/maps/place/Golden+Jade
+2062,Cá Nướng 79,TP.HCM,Nhà Bè,Quán nướng/BBQ,4.0,610,27C Bàn CờĐang mở cửa,,https://www.google.com/maps/place/C%C3%A1+N%C6%B0%E1%BB%9Bng+79
+2063,HOSHI SUSHI,TP.HCM,Quận 8,Nhà hàng,4.4,668,29 Đ. Bàu CátĐang mở cửa,,https://www.google.com/maps/place/HOSHI+SUSHI
+2064,Quán Nhật AGECHAN,TP.HCM,Quận 8,Nhà hàng,4.4,517,814 Nguyễn KiệmNhà hàng bình dân phục vụ các món Nhật đặc trưngĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Nh%E1%BA%ADt+AGECHAN
+2065,Nhà Hàng Hương Huyền Xả Gió,TP.HCM,Quận 8,Nhà hàng,4.3,456,7h Bùi Minh TrựcĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+H%C6%B0%C6%A1ng+Huy%E1%BB%81n+X%E1%BA%A3+Gi%C3%B3
+2066,Sushi 88,TP.HCM,Quận 8,Nhà hàng,4.2,1689,44-46 Đường Số 14Đang mở cửa,,https://www.google.com/maps/place/Sushi+88
+2067,Towa - Japanese Cuisine & Lounge,TP.HCM,Quận 8,Nhà hàng,4.4,878,"Tầng 28, Sedona Suites, 94 Nam Kỳ Khởi NghĩaĐang mở cửa",,https://www.google.com/maps/place/Towa+-+Japanese+Cuisine+%26+Lounge
+2068,"Givral Bakery 322A Phạm Hùng, TP.HCM",TP.HCM,Quận 8,Tiệm bánh,4.2,333,322A Đ. Phạm HùngĐang mở cửa,,"https://www.google.com/maps/place/Givral+Bakery+322A+Ph%E1%BA%A1m+H%C3%B9ng,+TP.HCM"
+2069,Quán A Nhỏ 2,TP.HCM,Quận 2,Quán nhậu/Bar,4.4,876,210 Nguyễn Duy TrinhĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+A+Nh%E1%BB%8F+2
+2070,CỎ Garden,TP.HCM,Quận 2,Quán nhậu/Bar,4.3,649,74-76 Trần NãoĐang mở cửa,,https://www.google.com/maps/place/C%E1%BB%8E+Garden
+2071,Hẻm Ăn Vặt 76,TP.HCM,Hai Bà Trưng,Quán ăn,3.8,1361,76 Hai Bà TrưngĐang mở cửa,,https://www.google.com/maps/place/H%E1%BA%BBm+%C4%82n+V%E1%BA%B7t+76
+2072,Quán Hột Vịt Lộn Kim Thảo,TP.HCM,Quận 2,Nhà hàng,4.1,1701,104 Xuân ThủyĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+H%E1%BB%99t+V%E1%BB%8Bt+L%E1%BB%99n+Kim+Th%E1%BA%A3o
+2073,Tiệm Xôi Mềm - CN Thảo Điền,TP.HCM,Quận 2,Nhà hàng,4.4,707,28 Thảo ĐiềnĐang mở cửa,,https://www.google.com/maps/place/Ti%E1%BB%87m+X%C3%B4i+M%E1%BB%81m+-+CN+Th%E1%BA%A3o+%C4%90i%E1%BB%81n
+2074,Cửa hàng bánh gối Lý Quốc Sư,Hà Nội,Hoàn Kiếm,Tiệm bánh,4.3,868,52 P. Lý Quốc SưĐang mở cửa,,https://www.google.com/maps/place/C%E1%BB%ADa+h%C3%A0ng+b%C3%A1nh+g%E1%BB%91i+L%C3%BD+Qu%E1%BB%91c+S%C6%B0
+2075,Cơm chay Hà Thành,Hà Nội,Thanh Xuân,Cơm niêu/Quán cơm,4.2,317,17 Ngõ 73 Giang Văn MinhĐang mở cửa,,https://www.google.com/maps/place/C%C6%A1m+chay+H%C3%A0+Th%C3%A0nh
+2076,"Sushi Hokkaido Sachi - Lotte Mall West Lake, Ha Noi",Hà Nội,Tây Hồ,Nhà hàng,4.4,803,272 Đ. Võ Chí CôngĐang mở cửa,,"https://www.google.com/maps/place/Sushi+Hokkaido+Sachi+-+Lotte+Mall+West+Lake,+Ha+Noi"
+2077,Cháo Ếch Singapore 111 Láng Hạ,Hà Nội,Đống Đa,Nhà hàng,4.3,369,111 Láng HạĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+%E1%BA%BEch+Singapore+111+L%C3%A1ng+H%E1%BA%A1
+2078,Chè Miss Đác chi nhánh 2,Hà Nội,Hoàng Mai,Nhà hàng,4.2,366,111b Hoàng SaĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Miss+%C4%90%C3%A1c+chi+nh%C3%A1nh+2
+2079,Chè Khúc Bạch Thanh,Hà Nội,Hoàng Mai,Quán ăn,4.3,1596,361 Hoàng SaQuán ăn dân dã bán chè trái cây mát lạnhĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+Kh%C3%BAc+B%E1%BA%A1ch+Thanh
+2080,Quán Chè Mỹ,Hà Nội,Hoàng Mai,Nhà hàng,4.0,665,168A Nguyễn Văn ĐậuĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Ch%C3%A8+M%E1%BB%B9
+2081,Bangkok Thai Kitchen,Hà Nội,Ba Đình,Nhà hàng,3.9,327,15c P. Đào TấnĐang mở cửa,+842462938009,https://www.google.com/maps/place/Bangkok+Thai+Kitchen
+2082,Bún Bò Hoa Lâm số 1,Hà Nội,Gia Lâm,Quán phở/bún,3.9,503,69/54 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+B%C3%B2+Hoa+L%C3%A2m+s%E1%BB%91+1
+2083,Bánh mì Minh Châu,TP.HCM,Quận 4,Tiệm bánh,3.9,302,114 Hoàng DiệuĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+m%C3%AC+Minh+Ch%C3%A2u
+2084,Bánh Mì Như Lan,TP.HCM,Quận 4,Tiệm bánh,3.8,1800,68 Hàm NghiĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+M%C3%AC+Nh%C6%B0+Lan
+2085,Hỷ Lâm Môn Bakery - Hoàng Diệu,TP.HCM,Quận 4,Tiệm bánh,4.2,319,315 Hoàng DiệuĐang mở cửa,,https://www.google.com/maps/place/H%E1%BB%B7+L%C3%A2m+M%C3%B4n+Bakery+-+Ho%C3%A0ng+Di%E1%BB%87u
+2086,TOUS les JOURS - Khánh Hội,TP.HCM,Quận 4,Tiệm bánh,4.2,728,201 Khánh HộiĐang mở cửa,,https://www.google.com/maps/place/TOUS+les+JOURS+-+Kh%C3%A1nh+H%E1%BB%99i
+2087,Khu Nghỉ Dưỡng Villa H2O,TP.HCM,Hóc Môn,Buffet,3.9,759,4C Đ. Đặng Thúc VịnhĐang mở cửa,,https://www.google.com/maps/place/Khu+Ngh%E1%BB%89+D%C6%B0%E1%BB%A1ng+Villa+H2O
+2088,Chang - Modern Thai Cuisine Đường Số 7 Bình Tân,TP.HCM,Bình Tân,Nhà hàng,4.2,424,305 – 307 Đường số 7Đang mở cửa,,https://www.google.com/maps/place/Chang+-+Modern+Thai+Cuisine+%C4%90%C6%B0%E1%BB%9Dng+S%E1%BB%91+7+B%C3%ACnh+T%C3%A2n
+2089,Tanchou Bình Tân - Quán ăn Nhật Bản,TP.HCM,Bình Tân,Nhà hàng,4.4,371,136 Đường số 7Đang mở cửa,,https://www.google.com/maps/place/Tanchou+B%C3%ACnh+T%C3%A2n+-+Qu%C3%A1n+%C4%83n+Nh%E1%BA%ADt+B%E1%BA%A3n
+2090,Xíu Cua Quán,TP.HCM,Bình Tân,Nhà hàng,4.1,342,461 Đ. Tên LửaĐang mở cửa,,https://www.google.com/maps/place/X%C3%ADu+Cua+Qu%C3%A1n
+2091,Thai Deli Hàm Nghi,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.2,1541,"Số 2 lô TT01, Moncity, P. Hàm NghiĐang mở cửa",,https://www.google.com/maps/place/Thai+Deli+H%C3%A0m+Nghi
+2092,Nhà Hàng Nhật Bản Takumi,Hà Nội,Ba Đình,Nhà hàng,4.3,758,95 Linh LangĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Nh%E1%BA%ADt+B%E1%BA%A3n+Takumi
+2093,Nhậu Đồng Phê,Hà Nội,Hoàn Kiếm,Quán nhậu/Bar,4.4,527,04 P. Phùng HưngĐang mở cửa,+84859693993,https://www.google.com/maps/place/Nh%E1%BA%ADu+%C4%90%E1%BB%93ng+Ph%C3%AA
+2094,Quán Bia Hơi Bát Đàn,Hà Nội,Hoàn Kiếm,Quán nhậu/Bar,4.2,887,P. Bát Đàn/50 P. Hàng BồĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Bia+H%C6%A1i+B%C3%A1t+%C4%90%C3%A0n
+2095,Bia Hơi Đất Mỏ,Hà Nội,Hà Đông,Quán nhậu/Bar,4.0,346,222 P. Nguyễn Văn LộcĐang mở cửa,+84392684652,https://www.google.com/maps/place/Bia+H%C6%A1i+%C4%90%E1%BA%A5t+M%E1%BB%8F
+2096,Mường Khương Quán,Hà Nội,Tây Hồ,Quán nhậu/Bar,4.0,801,447a Đ. Lạc Long QuânMở cả ngày,,https://www.google.com/maps/place/M%C6%B0%E1%BB%9Dng+Kh%C6%B0%C6%A1ng+Qu%C3%A1n
+2097,Beer 2ku,Hà Nội,Tây Hồ,Quán nhậu/Bar,3.5,394,99 P. Nguyễn Đình ThiĐang mở cửa,,https://www.google.com/maps/place/Beer+2ku
+2098,Quán Bia Đức Thiệu,Hà Nội,Tây Hồ,Quán nhậu/Bar,3.9,2935,Linh Lang/62 P. Phan Kế BínhĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Bia+%C4%90%E1%BB%A9c+Thi%E1%BB%87u
+2099,Bánh Ướt Ban Mê Giang Vương - Tôn Thất Tùng,TP.HCM,Quận 1,Tiệm bánh,4.4,644,10 Tôn Thất TùngĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+%C6%AF%E1%BB%9Bt+Ban+M%C3%AA+Giang+V%C6%B0%C6%A1ng+-+T%C3%B4n+Th%E1%BA%A5t+T%C3%B9ng
+2100,Bánh Cuốn Hồng Hạnh,TP.HCM,Quận 1,Tiệm bánh,3.8,1589,17A Nguyễn Thị Minh KhaiMở cả ngày,,https://www.google.com/maps/place/B%C3%A1nh+Cu%E1%BB%91n+H%E1%BB%93ng+H%E1%BA%A1nh
+2101,Bánh ướt thịt nướng Ban Mê,TP.HCM,Quận 1,Tiệm bánh,4.0,430,22 Đ. Cao Bá NhạĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+%C6%B0%E1%BB%9Bt+th%E1%BB%8Bt+n%C6%B0%E1%BB%9Bng+Ban+M%C3%AA
+2102,Bánh Cuốn Ý Thiên,TP.HCM,Quận 1,Tiệm bánh,4.2,350,274 Bà HạtĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+Cu%E1%BB%91n+%C3%9D+Thi%C3%AAn
+2103,Bánh cuốn Thiên Hương,TP.HCM,Quận 1,Tiệm bánh,4.1,1530,179A 3 Tháng 2Đang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+cu%E1%BB%91n+Thi%C3%AAn+H%C6%B0%C6%A1ng
+2104,Bánh Ướt Ban Mê Giang Vương - Vũ Huy Tấn,TP.HCM,Quận 1,Tiệm bánh,4.2,2012,86/23 Vũ Huy TấnQuán bánh ướt bình dân cho khách lựa chọn nhânĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+%C6%AF%E1%BB%9Bt+Ban+M%C3%AA+Giang+V%C6%B0%C6%A1ng+-+V%C5%A9+Huy+T%E1%BA%A5n
+2105,The Pizza Company Nguyễn Thị Minh Khai,TP.HCM,Quận 3,Nhà hàng,4.2,1079,506 - 508 Nguyễn Thị Minh KhaiNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai
+2106,The PIZZA Company Lê Văn Sỹ,TP.HCM,Quận 3,Nhà hàng,4.1,906,333 Đ. Lê Văn SỹNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+PIZZA+Company+L%C3%AA+V%C4%83n+S%E1%BB%B9
+2107,Tiệm Bò Lắc Lư,TP.HCM,Tân Bình,Quán nướng/BBQ,4.4,724,36 Đ. Vườn LàiĐang mở cửa,,https://www.google.com/maps/place/Ti%E1%BB%87m+B%C3%B2+L%E1%BA%AFc+L%C6%B0
+2108,Gardenia,Hà Nội,Nam Từ Liêm,Nhà hàng,4.4,762,Đóng cửa vào 21:00,,https://www.google.com/maps/place/Gardenia
+2109,Ma Dang,Hà Nội,Nam Từ Liêm,Quán nướng/BBQ,4.4,727,Đóng cửa vào 22:30,,https://www.google.com/maps/place/Ma+Dang
+2110,Nhà hàng Nam Me,Hà Nội,Nam Từ Liêm,Nhà hàng,4.4,329,107 CT5 Mỹ ĐìnhĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Nam+Me
+2111,Nhà Hàng Sông Hồng,Hà Nội,Nam Từ Liêm,Nhà hàng,4.2,611,Ngõ 145 Đ. Đình ThônĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+S%C3%B4ng+H%E1%BB%93ng
+2112,KFC Nguyễn Trường Tộ - Hà Nội,Hà Nội,Ba Đình,Nhà hàng,4.4,1581,"Khách sạn Thăng Long - Tây Ban Nha, P. Hàng Bún/34 P. Nguyễn Trung TrựcChuỗi nhà hàng gà ránĐang mở cửa",+842439275812,https://www.google.com/maps/place/KFC+Nguy%E1%BB%85n+Tr%C6%B0%E1%BB%9Dng+T%E1%BB%99+-+H%C3%A0+N%E1%BB%99i
+2113,Lotteria Hồ Tây,Hà Nội,Ba Đình,Nhà hàng,4.4,2405,2A P. Trấn VũĐang mở cửa,,https://www.google.com/maps/place/Lotteria+H%E1%BB%93+T%C3%A2y
+2114,Lotteria Kim Mã,Hà Nội,Ba Đình,Nhà hàng,4.4,2104,1 P. Núi TrúcĐang mở cửa,+8419006778,https://www.google.com/maps/place/Lotteria+Kim+Ma%CC%83
+2115,KFC Mỹ Đình,Hà Nội,Ba Đình,Nhà hàng,4.4,2175,1 P. Nguyễn Cơ ThạchChuỗi nhà hàng gà ránĐang mở cửa,+8419006886,https://www.google.com/maps/place/KFC+M%E1%BB%B9+%C4%90%C3%ACnh
+2116,Lotteria Bà Triệu,Hà Nội,Ba Đình,Nhà hàng,4.4,2302,154 Bà TriệuĐang mở cửa,+8419006778,https://www.google.com/maps/place/Lotteria+Ba%CC%80+Tri%C3%AA%CC%A3u
+2117,Gà36 Đào Tấn,Hà Nội,Ba Đình,Nhà hàng,4.1,477,31A P. Đào TấnĐang mở cửa,+842437605599,https://www.google.com/maps/place/G%C3%A036+%C4%90%C3%A0o+T%E1%BA%A5n
+2118,Wallace Kim Mã,Hà Nội,Ba Đình,Nhà hàng,4.1,365,303 P. Kim MãĐang mở cửa,+84356077887,https://www.google.com/maps/place/Wallace+Kim+M%C3%A3
+2119,Cơm Gà Quay,Hà Nội,Ba Đình,Cơm niêu/Quán cơm,4.1,423,29 Bà TriệuĐang mở cửa,+84902231685,https://www.google.com/maps/place/C%C6%A1m+G%C3%A0+Quay
+2120,Mokchang - Láng Hạ,Hà Nội,Ba Đình,Nhà hàng,4.4,576,14-16/81 Láng HạĐang mở cửa,+84964920290,https://www.google.com/maps/place/Mokchang+-+L%C3%A1ng+H%E1%BA%A1
+2121,Nhà Hàng Thiên Ân - Thượng đỉnh Gà ngon,Hà Nội,Ba Đình,Nhà hàng,3.8,307,305 Trần Đại NghĩaĐang mở cửa,+84846303333,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Thi%C3%AAn+%C3%82n+-+Th%C6%B0%E1%BB%A3ng+%C4%91%E1%BB%89nh+G%C3%A0+ngon
+2122,Nhà hàng chay Hạnh Nguyện,TP.HCM,Quận 9,Nhà hàng,4.3,498,Số 06 D. Hiền VươngĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+chay+H%E1%BA%A1nh+Nguy%E1%BB%87n
+2123,Quán Cơm Chay Thiện Duyên,TP.HCM,Quận 9,Cơm niêu/Quán cơm,4.4,309,số 9 Man ThiệnĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+C%C6%A1m+Chay+Thi%E1%BB%87n+Duy%C3%AAn
+2124,Tokyo Deli Sushi Tên Lửa,TP.HCM,Bình Tân,Nhà hàng,3.9,839,306 - 308 Đ. Tên LửaĐang mở cửa,,https://www.google.com/maps/place/Tokyo+Deli+Sushi+T%C3%AAn+L%E1%BB%ADa
+2125,Nhà hàng Thạch Hãn,TP.HCM,Quận 7,Nhà hàng,4.3,519,115 Đ. Lâm Văn BềnĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Th%E1%BA%A1ch+H%C3%A3n
+2126,Nhà hàng hải sản Hương Lúa 9,TP.HCM,Quận 7,Nhà hàng,4.1,388,11- 17 Đ. Số 65Đang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+h%E1%BA%A3i+s%E1%BA%A3n+H%C6%B0%C6%A1ng+L%C3%BAa+9
+2127,Hoàng Ty Premium Restaurant,TP.HCM,Quận 7,Nhà hàng,4.4,406,Đường số 41Đang mở cửa,,https://www.google.com/maps/place/Ho%C3%A0ng+Ty+Premium+Restaurant
+2128,NHÀ HÀNG HƯƠNG LÚA 8,TP.HCM,Quận 7,Nhà hàng,4.0,810,2 Nguyễn Hữu ThọĐang mở cửa,,https://www.google.com/maps/place/NH%C3%80+H%C3%80NG+H%C6%AF%C6%A0NG+L%C3%9AA+8
+2129,Ẩm Thực Sinh Thái Sông Quê 5,TP.HCM,Quận 7,Nhà hàng,4.0,1175,187 Đ. Đào TríĐang mở cửa,,https://www.google.com/maps/place/%E1%BA%A8m+Th%E1%BB%B1c+Sinh+Th%C3%A1i+S%C3%B4ng+Qu%C3%AA+5
+2130,Nhà Hàng Hàn Quốc Gogizip BBQ,TP.HCM,Quận 7,Quán nướng/BBQ,4.3,350,93 Đ. Phạm Văn NghịĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+H%C3%A0n+Qu%E1%BB%91c+Gogizip+BBQ
+2131,Mì Cay SEOUL Quận 7 - 518 Nguyễn Thị Thập,TP.HCM,Quận 7,Quán phở/bún,3.8,769,518 Nguyễn Thị ThậpĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+SEOUL+Qu%E1%BA%ADn+7+-+518+Nguy%E1%BB%85n+Th%E1%BB%8B+Th%E1%BA%ADp
+2132,Ẩm Thực Sân Vườn Sông Thương,TP.HCM,Quận 7,Nhà hàng,3.9,893,62 Đ. Số 77Đang mở cửa,,https://www.google.com/maps/place/%E1%BA%A8m+Th%E1%BB%B1c+S%C3%A2n+V%C6%B0%E1%BB%9Dn+S%C3%B4ng+Th%C6%B0%C6%A1ng
+2133,Nhà Hàng Thuần Chay Đóa Sen Vàng Quận 7,TP.HCM,Quận 7,Nhà hàng,4.4,1050,Đ. số 10/226 Mỹ Kim 2Đang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Thu%E1%BA%A7n+Chay+%C4%90%C3%B3a+Sen+V%C3%A0ng+Qu%E1%BA%ADn+7
+2134,Bò Lá Lốt Tân Quy,TP.HCM,Quận 7,Nhà hàng,4.1,973,24 Đường 67Đang mở cửa,,https://www.google.com/maps/place/B%C3%B2+L%C3%A1+L%E1%BB%91t+T%C3%A2n+Quy
+2135,Quán Bia Sệt - SỐ 2 NGUYỄN HỮU THỌ,TP.HCM,Quận 7,Quán nhậu/Bar,4.2,1466,2 Nguyễn Hữu ThọĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Bia+S%E1%BB%87t+-+S%E1%BB%90+2+NGUY%E1%BB%84N+H%E1%BB%AEU+TH%E1%BB%8C
+2136,Tokyo Deli Sushi Lê Đại Hành,TP.HCM,Quận 11,Nhà hàng,4.1,544,"Trung Tâm Thương Mại (Tầng 1) Cao Ốc The Emporium, 184 Lê Đại HànhĐang mở cửa",,https://www.google.com/maps/place/Tokyo+Deli+Sushi+L%C3%AA+%C4%90%E1%BA%A1i+H%C3%A0nh
+2137,Bánh tráng cuốn thịt heo - Cuốn Sen CS2,Hà Nội,Hà Đông,Tiệm bánh,4.4,599,LK6D/6 P. Nguyễn Văn LộcĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+tr%C3%A1ng+cu%E1%BB%91n+th%E1%BB%8Bt+heo+-+Cu%E1%BB%91n+Sen+CS2
+2138,Trung tâm Hội nghị - Tiệc Cưới Long Biên Palace_Sân Golf Tân Sơn Nhất,Hà Nội,Long Biên,Nhà hàng,4.3,1345,6 Tân SơnĐang mở cửa,,https://www.google.com/maps/place/Trung+t%C3%A2m+H%E1%BB%99i+ngh%E1%BB%8B+-+Ti%E1%BB%87c+C%C6%B0%E1%BB%9Bi+Long+Bi%C3%AAn+Palace_S%C3%A2n+Golf+T%C3%A2n+S%C6%A1n+Nh%E1%BA%A5t
+2139,Quán Phanh Mít - Bún Bò Huế & Bún Gà Ao Sen,Hà Nội,Hà Đông,Quán phở/bún,4.3,431,4a Ngõ 3 Ao SenĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Phanh+M%C3%ADt+-+B%C3%BAn+B%C3%B2+Hu%E1%BA%BF+%26+B%C3%BAn+G%C3%A0+Ao+Sen
+2140,Chè khúc bạch Linh Linhh,Hà Nội,Long Biên,Quán ăn,4.4,351,12 P. Đường ThànhĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A8+kh%C3%BAc+b%E1%BA%A1ch+Linh+Linhh
+2141,Café Gốm,Hà Nội,Long Biên,Quán café,4.1,451,"2VPJ+J9X, P. Lâm HạĐang mở cửa",,https://www.google.com/maps/place/Caf%C3%A9+G%E1%BB%91m
+2142,Nghiền CAFE KoiLand,Hà Nội,Long Biên,Quán café,4.4,448,94 P. Hồng TiếnĐang mở cửa,,https://www.google.com/maps/place/Nghi%E1%BB%81n+CAFE+KoiLand
+2143,Serein Cafe&lounge,Hà Nội,Long Biên,Quán café,4.0,1039,16 Tập thể Ga Long BiênĐang mở cửa,,https://www.google.com/maps/place/Serein+Cafe%26lounge
+2144,The LOBI coffee,Hà Nội,Long Biên,Quán café,4.1,394,2 Ngọc LâmĐang mở cửa,,https://www.google.com/maps/place/The+LOBI+coffee
+2145,Phê La - Nguyễn Văn Cừ,Hà Nội,Long Biên,Quán café,3.9,559,453 Đ. Nguyễn Văn CừĐang mở cửa,,https://www.google.com/maps/place/Ph%C3%AA+La+-+Nguy%E1%BB%85n+V%C4%83n+C%E1%BB%AB
+2146,AN café – Bồ Đề,Hà Nội,Long Biên,Quán café,4.4,370,"dự án 319, 62-63Đang mở cửa",,https://www.google.com/maps/place/AN+caf%C3%A9+%E2%80%93+B%E1%BB%93+%C4%90%E1%BB%81
+2147,DIEUHOUSE-Bar&Cafe,Hà Nội,Long Biên,Quán café,4.4,306,20 Ngõ 465 đường Ngọc ThụyĐang mở cửa,,https://www.google.com/maps/place/DIEUHOUSE-Bar%26Cafe
+2148,Starbucks Aeon Mall Long Biên,Hà Nội,Long Biên,Quán café,4.2,308,"TTTM Aeon Mall, 27 Đ. Cổ LinhĐang mở cửa",,https://www.google.com/maps/place/Starbucks+Aeon+Mall+Long+Bi%C3%AAn
+2149,Mì Cay NAGA Dĩ An,Hà Nội,Nam Từ Liêm,Quán phở/bún,3.7,470,98 Đường GS1Đang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+NAGA+D%C4%A9+An
+2150,Gia Đình Quán Ngon - Bánh Xèo Nem Lụi,Hà Nội,Ba Đình,Tiệm bánh,3.8,430,153A Đội CấnĐang mở cửa,+84906112882,https://www.google.com/maps/place/Gia+%C4%90%C3%ACnh+Qu%C3%A1n+Ngon+-+B%C3%A1nh+X%C3%A8o+Nem+L%E1%BB%A5i
+2151,Buffet Cửu Vân Long Premium - Vincom Quang Trung,TP.HCM,Gò Vấp,Buffet,4.0,631,"TTTM Vincom Plaza, 190 Quang TrungĐang mở cửa",,https://www.google.com/maps/place/Buffet+C%E1%BB%ADu+V%C3%A2n+Long+Premium+-+Vincom+Quang+Trung
+2152,Quán Cánh Đồng,TP.HCM,Gò Vấp,Buffet,3.8,314,14 Đường Dương Quảng HàmMở cả ngày,,https://www.google.com/maps/place/Qu%C3%A1n+C%C3%A1nh+%C4%90%E1%BB%93ng
+2153,N’rona Buffet Hải Sản,TP.HCM,Gò Vấp,Buffet,4.4,861,242 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/N%E2%80%99rona+Buffet+H%E1%BA%A3i+S%E1%BA%A3n
+2154,Dookki Vincom Phan Văn Trị,TP.HCM,Gò Vấp,Buffet,4.4,2288,"Vincom plaza, 12 Đ. Phan Văn TrịĐang mở cửa",,https://www.google.com/maps/place/Dookki+Vincom+Phan+V%C4%83n+Tr%E1%BB%8B
+2155,Ẩm Thực Chay THIÊN KIM,TP.HCM,Gò Vấp,Buffet,4.2,371,359 Nguyễn Văn KhốiĐang mở cửa,,https://www.google.com/maps/place/%E1%BA%A8m+Th%E1%BB%B1c+Chay+THI%C3%8AN+KIM
+2156,Vincom Plaza Quang Trung,TP.HCM,Gò Vấp,Buffet,4.3,4220,190 Quang TrungTrung tâm mua sắm có nhà hàng bình dânĐang mở cửa,,https://www.google.com/maps/place/Vincom+Plaza+Quang+Trung
+2157,Khoai Bistro Gò Vấp,TP.HCM,Gò Vấp,Buffet,4.2,478,405/9 Đ. Thống NhấtĐang mở cửa,,https://www.google.com/maps/place/Khoai+Bistro+G%C3%B2+V%E1%BA%A5p
+2158,Quán Hải Sản Cô Chủ Nhỏ,TP.HCM,Hóc Môn,Quán phở/bún,3.9,646,6/7B Đường Trương Thị HaiĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+H%E1%BA%A3i+S%E1%BA%A3n+C%C3%B4+Ch%E1%BB%A7+Nh%E1%BB%8F
+2159,Quán Liên,TP.HCM,Hóc Môn,Quán phở/bún,4.0,819,34 4 Khu Phố 8-14Đang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Li%C3%AAn
+2160,Quán Ốc Lá,TP.HCM,Quận 2,Nhà hàng,4.1,483,13 Trần Quý KiênĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+L%C3%A1
+2161,Quán ốc ngon Sài Gòn - Quán Ốc T2,TP.HCM,Quận 2,Nhà hàng,4.2,595,"392/20/58, Cao ThắngĐang mở cửa",,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%91c+ngon+S%C3%A0i+G%C3%B2n+-+Qu%C3%A1n+%E1%BB%90c+T2
+2162,Ốc Tươi,TP.HCM,Quận 2,Nhà hàng,4.2,420,78 Trần Thị ĐiệuĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+T%C6%B0%C6%A1i
+2163,ỐC NHỚ SÀI GÒN THỦ ĐỨC,TP.HCM,Quận 2,Nhà hàng,4.3,615,2 Đ. Số 20Đang mở cửa,,https://www.google.com/maps/place/%E1%BB%90C+NH%E1%BB%9A+S%C3%80I+G%C3%92N+TH%E1%BB%A6+%C4%90%E1%BB%A8C
+2164,Quán Ốc 178,TP.HCM,Quận 2,Quán ăn,3.7,377,178-1a Đ. Hoàng Diệu 2Mở cả ngày,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+178
+2165,Quán Ốc Thảo,TP.HCM,Quận 2,Quán ăn,4.1,506,295 Đ. Nguyễn XíĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Th%E1%BA%A3o
+2166,Quán Ốc Khánh,TP.HCM,Quận 2,Quán ăn,3.9,1257,25/5 Nguyễn Bỉnh KhiêmĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Kh%C3%A1nh
+2167,Quán Ốc Ngon 109,TP.HCM,Quận 2,Quán ăn,4.0,826,109 Cao ĐạtĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Ngon+109
+2168,Quán Ốc CK,TP.HCM,Quận 2,Quán ăn,4.3,372,404 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+CK
+2169,Ốc Cẩm,TP.HCM,Quận 2,Nhà hàng,4.1,649,162 Trần Nhân TônĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+C%E1%BA%A9m
+2170,Ốc Đào,TP.HCM,Quận 2,Nhà hàng,4.2,2564,212B/D48 Nguyễn TrãiĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+%C4%90%C3%A0o
+2171,Ốc Bà Cô Lốc Cốc,TP.HCM,Quận 2,Nhà hàng,4.1,547,Hẻm 28 40A Trần Cao VânĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+B%C3%A0+C%C3%B4+L%E1%BB%91c+C%E1%BB%91c
+2172,Ốc Ghe,TP.HCM,Quận 2,Nhà hàng,4.1,1028,34 Mạc Đĩnh ChiĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Ghe
+2173,Quán ốc Chút Chít,TP.HCM,Quận 2,Quán ăn,4.2,1009,285/36/1 Cách Mạng Tháng TámĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%91c+Ch%C3%BAt+Ch%C3%ADt
+2174,Ốc Quang Anh,TP.HCM,Quận 2,Nhà hàng,4.2,582,189 Tô Hiến ThànhĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Quang+Anh
+2175,Ốc Ngon,TP.HCM,Quận 2,Quán ăn,3.9,583,290B/71 Bá TrạcĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Ngon
+2176,Quán Ốc Lan 2,TP.HCM,Quận 2,Nhà hàng,3.9,354,18 Đường Nguyễn Đình ChiểuĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Lan+2
+2177,Cháo 37 - 327 Hoàng Quốc Việt,Hà Nội,Cầu Giấy,Nhà hàng,3.6,402,327 Hoàng Quốc ViệtĐang mở cửa,,https://www.google.com/maps/place/Ch%C3%A1o+37+-+327+Ho%C3%A0ng+Qu%E1%BB%91c+Vi%E1%BB%87t
+2178,Trang Cháo Lòng Ngon CS1,Hà Nội,Cầu Giấy,Nhà hàng,4.1,302,6 Ng. 125 Đ. Nguyễn Ngọc VũĐang mở cửa,,https://www.google.com/maps/place/Trang+Ch%C3%A1o+L%C3%B2ng+Ngon+CS1
+2179,Cháo Lòng Hướng Đạo,Hà Nội,Cầu Giấy,Nhà hàng,4.4,430,8 Ng. 187 P. Mai DịchĐã đóng cửa,,https://www.google.com/maps/place/Ch%C3%A1o+L%C3%B2ng+H%C6%B0%E1%BB%9Bng+%C4%90%E1%BA%A1o
+2180,Anji - Đồ ăn nhanh Hàn Quốc,Hà Nội,Cầu Giấy,Nhà hàng,4.2,358,Đóng cửa vào 22:30,,https://www.google.com/maps/place/Anji+-+%C4%90%E1%BB%93+%C4%83n+nhanh+H%C3%A0n+Qu%E1%BB%91c
+2181,Nhà Hàng Chân Giò Hầm Hàn Quốc Maru Jokbal 하노이 마루족발,Hà Nội,Cầu Giấy,Nhà hàng,4.1,463,116 P. Vũ Phạm HàmĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Ch%C3%A2n+Gi%C3%B2+H%E1%BA%A7m+H%C3%A0n+Qu%E1%BB%91c+Maru+Jokbal+%ED%95%98%EB%85%B8%EC%9D%B4+%EB%A7%88%EB%A3%A8%EC%A1%B1%EB%B0%9C
+2182,Quán chè Thanh Tâm,Hà Nội,Thanh Trì,Nhà hàng,4.2,594,98 Đ. Bùi Hữu NghĩaĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+ch%C3%A8+Thanh+T%C3%A2m
+2183,Ốc luộc HÀ NGUYÊN - CN Quận 1 | Ốc luộc mắm gừng Hà Nội chi nhánh Quận 1,Hà Nội,Hoàn Kiếm,Quán ăn,4.2,458,10/6 Đ. Trần Nhật DuậtĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+lu%E1%BB%99c+H%C3%80+NGUY%C3%8AN+-+CN+Qu%E1%BA%ADn+1+%7C+%E1%BB%90c+lu%E1%BB%99c+m%E1%BA%AFm+g%E1%BB%ABng+H%C3%A0+N%E1%BB%99i+chi+nh%C3%A1nh+Qu%E1%BA%ADn+1
+2184,iSushi Hà Đông,Hà Nội,Hà Đông,Nhà hàng,4.3,420,"T251, Tầng 2, TTTM Aeon Mall Hà ĐôngĐang mở cửa",+842473007689,https://www.google.com/maps/place/iSushi+H%C3%A0+%C4%90%C3%B4ng
+2185,Bún Ốc Chả Nem Bà Bẩy Đang,Hà Nội,Cầu Giấy,Quán phở/bún,3.9,595,31 Đ. Võ Chí CôngĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+%E1%BB%90c+Ch%E1%BA%A3+Nem+B%C3%A0+B%E1%BA%A9y+%C4%90ang
+2186,Once Garden Coffee,Hà Nội,Nam Từ Liêm,Quán café,4.2,434,44 Đường Số 11Mở cả ngày,,https://www.google.com/maps/place/Once+Garden+Coffee
+2187,Bình Minh Ơi ! Cà phê sân thượng - điểm tâm cơm trưa,Hà Nội,Nam Từ Liêm,Quán café,4.1,319,23 Đường GS15Đang mở cửa,,https://www.google.com/maps/place/B%C3%ACnh+Minh+%C6%A0i+!+C%C3%A0+ph%C3%AA+s%C3%A2n+th%C6%B0%E1%BB%A3ng+-+%C4%91i%E1%BB%83m+t%C3%A2m+c%C6%A1m+tr%C6%B0a
+2188,Ưu Đàm Chay,Hà Nội,Hoàng Mai,Nhà hàng,4.4,2719,55 Nguyễn DuNhà hàng món chay kiểu công nghiệp thời thượngĐang mở cửa,,https://www.google.com/maps/place/%C6%AFu+%C4%90%C3%A0m+Chay
+2189,Trà Ngân - Trà Đậm Vị - Đồ Ăn Vặt Hàn Quốc,Hà Nội,Hoàng Mai,Quán café,4.2,590,132 P. Chùa QuỳnhĐang mở cửa,+84365868119,https://www.google.com/maps/place/Tr%C3%A0+Ng%C3%A2n+-+Tr%C3%A0+%C4%90%E1%BA%ADm+V%E1%BB%8B+-+%C4%90%E1%BB%93+%C4%82n+V%E1%BA%B7t+H%C3%A0n+Qu%E1%BB%91c
+2190,Nhà Hàng Maison Hoàng Cầu,Hà Nội,Hoàng Mai,Nhà hàng,4.2,359,"36A Bán Đảo, P. Hoàng CầuĐang mở cửa",+84879949349,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Maison+Ho%C3%A0ng+C%E1%BA%A7u
+2191,Chợ Tứ Hiệp,Hà Nội,Thanh Trì,Quán ăn,4.0,346,"WVR2+W8G, Đ. Cổ ĐiểnSắp đóng cửa",,https://www.google.com/maps/place/Ch%E1%BB%A3+T%E1%BB%A9+Hi%E1%BB%87p
+2192,Chợ Hải Sản Huyền Chiến,Hà Nội,Thanh Trì,Quán ăn,4.3,714,2-4-6-8 P. Cầu ĐấtĐang mở cửa,,https://www.google.com/maps/place/Ch%E1%BB%A3+H%E1%BA%A3i+S%E1%BA%A3n+Huy%E1%BB%81n+Chi%E1%BA%BFn
+2193,Chợ Tự Khoát,Hà Nội,Thanh Trì,Quán ăn,4.1,394,Đóng cửa vào 20:00,,https://www.google.com/maps/place/Ch%E1%BB%A3+T%E1%BB%B1+Kho%C3%A1t
+2194,Bánh Tráng Thịt Heo Vân Béo,Hà Nội,Cầu Giấy,Quán ăn,3.8,362,11 P. Trần Quốc HoànĐang mở cửa,,https://www.google.com/maps/place/Ba%CC%81nh+Tra%CC%81ng+Thi%CC%A3t+Heo+V%C3%A2n+Be%CC%81o
+2195,Quán Bờm,Hà Nội,Cầu Giấy,Nhà hàng,3.0,1025,"2QQP+54G, Trường Đại học Sư phạm Hà Nội",,https://www.google.com/maps/place/Qu%C3%A1n+B%E1%BB%9Dm
+2196,Cô Han Tokbokki Gà Sốt Cay Hàn & Ăn Vặt,Hà Nội,Cầu Giấy,Nhà hàng,3.8,457,32 Ng. 31 P. Phan Văn TrườngĐang mở cửa,,https://www.google.com/maps/place/C%C3%B4+Han+Tokbokki+G%C3%A0+S%E1%BB%91t+Cay+H%C3%A0n+%26+%C4%82n+V%E1%BA%B7t
+2197,Nem nướng Nghĩa Tân,Hà Nội,Cầu Giấy,Quán nướng/BBQ,3.7,408,110A9 Hoàng Quốc ViệtĐang mở cửa,,https://www.google.com/maps/place/Nem+n%C6%B0%E1%BB%9Bng+Ngh%C4%A9a+T%C3%A2n
+2198,Bún Riêu Bề Bề Tiến Huân,Hà Nội,Cầu Giấy,Quán phở/bún,4.3,563,A19 Ngõ 66 Phố Dịch Vọng HậuĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+Ri%C3%AAu+B%E1%BB%81+B%E1%BB%81+Ti%E1%BA%BFn+Hu%C3%A2n
+2199,Bún Ngan Bà Hằng,Hà Nội,Cầu Giấy,Quán phở/bún,3.9,998,Kiốt 3 P. Nghĩa TânĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+Ngan+B%C3%A0+H%E1%BA%B1ng
+2200,Le Monde Steak Tô Hiệu,Hà Nội,Cầu Giấy,Nhà hàng,4.4,465,231 P. Tô HiệuĐang mở cửa,,https://www.google.com/maps/place/Le+Monde+Steak+T%C3%B4+Hi%E1%BB%87u
+2201,Xôi Ngọc,Hà Nội,Cầu Giấy,Nhà hàng,3.9,546,1 Ng. 259 P. Yên HòaĐã đóng cửa,,https://www.google.com/maps/place/X%C3%B4i+Ng%E1%BB%8Dc
+2202,Paris Baguette,TP.HCM,Nhà Bè,Tiệm bánh,4.1,1016,Đóng cửa vào 22:30,,https://www.google.com/maps/place/Paris+Baguette
+2203,3 Râu Xô Viết Nghệ Tĩnh,TP.HCM,Bình Thạnh,Nhà hàng,4.3,320,551 Xô Viết Nghệ TĩnhMở cả ngày,,https://www.google.com/maps/place/3+R%C3%A2u+X%C3%B4+Vi%E1%BA%BFt+Ngh%E1%BB%87+T%C4%A9nh
+2204,Cheese Pasta,TP.HCM,Bình Thạnh,Nhà hàng,4.1,856,36/70 Nguyễn Gia TríĐang mở cửa,,https://www.google.com/maps/place/Cheese+Pasta
+2205,Capricciosa Vincom Landmark 81,TP.HCM,Bình Thạnh,Nhà hàng,4.4,692,"TTTM Vincom Landmark 81, 208 Nguyễn Hữu CảnhĐang mở cửa",,https://www.google.com/maps/place/Capricciosa+Vincom+Landmark+81
+2206,Steak Bin & Pizza,TP.HCM,Bình Thạnh,Nhà hàng,4.3,851,352K Đ. Phan Văn TrịNhà hàng bình dân có các món ăn quốc tếĐang mở cửa,,https://www.google.com/maps/place/Steak+Bin+%26+Pizza
+2207,Domino's Pizza Lê Văn Việt,TP.HCM,Bình Thạnh,Nhà hàng,4.1,851,196 Đ. Lê Văn ViệtĐang mở cửa,,https://www.google.com/maps/place/Domino%27s+Pizza+L%C3%AA+V%C4%83n+Vi%E1%BB%87t
+2208,Domino's Pizza Phan Văn Trị,TP.HCM,Bình Thạnh,Nhà hàng,4.4,783,491 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Domino%27s+Pizza+Phan+V%C4%83n+Tr%E1%BB%8B
+2209,The Pizza Company Phan Văn Trị,TP.HCM,Bình Thạnh,Nhà hàng,4.1,576,527J Đ. Phan Văn TrịNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+Phan+V%C4%83n+Tr%E1%BB%8B
+2210,The Pizza Company Nguyễn Sơn,TP.HCM,Bình Thạnh,Nhà hàng,4.3,549,303F Nguyễn SơnNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+Nguy%E1%BB%85n+S%C6%A1n
+2211,Thiên Du Sky Sushi,TP.HCM,Quận 5,Nhà hàng,4.2,933,1089A Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Thi%C3%AAn+Du+Sky+Sushi
+2212,Osaka - Cơm thố Nhật Bản,TP.HCM,Quận 5,Cơm niêu/Quán cơm,3.8,2378,"53 Đ. Nguyễn Thời TrungNhà hàng nhỏ, bình dân có các món ăn Nhật BảnĐang mở cửa",,https://www.google.com/maps/place/Osaka+-+C%C6%A1m+th%E1%BB%91+Nh%E1%BA%ADt+B%E1%BA%A3n
+2213,Bò Bít Tết ONLY,Hà Nội,Gia Lâm,Quán ăn,3.6,410,109 Phạm Văn ThuậnĐang mở cửa,+84936640345,https://www.google.com/maps/place/Bo%CC%80+Bi%CC%81t+T%C3%AA%CC%81t+ONLY
+2214,The Pizza Company 515 Lê Văn Sỹ,TP.HCM,Tân Bình,Nhà hàng,4.2,516,515 Đ. Lê Văn SỹNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+515+L%C3%AA+V%C4%83n+S%E1%BB%B9
+2215,The Pizza Company Tân Sơn Nhì,TP.HCM,Tân Bình,Nhà hàng,4.3,667,456A Tân Sơn NhìNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+T%C3%A2n+S%C6%A1n+Nh%C3%AC
+2216,The Pizza Company Hòa Bình,TP.HCM,Tân Bình,Nhà hàng,4.2,459,80 Hòa BìnhNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+H%C3%B2a+B%C3%ACnh
+2217,The Pizza Company Hậu Giang,TP.HCM,Tân Bình,Nhà hàng,4.2,748,167 Đ. Hậu GiangNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+H%E1%BA%ADu+Giang
+2218,Chef Mamma's,TP.HCM,Tân Bình,Nhà hàng,4.2,627,25 Hậu GiangĐang mở cửa,,https://www.google.com/maps/place/Chef+Mamma%27s
+2219,Domino's Pizza,TP.HCM,Tân Bình,Nhà hàng,4.2,507,48 Hòa BìnhĐang mở cửa,,https://www.google.com/maps/place/Domino%27s+Pizza
+2220,Buzza Pizza Nguyễn Thị Thập,TP.HCM,Tân Bình,Quán nướng/BBQ,4.1,925,51-53 Nguyễn Thị ThậpĐang mở cửa,,https://www.google.com/maps/place/Buzza+Pizza+Nguy%E1%BB%85n+Th%E1%BB%8B+Th%E1%BA%ADp
+2221,Domino's Pizza Nguyễn Tri Phương,TP.HCM,Tân Bình,Nhà hàng,4.2,1153,313 Nguyễn Tri PhươngĐang mở cửa,,https://www.google.com/maps/place/Domino%27s+Pizza+Nguy%E1%BB%85n+Tri+Ph%C6%B0%C6%A1ng
+2222,The Pizza Company Thống Nhất,TP.HCM,Tân Bình,Nhà hàng,4.1,504,452A Đ. Thống NhấtNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+Th%E1%BB%91ng+Nh%E1%BA%A5t
+2223,The Pizza Company (CN Quang Trung).,TP.HCM,Tân Bình,Nhà hàng,4.1,650,638 Quang TrungNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa,,https://www.google.com/maps/place/The+Pizza+Company+%28CN+Quang+Trung%29.
+2224,The Coffee House - Ấp Bắc,TP.HCM,Tân Bình,Quán café,4.1,1095,4/6 Đ. Ấp BắcĐang mở cửa,,https://www.google.com/maps/place/The+Coffee+House+-+%E1%BA%A4p+B%E1%BA%AFc
+2225,Domino's Pizza Khánh Hội,TP.HCM,Tân Bình,Nhà hàng,4.1,1202,133 Khánh HộiĐang mở cửa,,https://www.google.com/maps/place/Domino%27s+Pizza+Kh%C3%A1nh+H%E1%BB%99i
+2226,The Pizza Company Vincom Biên Hòa,TP.HCM,Tân Bình,Nhà hàng,3.5,343,"TTTM Vincom Biên Hòa:, 1096 Phạm Văn ThuậnNhà hàng bình dân phục vụ ẩm thực Mỹ gốc ÝĐang mở cửa",,https://www.google.com/maps/place/The+Pizza+Company+Vincom+Bi%C3%AAn+H%C3%B2a
+2227,Popeyes Võ Văn Ngân,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.4,1364,303 đường Đ. Võ Văn NgânĐang mở cửa,+8419006008,https://www.google.com/maps/place/Popeyes+V%C3%B5+V%C4%83n+Ng%C3%A2n
+2228,Popeyes Lê Văn Việt,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.4,1058,372 Đ. Lê Văn ViệtĐang mở cửa,+842836201467,https://www.google.com/maps/place/Popeyes+L%C3%AA+V%C4%83n+Vi%E1%BB%87t
+2229,KFC VÕ VĂN NGÂN,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.3,775,251 Đ. Võ Văn NgânChuỗi nhà hàng gà ránĐang mở cửa,+8419006886,https://www.google.com/maps/place/KFC+V%C3%95+V%C4%82N+NG%C3%82N
+2230,Lotteria Mega Market Phạm Văn Đồng,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.4,809,"TTTM Mega, 236 Đ. Phạm Văn ĐồngĐang mở cửa",+8419006778,https://www.google.com/maps/place/Lotteria+Mega+Market+Ph%E1%BA%A1m+V%C4%83n+%C4%90%E1%BB%93ng
+2231,Wallace Nguyễn Hoàng,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.3,518,9 P. Nguyễn HoàngĐang mở cửa,+84333947942,https://www.google.com/maps/place/Wallace+Nguy%E1%BB%85n+Ho%C3%A0ng
+2232,Lotteria Viettel Post,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.3,1016,"Huyện, Tòa nhà Viettel Post Center, km12, QL32Đang mở cửa",+8419006778,https://www.google.com/maps/place/Lotteria+Viettel+Post
+2233,Nhà Hàng Thu Hằng 2,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.1,660,"3P2X+9W6, Đ. Văn Tiến DũngMở cả ngày",+84966465885,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Thu+H%E1%BA%B1ng+2
+2234,Lotteria Trần Thái Tông,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.4,1514,"Lô C, Ô D5 Khu Đô Thị Mới, 99 Trần Thái TôngĐang mở cửa",+8419006778,https://www.google.com/maps/place/Lotteria+Tr%E1%BA%A7n+Th%C3%A1i+T%C3%B4ng
+2235,Bonchon Chicken Vietnam - 106 Trung Hoà,Hà Nội,Bắc Từ Liêm,Nhà hàng,4.3,364,36 P. Lưu Quang VũĐang mở cửa,+84923008868,https://www.google.com/maps/place/Bonchon+Chicken+Vietnam+-+106+Trung+Ho%C3%A0
+2236,Popeyes Vũ Phạm Hàm,Hà Nội,Bắc Từ Liêm,Nhà hàng,3.8,436,142 P. Vũ Phạm HàmĐang mở cửa,+842473007338,https://www.google.com/maps/place/Popeyes+V%C5%A9+Ph%E1%BA%A1m+H%C3%A0m
+2237,Phở Ngọc Vượng,Hà Nội,Nam Từ Liêm,Quán phở/bún,3.9,300,Đóng cửa vào 22:00,,https://www.google.com/maps/place/Ph%E1%BB%9F+Ng%E1%BB%8Dc+V%C6%B0%E1%BB%A3ng
+2238,Phở Vịt,Hà Nội,Nam Từ Liêm,Quán phở/bún,3.8,493,"C5 - Mỹ Đình 1, P. Nguyễn Cơ ThạchĐang mở cửa",,https://www.google.com/maps/place/Ph%E1%BB%9F+V%E1%BB%8Bt
+2239,Mì cay Sasin 100 Trần Đại Nghĩa,Hà Nội,Hai Bà Trưng,Quán phở/bún,3.9,1453,100 Trần Đại NghĩaĐang mở cửa,+84931571130,https://www.google.com/maps/place/M%C3%AC+cay+Sasin+100+Tr%E1%BA%A7n+%C4%90%E1%BA%A1i+Ngh%C4%A9a
+2240,Sinh tố Hoa Béo,Hà Nội,Hoàn Kiếm,Nhà hàng,4.3,1645,17 P. Tố TịchĐang mở cửa,,https://www.google.com/maps/place/Sinh+t%E1%BB%91+Hoa+B%C3%A9o
+2241,Tiệm cơm Vinh Thu - Cơm ngon Hà Nội,Hà Nội,Đống Đa,Cơm niêu/Quán cơm,3.5,648,"Ngã tư, 18 Trần Hưng Đạo P, Gần công ty Tem, P. Phan Huy Chú Trần Hưng ĐạoĐang mở cửa",,https://www.google.com/maps/place/Ti%E1%BB%87m+c%C6%A1m+Vinh+Thu+-+C%C6%A1m+ngon+H%C3%A0+N%E1%BB%99i
+2242,"Som Tum Thai - Lotte Mall West Lake, Ha Noi",Hà Nội,Tây Hồ,Nhà hàng,3.7,1503,272 Đ. Võ Chí CôngĐang mở cửa,,"https://www.google.com/maps/place/Som+Tum+Thai+-+Lotte+Mall+West+Lake,+Ha+Noi"
+2243,RAMEN & BUTADON OYAMA,Hà Nội,Tây Hồ,Quán phở/bún,4.1,357,"TTTM Syrena, 51 Đ. Xuân DiệuĐang mở cửa",,https://www.google.com/maps/place/RAMEN+%26+BUTADON+OYAMA
+2244,Lotte World Aquarium Hà Nội,Hà Nội,Tây Hồ,Quán ăn,4.4,2215,683 Đ. Lạc Long QuânĐang mở cửa,,https://www.google.com/maps/place/Lotte+World+Aquarium+H%C3%A0+N%E1%BB%99i
+2245,Karaoke Titan KTV - Quán Karaoke Bất Ổn,Hà Nội,Tây Hồ,Quán nhậu/Bar,4.0,6367,,,https://www.google.com/maps/place/Karaoke+Titan+KTV+-+Qu%C3%A1n+Karaoke+B%E1%BA%A5t+%E1%BB%94n
+2246,Chợ Tam Đa,Hà Nội,Tây Hồ,Quán ăn,3.9,575,Mở cửa lúc 5:00 Thứ 7,,https://www.google.com/maps/place/Ch%E1%BB%A3+Tam+%C4%90a
+2247,Công viên nước Hồ Tây,Hà Nội,Tây Hồ,Quán ăn,4.2,8887,614 Đ. Lạc Long QuânTạm thời đóng cửa,,https://www.google.com/maps/place/C%C3%B4ng+vi%C3%AAn+n%C6%B0%E1%BB%9Bc+H%E1%BB%93+T%C3%A2y
+2248,Kichi-Kichi Tràng Tiền Plaza,Hà Nội,Hai Bà Trưng,Quán lẩu,4.4,405,"TTTM Tràng Tiền Plaza, 24 P. Hai Bà TrưngĐang mở cửa",+842473007001,https://www.google.com/maps/place/Kichi-Kichi+Tr%C3%A0ng+Ti%E1%BB%81n+Plaza
+2249,Hồ Lô Quán,Hà Nội,Hai Bà Trưng,Quán lẩu,3.5,302,76 P. Triệu Việt VươngĐang mở cửa,+842436320300,https://www.google.com/maps/place/H%E1%BB%93+L%C3%B4+Qu%C3%A1n
+2250,Lẩu Wang Vua Buffet Lẩu,Hà Nội,Hai Bà Trưng,Quán lẩu,4.2,2230,134 Trần Đại NghĩaĐang mở cửa,+8419000081,https://www.google.com/maps/place/L%E1%BA%A9u+Wang+Vua+Buffet+L%E1%BA%A9u
+2251,Bia Hải Xồm,Hà Nội,Hai Bà Trưng,Quán lẩu,3.8,321,67 Ngô Thì NhậmĐang mở cửa,+84886700800,https://www.google.com/maps/place/Bia+H%E1%BA%A3i+X%E1%BB%93m
+2252,MỲ TAY TO,Hà Nội,Hoàn Kiếm,Nhà hàng,3.6,536,38 Bà TriệuĐang mở cửa,,https://www.google.com/maps/place/M%E1%BB%B2+TAY+TO
+2253,Mì Cay Sasin Tân Phú,TP.HCM,Tân Phú,Quán phở/bún,4.1,2846,105 Tân ThắngĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Sasin+T%C3%A2n+Ph%C3%BA
+2254,Mì Cay Seoul Lê Trọng Tấn,TP.HCM,Tân Phú,Quán phở/bún,3.0,535,321 Lê Trọng TấnĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+L%C3%AA+Tr%E1%BB%8Dng+T%E1%BA%A5n
+2255,Mì Cay Hagu Lũy Bán Bích,TP.HCM,Tân Phú,Quán phở/bún,4.2,916,941 Đ. Lũy Bán BíchĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Hagu+L%C5%A9y+B%C3%A1n+B%C3%ADch
+2256,Mì Cay Seoul Tân Kỳ Tân Quý,TP.HCM,Tân Phú,Quán phở/bún,4.4,736,731 Tân Kỳ Tân QuýĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+T%C3%A2n+K%E1%BB%B3+T%C3%A2n+Qu%C3%BD
+2257,Mì Cay Seoul Phú Mỹ,TP.HCM,Tân Phú,Quán phở/bún,4.4,486,"Ngã 4 Hùng Vương Lê Lợi, TT. Phú Mỹ, Tân Thành Bà RịaĐang mở cửa",,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+Ph%C3%BA+M%E1%BB%B9
+2258,Mi Cay SEOUL Âu Cơ,TP.HCM,Tân Phú,Quán phở/bún,3.0,378,60 Âu CơĐang mở cửa,,https://www.google.com/maps/place/Mi+Cay+SEOUL+%C3%82u+C%C6%A1
+2259,Mì Cay Seoul Lê Văn Quới,TP.HCM,Tân Phú,Quán phở/bún,3.3,306,199 Đ. Lê Văn QuớiĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+Seoul+L%C3%AA+V%C4%83n+Qu%E1%BB%9Bi
+2260,Mì Cay SEOUL Vườn Lài ( Quận 12 ),TP.HCM,Tân Phú,Quán phở/bún,3.9,315,72 Vườn LàiĐang mở cửa,,https://www.google.com/maps/place/M%C3%AC+Cay+SEOUL+V%C6%B0%E1%BB%9Dn+L%C3%A0i+%28+Qu%E1%BA%ADn+12+%29
+2261,Quán Hàn Quốc Mì Cay Itada,TP.HCM,Tân Phú,Quán phở/bún,3.2,323,1026 Cách Mạng Tháng TámĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+H%C3%A0n+Qu%E1%BB%91c+M%C3%AC+Cay+Itada
+2262,THÈM GÌ CŨNG CÓ - PHAN ĐÌNH PHÙNG,TP.HCM,Phú Nhuận,Tiệm bánh,4.0,710,327 Đ. Phan Đình PhùngĐang mở cửa,,https://www.google.com/maps/place/TH%C3%88M+G%C3%8C+C%C5%A8NG+C%C3%93+-+PHAN+%C4%90%C3%8CNH+PH%C3%99NG
+2263,Bánh Mì 110,TP.HCM,Phú Nhuận,Tiệm bánh,4.0,318,Số 110 Đ. Hoàng Văn ThụĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+M%C3%AC+110
+2264,Bánh Tráng chấm Phan Xích Long,TP.HCM,Phú Nhuận,Tiệm bánh,4.2,334,Đóng cửa vào 22:00,,https://www.google.com/maps/place/B%C3%A1nh+Tr%C3%A1ng+ch%E1%BA%A5m+Phan+X%C3%ADch+Long
+2265,Bánh Bèo Cô Mai Phú Yên,TP.HCM,Phú Nhuận,Tiệm bánh,4.3,641,54 Hoa SứĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+B%C3%A8o+C%C3%B4+Mai+Ph%C3%BA+Y%C3%AAn
+2266,Chợ Phú Nhuận,TP.HCM,Phú Nhuận,Tiệm bánh,4.1,2189,123 Đ. Phan Đình PhùngChợ mở cửa 24/7 bán nhiều loại hàng hóaĐã đóng cửa,,https://www.google.com/maps/place/Ch%E1%BB%A3+Ph%C3%BA+Nhu%E1%BA%ADn
+2267,Quán Bà Dạng - Bánh Canh Cua Bột Lọc,TP.HCM,Phú Nhuận,Tiệm bánh,3.9,347,135 Đ. Đặng Văn NgữĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A0+D%E1%BA%A1ng+-+B%C3%A1nh+Canh+Cua+B%E1%BB%99t+L%E1%BB%8Dc
+2268,Lẩu 69k Hồ Gia,TP.HCM,Gò Vấp,Quán lẩu,4.3,394,Đóng cửa vào 0:00,,https://www.google.com/maps/place/L%E1%BA%A9u+69k+H%E1%BB%93+Gia
+2269,XINWAH - Lẩu Hấp Thủy Nhiệt Hồng Kông,TP.HCM,Gò Vấp,Quán lẩu,4.4,879,214 Nguyễn OanhĐang mở cửa,,https://www.google.com/maps/place/XINWAH+-+L%E1%BA%A9u+H%E1%BA%A5p+Th%E1%BB%A7y+Nhi%E1%BB%87t+H%E1%BB%93ng+K%C3%B4ng
+2270,Tiệm Lẩu Bò Nhà Gỗ Sài Gòn - chi nhánh Phan Văn Trị,TP.HCM,Gò Vấp,Quán lẩu,3.6,1083,426 Đ. Phan Văn TrịĐang mở cửa,,https://www.google.com/maps/place/Ti%E1%BB%87m+L%E1%BA%A9u+B%C3%B2+Nh%C3%A0+G%E1%BB%97+S%C3%A0i+G%C3%B2n+-+chi+nh%C3%A1nh+Phan+V%C4%83n+Tr%E1%BB%8B
+2271,Ông Sành - Bia Hơi Hà Nội,TP.HCM,Gò Vấp,Quán lẩu,4.4,767,293 Quang TrungĐang mở cửa,,https://www.google.com/maps/place/%C3%94ng+S%C3%A0nh+-+Bia+H%C6%A1i+H%C3%A0+N%E1%BB%99i
+2272,Quốc Dân Quán - Tiệm Bia Hơi Gò Vấp,TP.HCM,Gò Vấp,Quán lẩu,4.1,304,285 Đ. Phạm Văn ĐồngĐang mở cửa,,https://www.google.com/maps/place/Qu%E1%BB%91c+D%C3%A2n+Qu%C3%A1n+-+Ti%E1%BB%87m+Bia+H%C6%A1i+G%C3%B2+V%E1%BA%A5p
+2273,Quán Lẩu Đồng Quê 3 Lê Văn Thọ,TP.HCM,Gò Vấp,Quán lẩu,4.1,389,19 Hẻm 102 Lê Văn ThọĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+L%E1%BA%A9u+%C4%90%E1%BB%93ng+Qu%C3%AA+3+L%C3%AA+V%C4%83n+Th%E1%BB%8D
+2274,Lẩu & Nướng Anh Em,TP.HCM,Gò Vấp,Quán lẩu,4.0,489,258/9 Dương Quảng HàmĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+%26+N%C6%B0%E1%BB%9Bng+Anh+Em
+2275,Joopii Gò Vấp,TP.HCM,Gò Vấp,Quán lẩu,3.6,819,242 Đ. Nguyễn Văn LượngĐang mở cửa,,https://www.google.com/maps/place/Joopii+G%C3%B2+V%E1%BA%A5p
+2276,Khaeng Raeng,TP.HCM,Gò Vấp,Quán lẩu,4.2,459,193 Đ. Lê Đức ThọĐang mở cửa,,https://www.google.com/maps/place/Khaeng+Raeng
+2277,Lẩu Dê Bình Dương,TP.HCM,Gò Vấp,Quán lẩu,4.1,748,44A Số 27Đang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+D%C3%AA+B%C3%ACnh+D%C6%B0%C6%A1ng
+2278,Lẩu dê Yên Hồng Quang,TP.HCM,Gò Vấp,Quán lẩu,4.2,329,64 Đường số 14Đang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+d%C3%AA+Y%C3%AAn+H%E1%BB%93ng+Quang
+2279,Lẩu Cá 69K Tân Sơn Nhất,TP.HCM,Gò Vấp,Quán lẩu,4.0,584,11b Nguyễn KiệmĐang mở cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+C%C3%A1+69K+T%C3%A2n+S%C6%A1n+Nh%E1%BA%A5t
+2280,Som Tum Thai - Vincom Metropolis,Hà Nội,Nam Từ Liêm,Nhà hàng,4.0,690,"Vincom Center Metropolis, 29 P. Liễu GiaiĐang mở cửa",,https://www.google.com/maps/place/Som+Tum+Thai+-+Vincom+Metropolis
+2281,Góc Đà Lạt Lẩu Gà Lá É Mễ Trì 1,Hà Nội,Nam Từ Liêm,Quán lẩu,4.4,440,"Cạnh trường mầm non Sakura, CT4-1Đang mở cửa",,https://www.google.com/maps/place/G%C3%B3c+%C4%90%C3%A0+L%E1%BA%A1t+L%E1%BA%A9u+G%C3%A0+L%C3%A1+%C3%89+M%E1%BB%85+Tr%C3%AC+1
+2282,Tojeong Samgyetang,Hà Nội,Nam Từ Liêm,Nhà hàng,4.2,791,P. Đỗ Đình Thiện/54 Đ. Mỹ ĐìnhĐang mở cửa,,https://www.google.com/maps/place/Tojeong+Samgyetang
+2283,Nhà Hàng Cá Lăng Đình Mạnh,Hà Nội,Nam Từ Liêm,Nhà hàng,4.0,605,BT2 Lô 22Đang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+C%C3%A1+L%C4%83ng+%C4%90%C3%ACnh+M%E1%BA%A1nh
+2284,Nhà Hàng Seocho,Hà Nội,Nam Từ Liêm,Quán nướng/BBQ,3.9,724,"Lo 125 TT3, P. Trần Văn LaiĐang mở cửa",,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Seocho
+2285,Bánh tráng trộn Cô Hằng,Hà Nội,Đống Đa,Tiệm bánh,3.8,467,2E P. Khâm ThiênĐang mở cửa,,https://www.google.com/maps/place/B%C3%A1nh+tr%C3%A1ng+tr%E1%BB%99n+C%C3%B4+H%E1%BA%B1ng
+2286,Quán Bánh Xèo Tư Đông,Hà Nội,Đống Đa,Tiệm bánh,4.0,461,29 P. Vũ Tông PhanĐang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A1nh+X%C3%A8o+T%C6%B0+%C4%90%C3%B4ng
+2287,Bún Đậu Long Xuyên Biên Hòa,Hà Nội,Long Biên,Quán phở/bún,3.4,500,76 Hưng Đạo VươngĐang mở cửa,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+Long+Xuy%C3%AAn+Bi%C3%AAn+H%C3%B2a
+2288,Bún Đậu Mộc quán,Hà Nội,Long Biên,Quán phở/bún,3.6,368,Đóng cửa vào 21:00,,https://www.google.com/maps/place/B%C3%BAn+%C4%90%E1%BA%ADu+M%E1%BB%99c+qu%C3%A1n
+2289,Veggie Garden - Buffet Chay,Hà Nội,Hà Đông,Buffet,4.2,434,19 P. Nguyễn Văn LộcĐang mở cửa,,https://www.google.com/maps/place/Veggie+Garden+-+Buffet+Chay
+2290,Bánh Cuốn Nóng Phương Loan,Hà Nội,Gia Lâm,Tiệm bánh,4.2,533,639 Đ. Nguyễn Văn CừMở cả ngày,,https://www.google.com/maps/place/B%C3%A1nh+Cu%E1%BB%91n+N%C3%B3ng+Ph%C6%B0%C6%A1ng+Loan
+2291,Đà Nẵng Quán Bánh Tráng,Hà Nội,Gia Lâm,Tiệm bánh,3.9,389,79 P.Trung HòaĐang mở cửa,,https://www.google.com/maps/place/%C4%90%C3%A0+N%E1%BA%B5ng+Qu%C3%A1n+B%C3%A1nh+Tr%C3%A1ng
+2292,KFC,Hà Nội,Hà Đông,Nhà hàng,4.2,843,BT08-VT20 Khu đô thị Xa LaChuỗi nhà hàng gà ránĐang mở cửa,,https://www.google.com/maps/place/KFC
+2293,Lotteria WinMart Văn Quán,Hà Nội,Hà Đông,Nhà hàng,4.1,1025,"Winmart Hà Đông, CT7A-CT7BĐang mở cửa",,https://www.google.com/maps/place/Lotteria+WinMart+V%C4%83n+Qu%C3%A1n
+2294,VỊT 34 Nguyễn Văn Lộc,Hà Nội,Hà Đông,Nhà hàng,4.3,1733,165 P. Nguyễn Văn LộcĐang mở cửa,,https://www.google.com/maps/place/V%E1%BB%8AT+34+Nguy%E1%BB%85n+V%C4%83n+L%E1%BB%99c
+2295,Nhà Hàng Hatoyama - Số 8 Vạn Phúc,Hà Nội,Ba Đình,Nhà hàng,4.3,451,8 P. Vạn PhúcĐang mở cửa,,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Hatoyama+-+S%E1%BB%91+8+V%E1%BA%A1n+Ph%C3%BAc
+2296,Nhà Hàng Ofukuro,Hà Nội,Ba Đình,Nhà hàng,4.4,743,"Tòa Nhà V-Tower, 649 P. Kim MãĐang mở cửa",,https://www.google.com/maps/place/Nh%C3%A0+H%C3%A0ng+Ofukuro
+2297,Yukichi Ramen Phan Kế Bính,Hà Nội,Ba Đình,Quán phở/bún,4.1,938,9 P. Phan Kế BínhĐang mở cửa,,https://www.google.com/maps/place/Yukichi+Ramen+Phan+K%E1%BA%BF+B%C3%ADnh
+2298,Căng Tin cafe,Hà Nội,Đống Đa,Quán café,4.4,459,"31, Đối diện, Ngách 180/29 Phố Kim HoaĐang mở cửa",,https://www.google.com/maps/place/C%C4%83ng+Tin+cafe
+2299,Moment Of Life,Hà Nội,Đống Đa,Quán café,4.2,384,P. Nguyễn Ngọc Doãn/7 P. Nam ĐồngĐang mở cửa,,https://www.google.com/maps/place/Moment+Of+Life
+2300,Sky Coffee,Hà Nội,Đống Đa,Quán café,4.2,360,202 Ng. Xã Đàn 2Đang mở cửa,,https://www.google.com/maps/place/Sky+Coffee
+2301,Ốc Liên,TP.HCM,Quận 7,Nhà hàng,3.8,413,39 Đường Lê Văn LươngĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Li%C3%AAn
+2302,Quán Ốc Ngọc,TP.HCM,Quận 7,Nhà hàng,3.9,355,Đ. Số 5Đang mở cửa,,https://www.google.com/maps/place/Qu%C3%A1n+%E1%BB%90c+Ng%E1%BB%8Dc
+2303,Ốc Phúc,TP.HCM,Quận 7,Nhà hàng,3.6,395,26-28 Đ. Lê Thị ChợĐang mở cửa,,https://www.google.com/maps/place/%E1%BB%90c+Ph%C3%BAc
+2304,Cafe Suối Đá,TP.HCM,Quận 3,Quán café,4.0,2311,175 Nam Kỳ Khởi NghĩaĐã đóng cửa,,https://www.google.com/maps/place/Cafe+Su%E1%BB%91i+%C4%90%C3%A1
+2305,Cheo Leo Cafe,TP.HCM,Quận 3,Quán café,4.4,1177,109/ 36 Nguyễn Thiện ThuậtĐã đóng cửa,,https://www.google.com/maps/place/Cheo+Leo+Cafe
+2306,Cafe Oshima's,TP.HCM,Quận 3,Quán café,4.3,856,2/37 Cao ThắngĐã đóng cửa,,https://www.google.com/maps/place/Cafe+Oshima%27s
+2307,Chiêu Cafe Sách,TP.HCM,Quận 3,Quán café,4.0,1105,377 Hoàng SaMở cả ngày,,https://www.google.com/maps/place/Chi%C3%AAu+Cafe+S%C3%A1ch
+2308,OZ Coffee House 2,TP.HCM,Quận 3,Quán café,4.2,788,30 Huỳnh Tịnh CủaMở cả ngày,,https://www.google.com/maps/place/OZ+Coffee+House+2
+2309,Cooku’s nest café,TP.HCM,Quận 3,Quán café,4.3,788,17bis Tú XươngĐã đóng cửa,,https://www.google.com/maps/place/Cooku%E2%80%99s+nest+caf%C3%A9
+2310,ẤP cafe,TP.HCM,Quận 3,Quán café,4.3,632,230/8 PasteurĐã đóng cửa,,https://www.google.com/maps/place/%E1%BA%A4P+cafe
+2311,SÀI GÒN ĐƯƠNG ĐẠI,TP.HCM,Quận 3,Quán café,4.1,388,193 Điện Biên PhủĐang mở cửa,,https://www.google.com/maps/place/S%C3%80I+G%C3%92N+%C4%90%C6%AF%C6%A0NG+%C4%90%E1%BA%A0I
+2312,Sena Botanic - Rooftop Coffee,TP.HCM,Quận 3,Quán café,4.3,381,2/42 Cao ThắngSắp đóng cửa,,https://www.google.com/maps/place/Sena+Botanic+-+Rooftop+Coffee
+2313,3Đ Chill Cafe,TP.HCM,Quận 3,Quán café,4.1,482,120/4 Trần Quốc ThảoĐã đóng cửa,,https://www.google.com/maps/place/3%C4%90+Chill+Cafe
+2314,Cafe Vừng Ơi Mở Ra,TP.HCM,Quận 3,Quán café,4.4,687,61 Trần Quốc ThảoĐã đóng cửa,,https://www.google.com/maps/place/Cafe+V%E1%BB%ABng+%C6%A0i+M%E1%BB%9F+Ra
+2315,Anh Coffee Roastery,TP.HCM,Quận 3,Quán café,4.3,732,200 PasteurĐã đóng cửa,,https://www.google.com/maps/place/Anh+Coffee+Roastery
+2316,Tinh Tế Cafe,TP.HCM,Quận 3,Quán café,4.1,1394,"Phường Nhiêu Lộc, 351/56 Đ. Lê Văn SỹĐã đóng cửa",,https://www.google.com/maps/place/Tinh+T%E1%BA%BF+Cafe
+2317,Casa Hồ Con Rùa,TP.HCM,Quận 3,Quán café,4.0,524,07 Phạm Ngọc ThạchĐã đóng cửa,,https://www.google.com/maps/place/Casa+H%E1%BB%93+Con+R%C3%B9a
+2318,Paper & I,TP.HCM,Quận 3,Quán café,4.2,702,152 Nam Kỳ Khởi NghĩaĐã đóng cửa,,https://www.google.com/maps/place/Paper+%26+I
+2319,Cafe Phượng Các,TP.HCM,Quận 3,Quán café,4.2,820,213A Nam Kỳ Khởi NghĩaSắp đóng cửa,,https://www.google.com/maps/place/Cafe+Ph%C6%B0%E1%BB%A3ng+C%C3%A1c
+2320,karaoke Olala,TP.HCM,Quận 3,Quán café,4.4,3629,QJ4H+32Mở cả ngày,,https://www.google.com/maps/place/karaoke+Olala
+2321,Cà Phê AQ,TP.HCM,Quận 3,Quán café,3.6,800,387 Điện Biên PhủĐã đóng cửa,,https://www.google.com/maps/place/C%C3%A0+Ph%C3%AA+AQ
+2322,"Tiệm cơm, cafe Hoa Giấy",TP.HCM,Quận 3,Quán café,4.0,551,19 Huỳnh Tịnh CủaĐã đóng cửa,,"https://www.google.com/maps/place/Ti%E1%BB%87m+c%C6%A1m,+cafe+Hoa+Gi%E1%BA%A5y"
+2323,TO COFFEE,TP.HCM,Quận 3,Quán café,4.2,377,Mở cửa lúc 6:30 Thứ 7,,https://www.google.com/maps/place/TO+COFFEE
+2324,Kem Bố Già,TP.HCM,Quận 3,Quán café,4.1,732,290/3 Nam Kỳ Khởi NghĩaSắp đóng cửa,,https://www.google.com/maps/place/Kem+B%E1%BB%91+Gi%C3%A0
+2325,Highlands Coffee Lê Quý Đôn,TP.HCM,Quận 3,Quán café,4.2,991,220 Điện Biên PhủSắp đóng cửa,,https://www.google.com/maps/place/Highlands+Coffee+L%C3%AA+Qu%C3%BD+%C4%90%C3%B4n
+2326,Saha coffee,TP.HCM,Quận 3,Quán café,4.1,697,173/3a Bình LợiĐã đóng cửa,,https://www.google.com/maps/place/Saha+coffee
+2327,THE OPEN SPACE,TP.HCM,Quận 3,Quán café,4.2,487,"Bluesea Tower, 205B Hoàng Hoa ThámĐã đóng cửa",,https://www.google.com/maps/place/THE+OPEN+SPACE
+2328,Highlands Coffee Saigon Pavillon D3,TP.HCM,Quận 3,Quán café,4.3,1119,53-55 Bà Huyện Thanh QuanSắp đóng cửa,,https://www.google.com/maps/place/Highlands+Coffee+Saigon+Pavillon+D3
+2329,Cafe Tèo premium - Quận 1,TP.HCM,Quận 3,Quán café,4.0,636,266 Trần Hưng ĐạoĐang mở cửa,,https://www.google.com/maps/place/Cafe+T%C3%A8o+premium+-+Qu%E1%BA%ADn+1
+2330,Nhà Văn hóa Sinh viên,TP.HCM,Quận 3,Quán café,4.2,754,643 Điện Biên PhủĐã đóng cửa,,https://www.google.com/maps/place/Nh%C3%A0+V%C4%83n+h%C3%B3a+Sinh+vi%C3%AAn
+2331,Highlands Coffee - Citi Ground,TP.HCM,Quận 3,Quán café,4.1,1387,60A Trường SơnSắp đóng cửa,,https://www.google.com/maps/place/Highlands+Coffee+-+Citi+Ground
+2332,Trung tâm Hội nghị & Tiệc cưới Metropole,TP.HCM,Quận 3,Quán café,4.2,2275,216 Lý Chính ThắngĐã đóng cửa,,https://www.google.com/maps/place/Trung+t%C3%A2m+H%E1%BB%99i+ngh%E1%BB%8B+%26+Ti%E1%BB%87c+c%C6%B0%E1%BB%9Bi+Metropole
+2333,Chợ Vườn Chuối,TP.HCM,Quận 3,Quán café,4.1,2535,428 Đường Nguyễn Đình ChiểuChợ địa phương bán nhiều loại hàng hóaĐã đóng cửa,,https://www.google.com/maps/place/Ch%E1%BB%A3+V%C6%B0%E1%BB%9Dn+Chu%E1%BB%91i
+2334,Hồ Con Rùa,TP.HCM,Quận 3,Quán café,4.3,4729,,,https://www.google.com/maps/place/H%E1%BB%93+Con+R%C3%B9a
+2335,Annam Gourmet - Hai Bà Trưng,Hà Nội,Hai Bà Trưng,Quán ăn,4.4,2299,16-18 Hai Bà TrưngĐã đóng cửa,+84902668876,https://www.google.com/maps/place/Annam+Gourmet+-+Hai+B%C3%A0+Tr%C6%B0ng
+2336,Xém - Vị Thái đường phố,Hà Nội,Hai Bà Trưng,Nhà hàng,4.4,725,67 Ngô Thì NhậmĐang mở cửa,+84349095555,https://www.google.com/maps/place/X%C3%A9m+-+V%E1%BB%8B+Th%C3%A1i+%C4%91%C6%B0%E1%BB%9Dng+ph%E1%BB%91
+2337,Quán Bánh Canh Ghẹ Út Còi,Hà Nội,Hai Bà Trưng,Tiệm bánh,4.1,1538,2B P. Quang TrungĐã đóng cửa,+84948421886,https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A1nh+Canh+Gh%E1%BA%B9+%C3%9At+C%C3%B2i
+2338,American Club Hanoi,Hà Nội,Hai Bà Trưng,Quán ăn,4.4,830,19/21 P. Hai Bà TrưngĐang mở cửa,+842438241850,https://www.google.com/maps/place/American+Club+Hanoi
+2339,Kaiser Kaffee Restaurant,Hà Nội,Hai Bà Trưng,Nhà hàng,4.1,324,34A Bà TriệuĐã đóng cửa,+842438255335,https://www.google.com/maps/place/Kaiser+Kaffee+Restaurant
+2340,Quán Nhà Ta,Hà Nội,Cầu Giấy,Quán phở/bún,4.0,516,24 P. Mạc Thái TôngSắp đóng cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Nh%C3%A0+Ta
+2341,Karaoke X9 - Khương Đình,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.3,413,440 Đ. Khương ĐìnhMở cả ngày,,https://www.google.com/maps/place/Karaoke+X9+-+Kh%C6%B0%C6%A1ng+%C4%90%C3%ACnh
+2342,BÁNH XÈO TÔM NHẢY BA THI,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.2,368,188 GS3 Khu phố tây B Thị xãĐã đóng cửa,,https://www.google.com/maps/place/B%C3%81NH+X%C3%88O+T%C3%94M+NH%E1%BA%A2Y+BA+THI
+2343,Bánh xèo Hai Dũng,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.2,1277,5a Ng. 16 P. Huỳnh Thúc KhángĐã đóng cửa,,https://www.google.com/maps/place/B%C3%A1nh+x%C3%A8o+Hai+D%C5%A9ng
+2344,Thủy Xèo 166B,Hà Nội,Nam Từ Liêm,Tiệm bánh,3.6,631,166C Đội CấnĐã đóng cửa,,https://www.google.com/maps/place/Th%E1%BB%A7y+X%C3%A8o+166B
+2345,Baekje Galbi Restaurant,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.3,1104,"Five Stars, Lô TT3- nhà C6, C7, C16, C17, Khu đô thị, ngõ 176Đã đóng cửa",,https://www.google.com/maps/place/Baekje+Galbi+Restaurant
+2346,Nhà hàng Biwon,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.4,332,Mở cửa lúc 10:00 Thứ 7,,https://www.google.com/maps/place/Nh%C3%A0+h%C3%A0ng+Biwon
+2347,Bánh Xèo Sơn Lan,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.1,857,167 Đội CấnĐã đóng cửa,,https://www.google.com/maps/place/B%C3%A1nh+X%C3%A8o+S%C6%A1n+Lan
+2348,떼떼 분식 - TêTê Kimbap & Tobokki Mỹ Đình,Hà Nội,Nam Từ Liêm,Tiệm bánh,4.2,863,"sảnh E1 toà Emerald, Ngõ 180 Đường Đình ThônĐã đóng cửa",,https://www.google.com/maps/place/%EB%96%BC%EB%96%BC+%EB%B6%84%EC%8B%9D+-+T%C3%AAT%C3%AA+Kimbap+%26+Tobokki+M%E1%BB%B9+%C4%90%C3%ACnh
+2349,Mỳ Quảng Bà Mua Chi Nhánh Quận 1,Hà Nội,Hai Bà Trưng,Quán phở/bún,4.4,456,Hẻm 60A Lê Thị RiêngĐã đóng cửa,,https://www.google.com/maps/place/M%E1%BB%B3+Qu%E1%BA%A3ng+B%C3%A0+Mua+Chi+Nh%C3%A1nh+Qu%E1%BA%ADn+1
+2350,New Day Restaurant - Vietnamese Cuisine,Hà Nội,Hoàn Kiếm,Tiệm bánh,4.3,2800,72 Mã MâyĐang mở cửa,,https://www.google.com/maps/place/New+Day+Restaurant+-+Vietnamese+Cuisine
+2351,Bún chả Hà Nội Phong Thái,Hà Nội,Bắc Từ Liêm,Quán phở/bún,3.9,312,238 Đ. Trương ĐịnhĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+Phong+Th%C3%A1i
+2352,Bún Chả Hà Nội Hoàn Kiếm,Hà Nội,Bắc Từ Liêm,Quán phở/bún,3.9,372,1a Phạm Văn HaiĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+Ho%C3%A0n+Ki%E1%BA%BFm
+2353,Bún Chả Hà Nội 26,Hà Nội,Bắc Từ Liêm,Quán phở/bún,4.3,1197,8A/9C2 Thái Văn LungĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+26
+2354,Hùng Thái,Hà Nội,Bắc Từ Liêm,Quán phở/bún,4.1,324,109B1 P. Thành CôngĐã đóng cửa,,https://www.google.com/maps/place/H%C3%B9ng+Th%C3%A1i
+2355,Quán Hột Vịt Lộn Thu Hà,Hà Nội,Long Biên,Quán ăn,4.3,1236,175 Đ. Phan Đình PhùngĐã đóng cửa,,https://www.google.com/maps/place/Qu%C3%A1n+H%E1%BB%99t+V%E1%BB%8Bt+L%E1%BB%99n+Thu+H%C3%A0
+2356,Bún Cá Biển - Cơ sở: 01 (A35 BT7 Nguyễn Cao Luyện),Hà Nội,Long Biên,Quán phở/bún,4.1,500,"BT7, A35, Nguyễn Cao LuyệnĐã đóng cửa",,https://www.google.com/maps/place/B%C3%BAn+C%C3%A1+Bi%E1%BB%83n+-+C%C6%A1+s%E1%BB%9F:+01+%28A35+BT7+Nguy%E1%BB%85n+Cao+Luy%E1%BB%87n%29
+2357,Ding Tea Aeon Mall Long Biên,Hà Nội,Long Biên,Quán café,3.8,340,"Aeon Mall, 27 Đ. Cổ LinhMở cả ngày",,https://www.google.com/maps/place/Ding+Tea+Aeon+Mall+Long+Bi%C3%AAn
+2358,Mì Quảng Giao Thủy,Hà Nội,Ba Đình,Quán phở/bún,4.1,388,1B Ba ĐìnhĐã đóng cửa,,https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+Giao+Th%E1%BB%A7y
+2359,Nem Nướng Xuân Dần,Hà Nội,Ba Đình,Quán nướng/BBQ,4.1,463,Ng. 95 P. Giang Văn MinhSắp đóng cửa,,https://www.google.com/maps/place/Nem+N%C6%B0%E1%BB%9Bng+Xu%C3%A2n+D%E1%BA%A7n
+2360,Nem nướng Nha Trang Ý Thiên,Hà Nội,Ba Đình,Quán nướng/BBQ,4.0,320,ngách 98 Ng. Tự DoĐã đóng cửa,,https://www.google.com/maps/place/Nem+n%C6%B0%E1%BB%9Bng+Nha+Trang+%C3%9D+Thi%C3%AAn
+2361,Nem Nướng Nha Trang Cô Lê,Hà Nội,Ba Đình,Quán nướng/BBQ,4.3,659,19H2 Ng. 130 Đ. Xuân ThủySắp đóng cửa,,https://www.google.com/maps/place/Nem+N%C6%B0%E1%BB%9Bng+Nha+Trang+C%C3%B4+L%C3%AA
+2362,Nem nướng Nha Trang - Hoa Béo,Hà Nội,Ba Đình,Quán nướng/BBQ,3.8,366,1 Ng. 108 P. Mai ĐộngĐã đóng cửa,,https://www.google.com/maps/place/Nem+n%C6%B0%E1%BB%9Bng+Nha+Trang+-+Hoa+B%C3%A9o
+2363,Nem Nướng Nha Trang Xuân La,Hà Nội,Ba Đình,Quán nướng/BBQ,4.0,337,6 Ng. 38 Đ. Xuân LaĐã đóng cửa,,https://www.google.com/maps/place/Nem+N%C6%B0%E1%BB%9Bng+Nha+Trang+Xu%C3%A2n+La
+2364,Bánh canh cá Dằm Hương,Hà Nội,Hai Bà Trưng,Tiệm bánh,4.2,764,63 Hai Bà TrưngĐã đóng cửa,,https://www.google.com/maps/place/B%C3%A1nh+canh+c%C3%A1+D%E1%BA%B1m+H%C6%B0%C6%A1ng
+2365,Bún Chả Sinh Từ,Hà Nội,Đống Đa,Quán phở/bún,3.6,404,57A P. Nguyễn KhuyếnĐã đóng cửa,,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+Sinh+T%E1%BB%AB
+2366,Quán Vua Bún Mọc,Hà Nội,Đống Đa,Quán phở/bún,3.7,486,103 P. Thái ThịnhĐã đóng cửa,,https://www.google.com/maps/place/Qu%C3%A1n+Vua+B%C3%BAn+M%E1%BB%8Dc
+2367,Bún Cá Hạnh Béo Hà Nội,Hà Nội,Ba Đình,Quán phở/bún,3.8,387,88 Phan Xích LongĐã đóng cửa,+84827173737,https://www.google.com/maps/place/B%C3%BAn+C%C3%A1+H%E1%BA%A1nh+B%C3%A9o+H%C3%A0+N%E1%BB%99i
+2368,Vincom Plaza Long Biên,Hà Nội,Long Biên,Quán ăn,4.4,1123,Mở cửa lúc 9:30 Thứ 7,,https://www.google.com/maps/place/Vincom+Plaza+Long+Bi%C3%AAn
+2369,Bún Chả Hồ Gươm - Xuân Hòa,TP.HCM,Quận 12,Quán phở/bún,4.0,1467,29 Trương ĐịnhĐã đóng cửa,+842866783756,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+H%E1%BB%93+G%C6%B0%C6%A1m+-+Xu%C3%A2n+H%C3%B2a
+2370,Bún chả Một góc Hà Nội,TP.HCM,Quận 12,Quán phở/bún,4.1,446,243/1 Tô Hiến ThànhĐã đóng cửa,+84865763993,https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+M%E1%BB%99t+g%C3%B3c+H%C3%A0+N%E1%BB%99i
+2371,Bún chả Hà Nội Xưa,TP.HCM,Quận 12,Quán phở/bún,3.9,372,144 Đường số 79Đã đóng cửa,+84946592259,https://www.google.com/maps/place/B%C3%BAn+ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+X%C6%B0a
+2372,Quán Nem,TP.HCM,Quận 12,Quán phở/bún,4.2,6302,15E Nguyễn Thị Minh KhaiĐã đóng cửa,+842862991478,https://www.google.com/maps/place/Qu%C3%A1n+Nem
+2373,Bún Chả 145,TP.HCM,Quận 12,Quán phở/bún,4.3,2675,145 Bùi ViệnTạm thời đóng cửa,+84763373474,https://www.google.com/maps/place/B%C3%BAn+Ch%E1%BA%A3+145
+2374,Nem nướng Ninh Hòa Dì Út,Hà Nội,Hoàng Mai,Quán nướng/BBQ,3.6,545,41c Đ. Hoàng Diệu 2,,https://www.google.com/maps/place/Nem+n%C6%B0%E1%BB%9Bng+Ninh+H%C3%B2a+D%C3%AC+%C3%9At
+2375,Nem Nướng Nha Trang BÉ THẢO,Hà Nội,Hoàng Mai,Quán nướng/BBQ,3.5,955,Mở cửa lúc 10:00 Thứ 7,,https://www.google.com/maps/place/Nem+N%C6%B0%E1%BB%9Bng+Nha+Trang+B%C3%89+TH%E1%BA%A2O
+2376,Lẩu cá Ngon - Tiệm Lẩu 67,TP.HCM,Bình Tân,Quán lẩu,3.2,742,67 Lê Trung NghĩaSắp đóng cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+c%C3%A1+Ngon+-+Ti%E1%BB%87m+L%E1%BA%A9u+67
+2377,Quán Lẩu Dê Hải Nam,TP.HCM,Bình Tân,Quán lẩu,4.0,440,232 Đ. Số 1Sắp đóng cửa,,https://www.google.com/maps/place/Qu%C3%A1n+L%E1%BA%A9u+D%C3%AA+H%E1%BA%A3i+Nam
+2378,Lẩu Dê Tri Kỷ,TP.HCM,Bình Tân,Quán lẩu,4.1,1987,351 Đ. Lê Văn SỹSắp đóng cửa,,https://www.google.com/maps/place/L%E1%BA%A9u+D%C3%AA+Tri+K%E1%BB%B7
+2379,Bia hơi Nam Còi,Hà Nội,Hoàn Kiếm,Quán nhậu/Bar,4.0,490,11 P. Đường ThànhĐang mở cửa,,https://www.google.com/maps/place/Bia+h%C6%A1i+Nam+C%C3%B2i
+2380,Chợ đêm Đồng Xuân - ngành hàng ẩm thực,Hà Nội,Hoàn Kiếm,Quán ăn,4.1,657,"2RPX+WWW Chợ Đồng Xuân, Ng. Đồng Xuân",,https://www.google.com/maps/place/Ch%E1%BB%A3+%C4%91%C3%AAm+%C4%90%E1%BB%93ng+Xu%C3%A2n+-+ng%C3%A0nh+h%C3%A0ng+%E1%BA%A9m+th%E1%BB%B1c
+2381,1900 Le Théâtre,Hà Nội,Hoàn Kiếm,Quán nhậu/Bar,4.2,3397,8B Tạ HiệnCâu lạc bộ đêm có nhạc sống và giờ vàngĐang mở cửa,,https://www.google.com/maps/place/1900+Le+Th%C3%A9%C3%A2tre
+2382,Cafe Thọ,Hà Nội,Hai Bà Trưng,Quán café,4.2,989,117 P. Triệu Việt VươngSắp đóng cửa,,https://www.google.com/maps/place/Cafe+Th%E1%BB%8D
+2383,AN café – Thống Nhất,Hà Nội,Hai Bà Trưng,Quán café,4.4,356,133 P. Nguyễn Đình ChiểuSắp đóng cửa,,https://www.google.com/maps/place/AN+caf%C3%A9+%E2%80%93+Th%E1%BB%91ng+Nh%E1%BA%A5t
+2384,Cafe Thái,Hà Nội,Hai Bà Trưng,Quán café,4.3,604,27 P. Triệu Việt VươngĐã đóng cửa,,https://www.google.com/maps/place/Cafe+Th%C3%A1i
+2385,Cà Phê Thế Giới Trung Nguyên Legend,Hà Nội,Hai Bà Trưng,Quán café,4.3,733,52 P. Hai Bà TrưngSắp đóng cửa,,https://www.google.com/maps/place/C%C3%A0+Ph%C3%AA+Th%E1%BA%BF+Gi%E1%BB%9Bi+Trung+Nguy%C3%AAn+Legend
+2386,Kàffe Cay Xang,Hà Nội,Hai Bà Trưng,Quán café,4.3,903,"101 E5 Ngõ, 29 P. Tạ Quang BửuSắp đóng cửa",,https://www.google.com/maps/place/K%C3%A0ffe+Cay+Xang
+2387,Starbucks Bà Triệu,Hà Nội,Hai Bà Trưng,Quán café,4.2,1599,314 Bà TriệuChuỗi quán cà phê lớn có trụ sở tại SeattleSắp đóng cửa,,https://www.google.com/maps/place/Starbucks+B%C3%A0+Tri%E1%BB%87u
+2388,Industry Cafe,Hà Nội,Hai Bà Trưng,Quán café,3.9,324,93 P. Nguyễn Đình ChiểuSắp đóng cửa,,https://www.google.com/maps/place/Industry+Cafe
+2389,Cà phê NGUYỄN,Hà Nội,Hai Bà Trưng,Quán café,4.0,363,65 P. Lạc TrungĐã đóng cửa,,https://www.google.com/maps/place/C%C3%A0+ph%C3%AA+NGUY%E1%BB%84N
+2390,Cafe MAI,Hà Nội,Hai Bà Trưng,Quán café,3.8,467,96 P. Lê Văn HưuĐã đóng cửa,,https://www.google.com/maps/place/Cafe+MAI
+2391,Karaoke 39 Bùi Thị Xuân,Hà Nội,Hai Bà Trưng,Quán café,4.4,437,39 P. Bùi Thị XuânMở cả ngày,,https://www.google.com/maps/place/Karaoke+39+B%C3%B9i+Th%E1%BB%8B+Xu%C3%A2n
+2392,Văn phòng công chứng ĐÔNG THÀNH PHỐ,TP.HCM,TP Thủ Đức,Quán phở/bún,4.2,353,982 Kha Vạn CânĐã đóng cửa,,https://www.google.com/maps/place/V%C4%83n+ph%C3%B2ng+c%C3%B4ng+ch%E1%BB%A9ng+%C4%90%C3%94NG+TH%C3%80NH+PH%E1%BB%90
+2393,Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh (HCM-UTE),TP.HCM,TP Thủ Đức,Quán phở/bún,4.4,2908,01 Đ. Võ Văn NgânĐã đóng cửa,,https://www.google.com/maps/place/Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+C%C3%B4ng+ngh%E1%BB%87+K%E1%BB%B9+thu%E1%BA%ADt+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh+%28HCM-UTE%29
+2394,The Zero Coffee,TP.HCM,Quận 4,Quán café,4.1,310,Mở cửa lúc 6:00 Thứ 7,,https://www.google.com/maps/place/The+Zero+Coffee
+2395,Gong Cha Nguyễn Thái Bình,TP.HCM,Quận 4,Trà sữa,4.4,1232,59 Đ. Nguyễn Thái BìnhĐã đóng cửa,,https://www.google.com/maps/place/Gong+Cha+Nguy%E1%BB%85n+Th%C3%A1i+B%C3%ACnh
+2396,The Coffee House - Đường 41 - Khánh Hội,TP.HCM,Quận 4,Quán café,4.3,1351,35-37 Đ. Số 41Đã đóng cửa,,https://www.google.com/maps/place/The+Coffee+House+-+%C4%90%C6%B0%E1%BB%9Dng+41+-+Kh%C3%A1nh+H%E1%BB%99i
+2397,Mockingbird Cafe,TP.HCM,Quận 4,Quán café,4.3,611,"14, Đường Tôn Thất ĐạmĐã đóng cửa",,https://www.google.com/maps/place/Mockingbird+Cafe
+2398,Trà sữa May Cha,TP.HCM,Quận 4,Trà sữa,4.0,853,86 Nguyễn HuệĐã đóng cửa,,https://www.google.com/maps/place/Tr%C3%A0+s%E1%BB%AFa+May+Cha
+2399,Katinat Ngô Văn Năm (Nguyễn Siêu),TP.HCM,Quận 4,Quán café,4.1,872,"4B/2, Ngô Văn NămĐang mở cửa",,https://www.google.com/maps/place/Katinat+Ng%C3%B4+V%C4%83n+N%C4%83m+%28Nguy%E1%BB%85n+Si%C3%AAu%29
+2400,Highlands Coffee Ben Van Don HCM,TP.HCM,Quận 4,Quán café,4.0,456,182 Bến Vân ĐồnSắp đóng cửa,,https://www.google.com/maps/place/Highlands+Coffee+Ben+Van+Don+HCM

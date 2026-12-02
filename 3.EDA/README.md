@@ -1,18 +1,21 @@
-# Giai Đoạn 3: Khám Phá & Tiền Xử Lý Dữ Liệu (EDA & Stratified Sampling)
+# Giai Đoạn 3: Khám Phá & Tiền Xử Lý Dữ Liệu (EDA & Stratified Sampling - 15.000 Mẫu)
 
-Thư mục này chứa toàn bộ mã nguồn, dữ liệu chuẩn hóa, hình ảnh trực quan hóa và báo cáo phân tích khám phá dữ liệu (Exploratory Data Analysis - EDA) cho đồ án môn học **Khai thác Dữ liệu Truyền thông Xã hội (IE403)**.
+Thư mục này chứa toàn bộ mã nguồn, dữ liệu chuẩn hóa, hình ảnh trực quan hóa và báo cáo phân tích khám phá dữ liệu (Exploratory Data Analysis - EDA) cho đồ án môn học **Khai thác Dữ liệu Truyền thông Xã hội (IE403)** sau khi bổ sung thêm 5.000 dòng sạch cân bằng vào tập 10.000 dòng ban đầu.
 
 ---
 
 ## 📌 Mục Tiêu Nghiên Cứu
 
-Giai đoạn này đóng vai trò bản lề trong chu trình khoa học dữ liệu và xử lý ngôn ngữ tự nhiên (NLP), nhằm:
-1. **Kiểm định chất lượng dữ liệu thô (Data Profiling)**: Đánh giá tập dữ liệu 42.273 đánh giá ẩm thực cào từ 1.500 quán tại TP.HCM và Hà Nội, nhận diện tỷ lệ khuyết thiếu và hiện tượng mất cân bằng số sao trầm trọng (*Class Imbalance*).
-2. **Làm sạch & Chuẩn hóa (Data Cleaning & Normalization)**: Loại bỏ các tạp âm hệ thống (chuỗi dịch tự động của Google), lọc bỏ bình luận ngắn/nhiễu và khử trùng lặp hoàn toàn.
-3. **Ẩn danh hóa dữ liệu (Anonymization)**: Đảm bảo đạo đức nghiên cứu bằng cách loại bỏ tên tài khoản người đánh giá, URL Google Maps và mã hóa định danh quán thành `place_id`.
-4. **Lấy mẫu phân tầng cân bằng (Stratified Sampling - 10.000 mẫu)**: Cân bằng hoàn hảo 3 nhóm cảm xúc (*Tiêu cực, Trung tính, Tích cực*) làm đầu vào tối ưu cho mô hình ngôn ngữ lớn (LLM Labeling).
-5. **Xây dựng tập đối chứng chuẩn ABSA (Gold Standard - 200 mẫu)**: Trích xuất phân tầng 200 mẫu ẩn số sao theo cấu trúc **5 khía cạnh (`FOOD`, `SERVICE`, `PRICE`, `AMBIENCE`, `GENERAL`) × 3 cực cảm xúc (`POSITIVE`, `NEUTRAL`, `NEGATIVE` + `NONE`)** để gán nhãn độc lập phục vụ kiểm định *Fleiss' Kappa* và *Cohen's Kappa*.
-6. **Khảo sát đặc trưng ngôn ngữ mạng**: Phân tích độ dài câu (kiểm chứng ngưỡng `max_length=128` cho PhoBERT / ViSoBERT / CafeBERT), thống kê tần suất từ lóng (*Teencode*) và biểu tượng cảm xúc (*Emoji*).
+Giai đoạn này thực hiện quy trình tiền xử lý và khám phá dữ liệu cho toàn bộ **64.779** đánh giá cào từ Google Maps:
+1. **Kiểm định chất lượng dữ liệu thô (Data Profiling)**: Đánh giá 64.779 đánh giá từ **2.246** quán có review (trong danh sách 2.400 quán tại TP.HCM và Hà Nội), nhận diện tỷ lệ khuyết thiếu và hiện tượng mất cân bằng số sao (*Class Imbalance*).
+2. **Làm sạch & Chuẩn hóa (Data Cleaning & Normalization)**: Loại bỏ chuỗi dịch tự động của Google, lọc bình luận ngắn/rác (< 4 từ) và khử trùng lặp cả nội bộ lẫn trùng chéo giữa đợt 1 và đợt 2.
+3. **Ẩn danh hóa dữ liệu (Anonymization)**: Loại bỏ tên tài khoản người đánh giá, URL Google Maps và mã hóa định danh quán thành `place_id` (`P0001`–`P2400`).
+4. **Lấy mẫu phân tầng nối tiếp cân bằng (10.000 + 5.000 = 15.000 mẫu)**:
+   - Giữ nguyên tuyệt đối **10.000 mẫu ban đầu** (`REV_00001`–`REV_10000`).
+   - Lọc và lấy mẫu cân bằng đúng **5.000 mẫu mới** từ đợt 2 (`REV_10001`–`REV_15000`: 1.667 Tiêu cực, 1.666 Trung tính, 1.667 Tích cực).
+   - Hợp nhất liền mạch thành tập **15.000 mẫu** cân bằng hoàn hảo **5.000 : 5.000 : 5.000** (*33,33% mỗi cực*) phục vụ gán nhãn bằng LLM.
+5. **Bảo toàn tập đối chứng chuẩn ABSA (Gold Standard - 200 mẫu)**: Tập 200 mẫu ẩn số sao theo cấu trúc **5 khía cạnh (`FOOD`, `SERVICE`, `PRICE`, `AMBIENCE`, `GENERAL`) × 3 cực (`POSITIVE`, `NEUTRAL`, `NEGATIVE`) + `NONE`** cùng 3 file Excel trong `annotation_3_members/` giữ nguyên và khớp 100% với tập 15.000 mẫu.
+6. **Khảo sát đặc trưng ngôn ngữ mạng (15.000 mẫu)**: Phân tích độ dài câu (kiểm chứng ngưỡng `max_length=128` cho PhoBERT / ViSoBERT / CafeBERT), thống kê tần suất *Teencode* và *Emoji*.
 
 ---
 
@@ -21,13 +24,13 @@ Giai đoạn này đóng vai trò bản lề trong chu trình khoa học dữ li
 ```text
 3.EDA/
 │
-├── filter_sample_10k.py            # Script tiền xử lý, khử trùng lặp, ẩn danh và lấy mẫu phân tầng 10k
+├── filter_sample_15k.py            # Script tái lập 10k cũ, lọc sạch đợt 2 (+5k mới) và gộp liền mạch 15k
 ├── export_excel_annotation.py      # Script xuất file Excel có Guideline, Dropdown & Conditional Formatting cho 3 người
-├── generate_figures.py             # Script vẽ và xuất 4 biểu đồ EDA độ phân giải cao (DPI=300)
+├── generate_figures.py             # Script vẽ và xuất 4 biểu đồ EDA độ phân giải cao (DPI=300) cho tập 15k
 ├── execute_notebook_inprocess.py   # Script thực thi tự động các cell và xuất outputs cho Notebook
-├── eda_raw_and_sampled.ipynb       # Jupyter Notebook hoàn chỉnh có sẵn outputs và phân tích học thuật
+├── eda_raw_and_sampled.ipynb       # Jupyter Notebook hoàn chỉnh có sẵn outputs và phân tích học thuật (15k)
 │
-├── dataset_10000_unlabeled.csv     # Bộ dữ liệu 10.000 đánh giá cân bằng sẵn sàng cho LLM gán nhãn
+├── dataset_15000_unlabeled.csv     # Bộ dữ liệu 15.000 đánh giá cân bằng 5.000:5.000:5.000 cho LLM gán nhãn
 ├── gold_standard_200_template.csv  # Mẫu đối chứng 200 đánh giá (ẨN số sao) định dạng CSV
 ├── gold_standard_200_template.xlsx # Mẫu đối chứng 200 đánh giá định dạng Excel (2 sheets: Hướng dẫn + Gán nhãn)
 ├── annotation_3_members/           # Thư mục chứa 3 file Excel độc lập cho 3 thành viên gán nhãn
@@ -35,183 +38,154 @@ Giai đoạn này đóng vai trò bản lề trong chu trình khoa học dữ li
 │   ├── annotator_2.xlsx            # File gán nhãn của Thành viên 2
 │   └── annotator_3.xlsx            # File gán nhãn của Thành viên 3
 │
-├── figures/                        # Thư mục lưu trữ biểu đồ trực quan hóa độ phân giải cao
-│   ├── star_distribution_comparison.png  # So sánh phân bố số sao trước và sau lấy mẫu
-│   ├── word_count_analysis.png           # Phân bố độ dài từ & Boxplot theo nhóm cảm xúc
-│   ├── teencode_and_emoji_stats.png      # Tỷ lệ sử dụng Emoji & Top 10 Teencode
-│   └── location_and_category_dist.png    # Phân bố địa lý và danh mục ngành hàng F&B
+├── figures/                        # Thư mục lưu trữ biểu đồ trực quan hóa độ phân giải cao (300 DPI)
+│   ├── star_distribution_comparison.png  # So sánh phân bố số sao trước (thô) và sau lấy mẫu (15k)
+│   ├── word_count_analysis.png           # Phân bố độ dài từ & Boxplot theo nhóm cảm xúc (15k)
+│   ├── teencode_and_emoji_stats.png      # Tỷ lệ sử dụng Emoji & Top 10 Teencode (15k)
+│   └── location_and_category_dist.png    # Phân bố địa lý và danh mục ngành hàng F&B (15k)
 │
 └── README.md                       # Tài liệu báo cáo chi tiết Giai đoạn 3 (file này)
 ```
 
 ---
 
-## 📊 1. Quy Trình Làm Sạch & Lấy Mẫu Phân Tầng
+## 📊 1. Quy Trình Làm Sạch & Lấy Mẫu Phân Tầng (10k + 5k → 15k)
 
 ### 1.1. Phễu Lọc Dữ Liệu (Data Filtering Funnel)
 
-| Bước thực hiện | Tiêu chí xử lý | Số lượng còn lại | Số lượng bị loại |
-| :--- | :--- | :---: | :---: |
-| **0. Dữ liệu thô ban đầu** | Đọc từ `2.Crawl_data/fnb_reviews_30_per_place.csv` | **42.273** | - |
-| **1. Khử khuyết thiếu (NaN)** | Loại bỏ bản ghi khuyết thiếu ở `so_sao` hoặc `noi_dung_review` | **42.008** | -265 dòng |
-| **2. Làm sạch & Lọc độ dài** | Xóa tag Google Translate, yêu cầu $\ge 4$ từ và có ký tự Latin/Việt | **41.930** | -78 dòng |
-| **3. Khử trùng lặp nội dung** | Áp dụng `drop_duplicates(subset=['noi_dung_review'])` | **41.652** | -278 dòng |
-| **4. Lấy mẫu phân tầng cân bằng** | Lấy ngẫu nhiên theo 3 nhóm cảm xúc với seed cố định `random_state=42` | **10.000** | Tập chuẩn |
+| Bước thực hiện | Đợt 1 (`stt_quan` ≤ 1500) | Đợt 2 (`stt_quan` > 1500) | Tổng hợp 2 đợt | Ghi chú |
+| :--- | :---: | :---: | :---: | :--- |
+| **0. Dữ liệu thô ban đầu** | **42.273** (1.414 quán) | **22.506** (832 quán) | **64.779** (2.246 quán) | Đọc từ `2.Crawl_data/fnb_reviews_30_per_place.csv` |
+| **1. Khử khuyết thiếu (NaN)** | 42.008 (-265) | 22.419 (-87) | **64.427** (-352) | Loại dòng thiếu `so_sao` hoặc `noi_dung_review` |
+| **2. Làm sạch & Lọc độ dài** | 41.930 (-78) | 22.383 (-36) | **64.313** (-114) | Xóa tag Google Translate, yêu cầu $\ge 4$ từ & chữ cái |
+| **3. Khử trùng lặp nội bộ** | 41.652 (-278) | 22.309 (-74) | **63.961** (-352) | `drop_duplicates(subset=['noi_dung_review'])` từng đợt |
+| **4. Khử trùng chéo giữa 2 đợt** | 41.652 | 22.199 (-110) | **63.851** (-110) | Loại bình luận đợt 2 trùng nội dung với tập sạch đợt 1 |
+| **5. Lấy mẫu phân tầng (`seed=42`)** | **10.000** (`REV_00001..10000`) | **5.000** (`REV_10001..15000`) | **15.000** | Gộp liền mạch, phủ **2.221 `place_id`** |
 
 ### 1.2. Giải Quyết Mất Cân Bằng Nhãn (Class Imbalance)
 
-Trong dữ liệu cào thô từ Google Maps, người dùng có xu hướng đánh giá cực kỳ thiên lệch về 5 sao (chiếm **51.89%**), tổng nhóm tích cực (4-5 sao) chiếm tới **73.26%**, trong khi nhóm trung tính 3 sao chỉ chiếm vỏn vẹn **8.33%**.
+Trong **63.851** đánh giá sạch sau lọc, 5 sao chiếm **51,57%** (tổng nhóm tích cực 4–5 sao chiếm **72,55%**), trong khi 3 sao chỉ chiếm **8,21%** (5.245 mẫu). Nhờ bổ sung đợt 2 có **1.756** mẫu 3 sao sạch khả dụng, tập hợp nhất **15.000 mẫu** đạt cân bằng hoàn hảo:
 
-Chiến lược lấy mẫu phân tầng 10.000 mẫu đã tái cấu trúc hoàn hảo tỷ lệ phân bổ:
-
-| Nhóm cảm xúc | Số sao | Số lượng thô (sau lọc) | Tỷ lệ thô (%) | Số lượng sau lấy mẫu (10k) | Tỷ lệ sau lấy mẫu (%) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Tiêu cực (Negative)** | 1.0 & 2.0 sao | 7.737 | 18.58% | **3.333** | **33.33%** |
-| *(Trong đó: 1 sao)* | 1.0 sao | 5.989 | 14.38% | 2.546 | 25.46% |
-| *(Trong đó: 2 sao)* | 2.0 sao | 1.748 | 4.20% | 787 | 7.87% |
-| **Trung tính (Neutral)** | 3.0 sao | 3.489 | 8.38% | **3.334** | **33.34%** |
-| **Tích cực (Positive)** | 4.0 & 5.0 sao | 30.426 | 73.05% | **3.333** | **33.33%** |
-| *(Trong đó: 4 sao)* | 4.0 sao | 8.932 | 21.44% | 991 | 9.91% |
-| *(Trong đó: 5 sao)* | 5.0 sao | 21.494 | 51.60% | 2.342 | 23.42% |
-| **Tổng cộng** | - | **41.652** | **100%** | **10.000** | **100%** |
+| Nhóm cảm xúc | Số sao | Tập sạch tổng (63.851) | Đợt 1 (`1..10.000`) | Đợt 2 (`10.001..15.000`) | Tổng 15k | Tỷ lệ 15k (%) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Tiêu cực (Negative)** | 1.0 & 2.0 sao | 12.279 (19,23%) | 3.333 | 1.667 | **5.000** | **33,33%** |
+| *(Trong đó: 1 sao)* | 1.0 sao | 9.477 (14,84%) | 2.546 | 1.273 | 3.819 | 25,46% |
+| *(Trong đó: 2 sao)* | 2.0 sao | 2.802 (4,39%) | 787 | 394 | 1.181 | 7,87% |
+| **Trung tính (Neutral)** | 3.0 sao | 5.245 (8,21%) | 3.334 | 1.666 | **5.000** | **33,33%** |
+| **Tích cực (Positive)** | 4.0 & 5.0 sao | 46.327 (72,55%) | 3.333 | 1.667 | **5.000** | **33,33%** |
+| *(Trong đó: 4 sao)* | 4.0 sao | 13.399 (20,98%) | 991 | 451 | 1.442 | 9,61% |
+| *(Trong đó: 5 sao)* | 5.0 sao | 32.928 (51,57%) | 2.342 | 1.216 | 3.558 | 23,72% |
+| **Tổng cộng** | - | **63.851 (100%)** | **10.000** | **5.000** | **15.000** | **100%** |
 
 ![So sánh phân bố số sao trước và sau lấy mẫu](figures/star_distribution_comparison.png)
 
-> **💡 Ý nghĩa thực tiễn**: Việc cân bằng hoàn hảo tỷ lệ 3 cực (**33.33% : 33.34% : 33.33%**) ngăn chặn mô hình học máy và LLM bị thiên kiến dự đoán nghiêng về nhãn đa số (Majority Class Bias), giúp mô hình nhạy bén hơn với các sắc thái trung tính và tiêu cực.
-
 ---
 
-## 📈 2. Phân Tích Độ Dài Văn Bản & Luận Cứ Chọn Ngưỡng PhoBERT
+## 📈 2. Phân Tích Độ Dài Văn Bản & Luận Cứ Ngưỡng PhoBERT (15.000 Mẫu)
 
 ### 2.1. Thống Kê Độ Dài Từ (Word Count)
 
-- **Số từ trung bình (Mean)**: 61.23 từ
-- **Trung vị (Median)**: 42.00 từ
-- **Độ lệch chuẩn (Std)**: 63.85 từ
-- **Phân vị 90% (P90)**: 133.00 từ
-- **Phân vị 95% (P95)**: 181.05 từ
-- **Phân vị 99% (P99)**: 327.01 từ
-- **Tỷ lệ bình luận $\le 128$ từ**: **90.51%**
+- **Số từ trung bình (Mean)**: **64,42 từ**
+- **Trung vị (Median)**: **44,00 từ**
+- **Độ lệch chuẩn (Std)**: **67,30 từ**
+- **Phân vị 90% (P90)**: **135,00 từ**
+- **Phân vị 95% (P95)**: **190,00 từ**
+- **Phân vị 99% (P99)**: **336,01 từ**
+- **Tỷ lệ bình luận $\le 128$ từ**: **89,09%**
 
 ![Phân tích độ dài bình luận và ngưỡng PhoBERT](figures/word_count_analysis.png)
 
-### 2.2. Luận Chứng Khoa Học Cho Ngưỡng `max_length = 128`
-Trong mô hình Transformer học sâu tiếng Việt (như PhoBERT `vinai/phobert-base-v2`), cơ chế *Self-Attention* có độ phức tạp tính toán và tiêu thụ bộ nhớ tỉ lệ $O(L^2)$ với chiều dài chuỗi $L$:
-- Ngưỡng **128 từ** bao phủ trọn vẹn **90.51%** các đánh giá mà không cần cắt cụt văn bản (*truncation*).
-- So với ngưỡng `max_length = 256`, việc lựa chọn 128 giúp **giảm 4 lần chi phí ma trận Attention**, cho phép tăng gấp đôi kích thước lô (*batch size*) khi fine-tuning trên GPU, rút ngắn thời gian huấn luyện mà không làm suy giảm hiệu năng trích xuất khía cạnh.
+### 2.2. Luận Chứng Thực Nghiệm Cho Ngưỡng Tokenization
+Trong các mô hình Transformer tiếng Việt (PhoBERT `vinai/phobert-base-v2`, ViSoBERT, CafeBERT), chi phí Self-Attention tỷ lệ $O(L^2)$:
+- Ngưỡng **`max_length = 128`** bao phủ trọn vẹn **89,09%** đánh giá và giảm **4 lần** chi phí Attention so với 256.
+- Mức độ phủ giảm nhẹ từ 90,51% (10k) xuống 89,09% (15k) do 5.000 mẫu mới có tỷ lệ bung nút "Xem thêm" đầy đủ hơn (tỷ lệ bình luận bị cắt dấu `…` ở đợt 2 chỉ còn **1,64%** so với 9,41% ở đợt 1), giúp văn bản giữ trọn ngữ cảnh dài hơn ở phần cuối câu. Khi fine-tuning có thể thử nghiệm đối chứng giữa `max_length=128` và `max_length=256` (bao phủ >95% mẫu).
 
 ### 2.3. Tương Phản Độ Dài Giữa Các Nhóm Cảm Xúc (Boxplot Insights)
 
 | Nhóm cảm xúc | Số lượng mẫu | Độ dài trung bình (Mean) | Trung vị (Median) | Độ lệch chuẩn (Std) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Tiêu cực (1-2 sao)** | 3.333 | **71.59 từ** | **51.0 từ** | 72.32 |
-| **Trung tính (3 sao)** | 3.334 | **62.80 từ** | **44.0 từ** | 64.63 |
-| **Tích cực (4-5 sao)** | 3.333 | **49.30 từ** | **34.0 từ** | 52.48 |
-
-> **🔍 Nhận xét tâm lý hành vi**: Người tiêu dùng khi có trải nghiệm tiêu cực có xu hướng viết rất dài để bộc lộ bức xúc và giải thích cặn kẽ nguyên nhân (thái độ phục vụ, giá cả, vệ sinh). Ngược lại, người tiêu dùng hài lòng thường để lại những lời khen ngắn gọn, súc tích.
+| **Tiêu cực (1–2 sao)** | 5.000 | **75,03 từ** | **52,0 từ** | 75,49 |
+| **Trung tính (3 sao)** | 5.000 | **65,95 từ** | **46,0 từ** | 67,24 |
+| **Tích cực (4–5 sao)** | 5.000 | **52,28 từ** | **35,0 từ** | 55,76 |
 
 ---
 
-## 💬 3. Đặc Trưng Ngôn Ngữ Mạng: Teencode & Emoji
+## 💬 3. Đặc Trưng Ngôn Ngữ Mạng: Teencode & Emoji (15.000 Mẫu)
 
 ![Thống kê Emoji và Teencode](figures/teencode_and_emoji_stats.png)
 
 ### 3.1. Thói Quen Sử Dụng Biểu Tượng Cảm Xúc (Emoji)
-- **Tỷ lệ trung bình toàn bộ tập dữ liệu**: **8.89%** bình luận có chứa ít nhất 1 biểu tượng cảm xúc.
+- **Tỷ lệ trung bình toàn bộ 15.000 mẫu**: **9,61%** bình luận có chứa ít nhất 1 biểu tượng cảm xúc.
 - **Theo nhóm cảm xúc**:
-  - Nhóm Tích cực (4-5 sao): **9.99%** (Đặc biệt mức 5 sao đạt **11.14%** - thường dùng các icon khen ngợi: ❤️, 👍, 😍).
-  - Nhóm Trung tính (3 sao): **8.49%**.
-  - Nhóm Tiêu cực (1-2 sao): **8.19%** (Mức 1 sao đạt **7.86%** - thường dùng các icon bày tỏ phẫn nộ, thất vọng: 😡, 👎, 🤮).
+  - Nhóm Tích cực (4–5 sao): **11,24%** (mức 5 sao đạt **12,76%**).
+  - Nhóm Tiêu cực (1–2 sao): **8,84%** (mức 1 sao đạt **8,25%**).
+  - Nhóm Trung tính (3 sao): **8,76%**.
 
 ### 3.2. Top 10 Từ Lóng / Teencode Phổ Biến Nhất
 
 | Hạng | Từ lóng / Teencode | Từ gốc chuẩn hóa | Tổng số lần xuất hiện | Số bình luận chứa từ |
 | :---: | :--- | :--- | :---: | :---: |
-| **1** | `ko` | không | 3.313 lần | 1.656 review |
-| **2** | `k` | không | 1.691 lần | 949 review |
-| **3** | `ok` | ổn / đồng ý | 839 lần | 728 review |
-| **4** | `đc` | được | 652 lần | 505 review |
-| **5** | `nv` | nhân viên | 616 lần | 428 review |
-| **6** | `kh` | không / khách hàng | 263 lần | 141 review |
-| **7** | `vs` | với | 215 lần | 184 review |
-| **8** | `dc` | được | 203 lần | 165 review |
-| **9** | `mn` | mọi người | 160 lần | 145 review |
-| **10** | `oke` | ok / được | 157 lần | 139 review |
-
-> **🛠️ Ứng dụng cho Giai đoạn Gán nhãn & Tiền xử lý**: Kết quả này khẳng định sự cần thiết của việc xây dựng từ điển chuẩn hóa Teencode (`ko`, `k` $\rightarrow$ `không`; `đc`, `dc` $\rightarrow$ `được`; `nv` $\rightarrow$ `nhân viên`) và chuyển đổi Emoji sang dạng text descriptor trước khi đưa vào mô hình Transformer.
+| **1** | `ko` | không | 5.328 lần | 2.606 review |
+| **2** | `k` | không | 2.673 lần | 1.457 review |
+| **3** | `ok` | ổn / đồng ý | 1.298 lần | 1.130 review |
+| **4** | `đc` | được | 997 lần | 767 review |
+| **5** | `nv` | nhân viên | 916 lần | 640 review |
+| **6** | `kh` | không / khách hàng | 426 lần | 234 review |
+| **7** | `vs` | với | 346 lần | 288 review |
+| **8** | `dc` | được | 328 lần | 269 review |
+| **9** | `oke` | ok / được | 265 lần | 241 review |
+| **10** | `mn` | mọi người | 238 lần | 213 review |
 
 ---
 
-## 🗺️ 4. Phân Bố Không Gian Địa Lý & Ngành Hàng Ẩm Thực
+## 🗺️ 4. Phân Bố Không Gian Địa Lý & Ngành Hàng Ẩm Thực (15.000 Mẫu)
 
 ![Phân bố địa lý và loại hình ẩm thực](figures/location_and_category_dist.png)
 
-- **Cân bằng địa lý hoàn hảo**:
-  - **Hà Nội**: 5.016 mẫu (**50.16%**)
-  - **TP. Hồ Chí Minh**: 4.984 mẫu (**49.84%**)
+- **Cân bằng địa lý giữa 2 thành phố**:
+  - **Hà Nội**: 7.590 mẫu (**50,60%**)
+  - **TP. Hồ Chí Minh**: 7.410 mẫu (**49,40%**)
 - **Top 5 quận/huyện đóng góp nhiều đánh giá nhất**:
-  1. Hoàn Kiếm (Hà Nội): 778 mẫu
-  2. Đống Đa (Hà Nội): 681 mẫu
-  3. TP. Thủ Đức (TP.HCM): 528 mẫu
-  4. Ba Đình (Hà Nội): 493 mẫu
-  5. Quận 2 (TP.HCM): 468 mẫu
-- **Đa dạng hóa danh mục ngành hàng F&B**:
-  - Quán phở/bún: 2.067 mẫu (20.7%)
-  - Quán café: 1.807 mẫu (18.1%)
-  - Quán nhậu/Bar: 1.411 mẫu (14.1%)
-  - Nhà hàng: 1.235 mẫu (12.4%)
-  - Quán lẩu & Quán nướng: 1.832 mẫu (18.3%)
-  - Tiệm bánh, Trà sữa, Buffet, Quán ăn bình dân: 1.648 mẫu (16.4%)
+  1. Hoàn Kiếm (Hà Nội): 916 mẫu
+  2. Đống Đa (Hà Nội): 898 mẫu
+  3. Ba Đình (Hà Nội): 760 mẫu
+  4. Quận 2 (TP.HCM): 629 mẫu
+  5. Hai Bà Trưng (Hà Nội): 627 mẫu
+- **Phân bổ danh mục ngành hàng F&B (15.000 mẫu)**:
+  - Quán phở/bún: 2.961 mẫu (19,7%)
+  - Nhà hàng: 2.930 mẫu (19,5%)
+  - Quán café: 2.321 mẫu (15,5%)
+  - Quán nhậu/Bar: 1.681 mẫu (11,2%)
+  - Quán lẩu: 1.323 mẫu (8,8%)
+  - Tiệm bánh: 1.025 mẫu (6,8%)
+  - Quán nướng/BBQ: 962 mẫu (6,4%)
+  - Quán ăn, Cơm niêu/Quán cơm, Buffet, Trà sữa: 1.797 mẫu (12,0%)
 
 ---
 
-## 🎯 5. Thiết Kế Tập Đối Chứng Chuẩn ABSA (Gold Standard - 200 Mẫu, 5 Khía Cạnh × 3 Cực Cảm Xúc)
+## 🎯 5. Tập Đối Chứng Chuẩn ABSA (Gold Standard - 200 Mẫu, 5 Khía Cạnh × 3 Cực Cảm Xúc)
 
-File `3.EDA/gold_standard_200_template.csv` được thiết lập theo chuẩn **Phân tích cảm xúc đa khía cạnh (Aspect-Based Sentiment Analysis - ABSA)** nhằm làm thước đo chuẩn (*Ground Truth*) để đánh giá chất lượng gán nhãn của con người và đa mô hình ngôn ngữ lớn (Gemini Flash / Llama 3 / Gemma 3):
-
-1. **Quy mô & Phân tầng**: Đúng **200 mẫu** trích xuất phân tầng từ tập 10.000 dòng:
-   - 66 mẫu Tiêu cực (1-2 sao)
-   - 68 mẫu Trung tính (3 sao)
-   - 66 mẫu Tích cực (4-5 sao)
-2. **Ẩn số sao (`so_sao`)**: Cột xếp hạng sao bị loại bỏ hoàn toàn để người gán nhãn đánh giá khách quan 100% dựa trên ngữ nghĩa câu chữ.
-3. **Cấu trúc 13 trường thông tin (8 cột Metadata + 5 cột Khía cạnh ABSA)**:
-   - **Metadata (8 cột)**: `id`, `place_id`, `thanh_pho`, `quan_huyen`, `phan_loai`, `thoi_gian`, `so_luot_thich`, `noi_dung_review`.
-   - **5 Khía cạnh ABSA đặc thù ngành F&B (5 cột)**:
-     | Mã khía cạnh | Tên khía cạnh | Phạm vi ngữ nghĩa trong đánh giá F&B |
-     | :--- | :--- | :--- |
-     | **`FOOD`** | Đồ ăn & Thức uống | Hương vị, độ tươi ngon, cách chế biến, khẩu phần (nhiều/ít), thực đơn, trình bày món. |
-     | **`SERVICE`** | Dịch vụ & Phục vụ | Thái độ nhân viên (`nv`), chủ quán, bảo vệ, tốc độ lên món, quy trình gọi món/thanh toán. |
-     | **`PRICE`** | Giá cả | Mức giá đắt/rẻ/hợp lý so với chất lượng, phụ thu, khuyến mãi. |
-     | **`AMBIENCE`** | Không gian & Vệ sinh | Không gian (rộng/chật, mát/nóng, yên tĩnh/ồn ào), decor, bàn ghế, **vệ sinh an toàn thực phẩm**. |
-     | **`GENERAL`** | Đánh giá chung & Vị trí | Nhận xét tổng thể không nêu khía cạnh cụ thể, ý định quay lại, vị trí quán/chỗ để xe. |
-4. **Bộ nhãn gán cho mỗi khía cạnh (3 Cực cảm xúc + `NONE`)**:
-   - `POSITIVE`: Khen ngợi, hài lòng, đánh giá tích cực về khía cạnh đó.
-   - `NEGATIVE`: Chê bai, phàn nàn, thất vọng, bức xúc về khía cạnh đó.
-   - `NEUTRAL`: Chỉ đề cập thông tin khách quan (VD: *"Phở giá 50k"*) hoặc khen chê trung hòa.
-   - `NONE` (hoặc để trống): Bình luận không đề cập đến khía cạnh này.
-5. **Mục đích kiểm định học thuật (3 Annotators)**:
-   - 3 thành viên nhóm làm việc độc lập trên 3 file Excel riêng biệt trong `3.EDA/annotation_3_members/` (`annotator_1.xlsx`, `annotator_2.xlsx`, `annotator_3.xlsx`) có tích hợp sẵn Sheet Hướng dẫn, Dropdown chọn nhãn và tự động tô màu theo cực cảm xúc.
-   - Đo lường hệ số đồng thuận **Average Pairwise Cohen's Kappa** ($\kappa = \frac{\kappa_{12} + \kappa_{23} + \kappa_{13}}{3}$) và **Fleiss' Kappa** trên từng khía cạnh trong 5 khía cạnh.
-   - Tổng hợp nhãn chuẩn bằng biểu quyết đa số (*Majority Voting* $\ge 2/3$ thành viên) và đối sánh với nhãn sinh bởi LLM theo 4 nhóm: *Exact match*, *Updated*, *Only removed*, *Only added*.
+File `3.EDA/gold_standard_200_template.csv` và bộ 3 file Excel trong `3.EDA/annotation_3_members/` giữ nguyên 200 mẫu chuẩn phân tầng trích xuất từ `REV_00001`–`REV_10000` (66 Tiêu cực, 68 Trung tính, 66 Tích cực; ẩn cột `so_sao`) và **khớp 100%** với `dataset_15000_unlabeled.csv`:
+- **5 Khía cạnh**: `FOOD`, `SERVICE`, `PRICE`, `AMBIENCE`, `GENERAL`.
+- **4 Giá trị gán**: `POSITIVE`, `NEGATIVE`, `NEUTRAL`, `NONE`.
+- **Kiểm định đồng thuận**: Tính *Average Pairwise Cohen's Kappa* ($\kappa = \frac{\kappa_{12} + \kappa_{23} + \kappa_{13}}{3}$) và *Fleiss' Kappa* giữa 3 thành viên trước khi đối sánh với LLM trên tập 15.000 mẫu.
 
 ---
 
 ## 🚀 6. Hướng Dẫn Tái Lập Kết Quả (Reproducibility)
 
-Để chạy lại toàn bộ quy trình từ dòng lệnh:
-
 ```bash
-# 1. Chạy tiền xử lý và lấy mẫu phân tầng 10k (tự động xuất 2 file CSV)
-python -X utf8 3.EDA/filter_sample_10k.py
+# 1. Lọc bổ sung 5.000 mẫu sạch, kiểm chứng 10k cũ và xuất dataset_15000_unlabeled.csv
+python -X utf8 3.EDA/filter_sample_15k.py
 
-# 2. Xuất file Excel gán nhãn có Dropdown & Guideline cho 3 thành viên
+# 2. (Nếu cần xuất lại bộ Excel 200 mẫu cho 3 thành viên)
 python -X utf8 3.EDA/export_excel_annotation.py
 
-# 3. Vẽ và xuất 4 biểu đồ độ phân giải cao vào 3.EDA/figures/
+# 3. Vẽ và xuất 4 biểu đồ độ phân giải cao (DPI=300) vào 3.EDA/figures/
 python -X utf8 3.EDA/generate_figures.py
 
-# 4. Thực thi và cập nhật kết quả vào Jupyter Notebook
-python -X utf8 3.EDA/execute_notebook_inprocess.py
+# 4. Tạo và thực thi toàn bộ cells vào Jupyter Notebook
+python -X utf8 3.EDA/generate_and_execute_notebook.py
 ```
 
-Sau đó, có thể mở trực tiếp file `3.EDA/eda_raw_and_sampled.ipynb` trên VS Code hoặc JupyterLab để quan sát toàn bộ bảng biểu và đồ họa đã được render sẵn.
+Sau khi chạy xong, mở trực tiếp `3.EDA/eda_raw_and_sampled.ipynb` để xem toàn bộ bảng thống kê và biểu đồ đã render sẵn.

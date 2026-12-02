@@ -490,3 +490,1208 @@
 📁 File CSV : c:\Users\ZiLing05\Desktop\IE403.R11_v1\fnb_hcm_hn_1500_leads.csv
 [19:22:34] 📁 File XLSX: c:\Users\ZiLing05\Desktop\IE403.R11_v1\fnb_hcm_hn_1500_leads.xlsx
 [19:22:34] 🏁 CHƯƠNG TRÌNH KẾT THÚC THÀNH CÔNG.
+[17:08:49] ============================================================
+[17:08:49] SCRAPER F&B GOOGLE MAPS - PRODUCTION RESILIENT (MULTI-TAB)
+[17:08:49] Target: 2300 | Concurrency: 3 | Rating: 3.0-4.4 | Reviews >= 300
+[17:08:49] ============================================================
+[17:08:49] 📂 Đã nạp thành công 1500 quán từ fnb_hcm_hn_leads.csv
+[17:08:49]    Trong đó: TP.HCM = 752 quán | Hà Nội = 748 quán
+[17:08:49] 📋 Truy vấn còn lại: Hà Nội = 415 | TP.HCM = 669
+[17:08:52] [Step 1 | W1] 'quán chè Đông Anh Hà Nội' (HCM:752 | HN:748) | Còn thiếu: 800
+[17:08:52] [Step 2 | W2] 'mì cay Thanh Xuân Hà Nội' (HCM:752 | HN:748) | Còn thiếu: 800
+[17:08:52] [Step 3 | W3] 'bánh cuốn Hoài Đức Hà Nội' (HCM:752 | HN:748) | Còn thiếu: 800
+[17:09:06]   ✅ [Step 3] +1 mới | Tổng: 1501/2300 (HCM:752, HN:749)
+[17:09:08] [Step 4 | W3] 'quán ốc Thanh Xuân Hà Nội' (HCM:752 | HN:749) | Còn thiếu: 799
+[17:09:10]   ➖ [Step 1] 0 quán mới thỏa điều kiện
+[17:09:12] [Step 5 | W1] 'quán ăn Tây Hồ Hà Nội' (HCM:752 | HN:749) | Còn thiếu: 799
+[17:09:19]   ✅ [Step 2] +5 mới | Tổng: 1506/2300 (HCM:752, HN:754)
+[17:09:22] [Step 6 | W2] 'buffet Quận 12 TP.HCM' (HCM:752 | HN:754) | Còn thiếu: 794
+[17:09:22]   ✅ [Step 4] +1 mới | Tổng: 1507/2300 (HCM:752, HN:755)
+[17:09:24] [Step 7 | W3] 'quán bún Tân Bình TP.HCM' (HCM:752 | HN:755) | Còn thiếu: 793
+[17:09:32]   ➖ [Step 5] 0 quán mới thỏa điều kiện
+[17:09:34] [Step 8 | W1] 'gà rán Quận 2 TP.HCM' (HCM:752 | HN:755) | Còn thiếu: 793
+[17:09:40]   ✅ [Step 6] +5 mới | Tổng: 1512/2300 (HCM:757, HN:755)
+[17:09:41] [Step 9 | W2] 'nhà hàng Tây Hồ Hà Nội' (HCM:757 | HN:755) | Còn thiếu: 788
+[17:09:46]   ✅ [Step 7] +5 mới | Tổng: 1517/2300 (HCM:762, HN:755)
+[17:09:48] [Step 10 | W3] 'quán ốc Hà Đông Hà Nội' (HCM:762 | HN:755) | Còn thiếu: 783
+[17:09:52]   ✅ [Step 8] +6 mới | Tổng: 1523/2300 (HCM:768, HN:755)
+[17:09:54] [Step 11 | W1] 'cháo Thanh Xuân Hà Nội' (HCM:768 | HN:755) | Còn thiếu: 777
+[17:10:11]   ➖ [Step 10] 0 quán mới thỏa điều kiện
+[17:10:14] [Step 12 | W3] 'bò né Thanh Xuân Hà Nội' (HCM:768 | HN:755) | Còn thiếu: 777
+[17:10:29]   ➖ [Step 12] 0 quán mới thỏa điều kiện
+[17:10:31] [Step 13 | W3] 'cháo Nam Từ Liêm Hà Nội' (HCM:768 | HN:755) | Còn thiếu: 777
+[17:10:35]   ✅ [Step 9] +3 mới | Tổng: 1526/2300 (HCM:768, HN:758)
+[17:10:37] [Step 14 | W2] 'món hàn Gia Lâm Hà Nội' (HCM:768 | HN:758) | Còn thiếu: 774
+[17:10:40]   ✅ [Step 11] +3 mới | Tổng: 1529/2300 (HCM:768, HN:761)
+[17:10:43] [Step 15 | W1] 'sushi Nam Từ Liêm Hà Nội' (HCM:768 | HN:761) | Còn thiếu: 771
+[17:10:44]   ➖ [Step 13] 0 quán mới thỏa điều kiện
+[17:10:47] [Step 16 | W3] 'quán ốc Tây Hồ Hà Nội' (HCM:768 | HN:761) | Còn thiếu: 771
+[17:10:49]   ➖ [Step 15] 0 quán mới thỏa điều kiện
+[17:10:51] [Step 17 | W1] 'bún đậu mắm tôm Hoàn Kiếm Hà Nội' (HCM:768 | HN:761) | Còn thiếu: 771
+[17:10:56]   ➖ [Step 16] 0 quán mới thỏa điều kiện
+[17:10:58]   ➖ [Step 14] 0 quán mới thỏa điều kiện
+[17:10:58] [Step 18 | W3] 'quán ốc Hai Bà Trưng Hà Nội' (HCM:768 | HN:761) | Còn thiếu: 771
+[17:11:00] [Step 19 | W2] 'quán ăn vặt Hoàng Mai Hà Nội' (HCM:768 | HN:761) | Còn thiếu: 771
+[17:11:11]   ➖ [Step 18] 0 quán mới thỏa điều kiện
+[17:11:13] [Step 20 | W3] 'món thái Đống Đa Hà Nội' (HCM:768 | HN:761) | Còn thiếu: 771
+[17:11:28]   ✅ [Step 17] +4 mới | Tổng: 1533/2300 (HCM:768, HN:765)
+[17:11:31] [Step 21 | W1] 'bánh cuốn Ba Đình Hà Nội' (HCM:768 | HN:765) | Còn thiếu: 767
+[17:11:40]   ✅ [Step 20] +7 mới | Tổng: 1540/2300 (HCM:768, HN:772)
+[17:11:42] [Step 22 | W3] 'trà sữa Thủ Đức TP.HCM' (HCM:768 | HN:772) | Còn thiếu: 760
+[17:11:43]   ✅ [Step 19] +5 mới | Tổng: 1545/2300 (HCM:768, HN:777)
+[17:11:45] [Step 23 | W2] 'mì cay TP Thủ Đức TP.HCM' (HCM:768 | HN:777) | Còn thiếu: 755
+[17:11:52]   ✅ [Step 23] +8 mới | Tổng: 1553/2300 (HCM:776, HN:777)
+[17:11:53]   ✅ [Step 22] +2 mới | Tổng: 1555/2300 (HCM:778, HN:777)
+[17:11:54] [Step 24 | W2] 'bánh mì Hoài Đức Hà Nội' (HCM:778 | HN:777) | Còn thiếu: 745
+[17:11:55] [Step 25 | W3] 'quán ốc Nam Từ Liêm Hà Nội' (HCM:778 | HN:777) | Còn thiếu: 745
+[17:11:57]   ✅ [Step 21] +2 mới | Tổng: 1557/2300 (HCM:778, HN:779)
+[17:12:00]   ➖ [Step 24] 0 quán mới thỏa điều kiện
+[17:12:00] [Step 26 | W1] 'quán ăn Nhà Bè TP.HCM' (HCM:778 | HN:779) | Còn thiếu: 743
+[17:12:01]   ➖ [Step 25] 0 quán mới thỏa điều kiện
+[17:12:02] [Step 27 | W2] 'quán phở Tân Bình TP.HCM' (HCM:778 | HN:779) | Còn thiếu: 743
+[17:12:03] [Step 28 | W3] 'bún đậu mắm tôm Quận 10 TP.HCM' (HCM:778 | HN:779) | Còn thiếu: 743
+[17:12:15]   ✅ [Step 27] +2 mới | Tổng: 1559/2300 (HCM:780, HN:779)
+[17:12:17] [Step 29 | W2] 'buffet Hai Bà Trưng Hà Nội' (HCM:780 | HN:779) | Còn thiếu: 741
+[17:12:25]   ✅ [Step 28] +5 mới | Tổng: 1564/2300 (HCM:785, HN:779)
+[17:12:25]   ✅ [Step 26] +3 mới | Tổng: 1567/2300 (HCM:788, HN:779)
+[17:12:26] [Step 30 | W3] 'bún bò Tây Hồ Hà Nội' (HCM:788 | HN:779) | Còn thiếu: 733
+[17:12:27] [Step 31 | W1] 'quán cafe Hà Đông Hà Nội' (HCM:788 | HN:779) | Còn thiếu: 733
+[17:12:30]   ✅ [Step 29] +1 mới | Tổng: 1568/2300 (HCM:788, HN:780)
+[17:12:31] [Step 32 | W2] 'quán ăn Cầu Giấy Hà Nội' (HCM:788 | HN:780) | Còn thiếu: 732
+[17:12:38]   ✅ [Step 32] +3 mới | Tổng: 1571/2300 (HCM:788, HN:783)
+[17:12:41] [Step 33 | W2] 'bò né Đông Anh Hà Nội' (HCM:788 | HN:783) | Còn thiếu: 729
+[17:12:46]   ✅ [Step 33] +1 mới | Tổng: 1572/2300 (HCM:788, HN:784)
+[17:12:49] [Step 34 | W2] 'buffet Gia Lâm Hà Nội' (HCM:788 | HN:784) | Còn thiếu: 728
+[17:13:07]   ✅ [Step 30] +4 mới | Tổng: 1576/2300 (HCM:788, HN:788)
+[17:13:09] [Step 35 | W3] 'bánh mì Hóc Môn TP.HCM' (HCM:788 | HN:788) | Còn thiếu: 724
+[17:13:16]   ✅ [Step 31] +8 mới | Tổng: 1584/2300 (HCM:788, HN:796)
+[17:13:18] [Step 36 | W1] 'bún đậu mắm tôm Quận 6 TP.HCM' (HCM:788 | HN:796) | Còn thiếu: 716
+[17:13:19]   ✅ [Step 35] +4 mới | Tổng: 1588/2300 (HCM:792, HN:796)
+[17:13:21] [Step 37 | W3] 'quán chay Tân Bình TP.HCM' (HCM:792 | HN:796) | Còn thiếu: 712
+[17:13:32]   ✅ [Step 34] +2 mới | Tổng: 1590/2300 (HCM:792, HN:798)
+[17:13:33] [Step 38 | W2] 'món hàn Quận 12 TP.HCM' (HCM:792 | HN:798) | Còn thiếu: 710
+[17:13:39]   ✅ [Step 38] +3 mới | Tổng: 1593/2300 (HCM:795, HN:798)
+[17:13:41] [Step 39 | W2] 'món nhật Quận 2 TP.HCM' (HCM:795 | HN:798) | Còn thiếu: 707
+[17:13:49]   ✅ [Step 36] +16 mới | Tổng: 1609/2300 (HCM:811, HN:798)
+[17:13:51] [Step 40 | W1] 'bánh cuốn Cầu Giấy Hà Nội' (HCM:811 | HN:798) | Còn thiếu: 691
+[17:13:52]   ✅ [Step 37] +5 mới | Tổng: 1614/2300 (HCM:816, HN:798)
+[17:13:53]   ✅ [Step 39] +7 mới | Tổng: 1621/2300 (HCM:823, HN:798)
+[17:13:54] [Step 41 | W2] 'buffet Hà Đông Hà Nội' (HCM:823 | HN:798) | Còn thiếu: 679
+[17:13:55] [Step 42 | W3] 'tiệm bánh Gia Lâm Hà Nội' (HCM:823 | HN:798) | Còn thiếu: 679
+[17:13:56]   ➖ [Step 40] 0 quán mới thỏa điều kiện
+[17:13:58] [Step 43 | W1] 'bún bò Thanh Trì Hà Nội' (HCM:823 | HN:798) | Còn thiếu: 679
+[17:14:00]   ➖ [Step 41] 0 quán mới thỏa điều kiện
+[17:14:02] [Step 44 | W2] 'quán chay Gia Lâm Hà Nội' (HCM:823 | HN:798) | Còn thiếu: 679
+[17:14:06]   ➖ [Step 44] 0 quán mới thỏa điều kiện
+[17:14:09] [Step 45 | W2] 'gà rán Long Biên Hà Nội' (HCM:823 | HN:798) | Còn thiếu: 679
+[17:14:18]   ✅ [Step 43] +2 mới | Tổng: 1623/2300 (HCM:823, HN:800)
+[17:14:36]   ➖ [Step 42] 0 quán mới thỏa điều kiện
+[17:14:43]   ✅ [Step 45] +9 mới | Tổng: 1632/2300 (HCM:823, HN:809)
+[17:14:45] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:14:45] [Step 46 | W1] 'món nhật Đống Đa Hà Nội' (HCM:823 | HN:809) | Còn thiếu: 668
+[17:14:45] [Step 47 | W2] 'quán ốc Hoàng Mai Hà Nội' (HCM:823 | HN:809) | Còn thiếu: 668
+[17:14:45] [Step 48 | W3] 'mì cay Cầu Giấy Hà Nội' (HCM:823 | HN:809) | Còn thiếu: 668
+[17:15:00]   ✅ [Step 48] +2 mới | Tổng: 1634/2300 (HCM:823, HN:811)
+[17:15:02] [Step 49 | W3] 'quán ăn vặt Nam Từ Liêm Hà Nội' (HCM:823 | HN:811) | Còn thiếu: 666
+[17:15:07]   ➖ [Step 49] 0 quán mới thỏa điều kiện
+[17:15:09] [Step 50 | W3] 'bún đậu mắm tôm Đống Đa Hà Nội' (HCM:823 | HN:811) | Còn thiếu: 666
+[17:15:17]   ✅ [Step 46] +4 mới | Tổng: 1638/2300 (HCM:823, HN:815)
+[17:15:19] [Step 51 | W1] 'quán chè Bắc Từ Liêm Hà Nội' (HCM:823 | HN:815) | Còn thiếu: 662
+[17:15:22]   ✅ [Step 47] +2 mới | Tổng: 1640/2300 (HCM:823, HN:817)
+[17:15:24] [Step 52 | W2] 'sushi Đống Đa Hà Nội' (HCM:823 | HN:817) | Còn thiếu: 660
+[17:15:42]   ✅ [Step 50] +1 mới | Tổng: 1641/2300 (HCM:823, HN:818)
+[17:15:45] [Step 53 | W3] 'bún bò Hoàn Kiếm Hà Nội' (HCM:823 | HN:818) | Còn thiếu: 659
+[17:16:01]   ✅ [Step 51] +6 mới | Tổng: 1647/2300 (HCM:823, HN:824)
+[17:16:03] [Step 54 | W1] 'quán ăn vặt Bình Chánh TP.HCM' (HCM:823 | HN:824) | Còn thiếu: 653
+[17:16:04]   ✅ [Step 52] +6 mới | Tổng: 1653/2300 (HCM:823, HN:830)
+[17:16:06] [Step 55 | W2] 'quán ăn Bình Thạnh TP.HCM' (HCM:823 | HN:830) | Còn thiếu: 647
+[17:16:30]   ✅ [Step 53] +2 mới | Tổng: 1655/2300 (HCM:823, HN:832)
+[17:16:32] [Step 56 | W3] 'bánh cuốn Gò Vấp TP.HCM' (HCM:823 | HN:832) | Còn thiếu: 645
+[17:16:33]   ✅ [Step 54] +7 mới | Tổng: 1662/2300 (HCM:830, HN:832)
+[17:16:35] [Step 57 | W1] 'bún bò Tân Phú TP.HCM' (HCM:830 | HN:832) | Còn thiếu: 638
+[17:16:53]   ✅ [Step 55] +18 mới | Tổng: 1680/2300 (HCM:848, HN:832)
+[17:16:56] [Step 58 | W2] 'quán ốc Bắc Từ Liêm Hà Nội' (HCM:848 | HN:832) | Còn thiếu: 620
+[17:17:12]   ✅ [Step 56] +5 mới | Tổng: 1685/2300 (HCM:853, HN:832)
+[17:17:14] [Step 59 | W3] 'quán bún Hai Bà Trưng Hà Nội' (HCM:853 | HN:832) | Còn thiếu: 615
+[17:17:17]   ✅ [Step 57] +8 mới | Tổng: 1693/2300 (HCM:861, HN:832)
+[17:17:19] [Step 60 | W1] 'dimsum Hà Đông Hà Nội' (HCM:861 | HN:832) | Còn thiếu: 607
+[17:17:32]   ➖ [Step 60] 0 quán mới thỏa điều kiện
+[17:17:34] [Step 61 | W1] 'bò né Đống Đa Hà Nội' (HCM:861 | HN:832) | Còn thiếu: 607
+[17:17:40]   ✅ [Step 58] +7 mới | Tổng: 1700/2300 (HCM:861, HN:839)
+[17:17:42] [Step 62 | W2] 'bánh cuốn Thanh Xuân Hà Nội' (HCM:861 | HN:839) | Còn thiếu: 600
+[17:17:49]   ➖ [Step 62] 0 quán mới thỏa điều kiện
+[17:17:50] [Step 63 | W2] 'món nhật Hai Bà Trưng Hà Nội' (HCM:861 | HN:839) | Còn thiếu: 600
+[17:17:55]   ✅ [Step 61] +9 mới | Tổng: 1709/2300 (HCM:861, HN:848)
+[17:17:56] [Step 64 | W1] 'bò né Bắc Từ Liêm Hà Nội' (HCM:861 | HN:848) | Còn thiếu: 591
+[17:17:59]   ✅ [Step 59] +7 mới | Tổng: 1716/2300 (HCM:861, HN:855)
+[17:18:00]   ➖ [Step 64] 0 quán mới thỏa điều kiện
+[17:18:02] [Step 65 | W3] 'bún bò Hoài Đức Hà Nội' (HCM:861 | HN:855) | Còn thiếu: 584
+[17:18:03] [Step 66 | W1] 'sushi Hoàn Kiếm Hà Nội' (HCM:861 | HN:855) | Còn thiếu: 584
+[17:18:15]   ➖ [Step 65] 0 quán mới thỏa điều kiện
+[17:18:16] [Step 67 | W3] 'gà rán Thanh Xuân Hà Nội' (HCM:861 | HN:855) | Còn thiếu: 584
+[17:18:17]   ✅ [Step 63] +4 mới | Tổng: 1720/2300 (HCM:861, HN:859)
+[17:18:19] [Step 68 | W2] 'dimsum Thanh Trì Hà Nội' (HCM:861 | HN:859) | Còn thiếu: 580
+[17:18:36]   ✅ [Step 66] +3 mới | Tổng: 1723/2300 (HCM:861, HN:862)
+[17:18:36]   ✅ [Step 67] +5 mới | Tổng: 1728/2300 (HCM:861, HN:867)
+[17:18:37] [Step 69 | W1] 'quán nhậu Gò Vấp TP.HCM' (HCM:861 | HN:867) | Còn thiếu: 572
+[17:18:38] [Step 70 | W3] 'cơm niêu Quận 10 TP.HCM' (HCM:861 | HN:867) | Còn thiếu: 572
+[17:19:05]   ✅ [Step 68] +19 mới | Tổng: 1747/2300 (HCM:861, HN:886)
+[17:19:06] [Step 71 | W2] 'sushi Phú Nhuận TP.HCM' (HCM:861 | HN:886) | Còn thiếu: 553
+[17:19:14]   ✅ [Step 71] +2 mới | Tổng: 1749/2300 (HCM:863, HN:886)
+[17:19:15]   ✅ [Step 70] +8 mới | Tổng: 1757/2300 (HCM:871, HN:886)
+[17:19:17] [Step 72 | W2] 'buffet Quận 6 TP.HCM' (HCM:871 | HN:886) | Còn thiếu: 543
+[17:19:17] [Step 73 | W3] 'bò né Quận 5 TP.HCM' (HCM:871 | HN:886) | Còn thiếu: 543
+[17:19:21]   ✅ [Step 69] +33 mới | Tổng: 1790/2300 (HCM:904, HN:886)
+[17:19:22]   ➖ [Step 72] 0 quán mới thỏa điều kiện
+[17:19:23] [Step 74 | W2] 'quán lẩu Thanh Trì Hà Nội' (HCM:904 | HN:886) | Còn thiếu: 510
+[17:19:23] [Step 75 | W1] 'quán ăn vặt Hà Đông Hà Nội' (HCM:904 | HN:886) | Còn thiếu: 510
+[17:19:40]   ✅ [Step 73] +10 mới | Tổng: 1800/2300 (HCM:914, HN:886)
+[17:19:41] [Step 76 | W3] 'cháo Thanh Trì Hà Nội' (HCM:914 | HN:886) | Còn thiếu: 500
+[17:19:54]   ➖ [Step 74] 0 quán mới thỏa điều kiện
+[17:19:57] [Step 77 | W2] 'cơm tấm Hai Bà Trưng Hà Nội' (HCM:914 | HN:886) | Còn thiếu: 500
+[17:20:02]   ✅ [Step 77] +3 mới | Tổng: 1803/2300 (HCM:914, HN:889)
+[17:20:03] [Step 78 | W2] 'quán nướng BBQ Đông Anh Hà Nội' (HCM:914 | HN:889) | Còn thiếu: 497
+[17:20:03]   ➖ [Step 75] 0 quán mới thỏa điều kiện
+[17:20:05] [Step 79 | W1] 'quán lẩu Cầu Giấy Hà Nội' (HCM:914 | HN:889) | Còn thiếu: 497
+[17:20:08]   ➖ [Step 78] 0 quán mới thỏa điều kiện
+[17:20:09] [Step 80 | W2] 'mì cay Đông Anh Hà Nội' (HCM:914 | HN:889) | Còn thiếu: 497
+[17:20:16]   ➖ [Step 80] 0 quán mới thỏa điều kiện
+[17:20:17] [Step 81 | W2] 'quán ốc Gia Lâm Hà Nội' (HCM:914 | HN:889) | Còn thiếu: 497
+[17:20:23]   ✅ [Step 76] +1 mới | Tổng: 1804/2300 (HCM:914, HN:890)
+[17:20:25] [Step 82 | W3] 'bánh mì Ba Đình Hà Nội' (HCM:914 | HN:890) | Còn thiếu: 496
+[17:20:48]   ✅ [Step 81] +1 mới | Tổng: 1805/2300 (HCM:914, HN:891)
+[17:20:50] [Step 83 | W2] 'quán ốc Thanh Trì Hà Nội' (HCM:914 | HN:891) | Còn thiếu: 495
+[17:20:52]   ✅ [Step 79] +11 mới | Tổng: 1816/2300 (HCM:914, HN:902)
+[17:20:54] [Step 84 | W1] 'trà sữa Cầu Giấy Hà Nội' (HCM:914 | HN:902) | Còn thiếu: 484
+[17:20:58]   ✅ [Step 83] +1 mới | Tổng: 1817/2300 (HCM:914, HN:903)
+[17:20:59]   ✅ [Step 84] +1 mới | Tổng: 1818/2300 (HCM:914, HN:904)
+[17:21:00] [Step 85 | W2] 'món thái Thanh Xuân Hà Nội' (HCM:914 | HN:904) | Còn thiếu: 482
+[17:21:01] [Step 86 | W1] 'hải sản Hà Đông Hà Nội' (HCM:914 | HN:904) | Còn thiếu: 482
+[17:21:07]   ✅ [Step 86] +1 mới | Tổng: 1819/2300 (HCM:914, HN:905)
+[17:21:08]   ✅ [Step 82] +4 mới | Tổng: 1823/2300 (HCM:914, HN:909)
+[17:21:09] [Step 87 | W1] 'quán nướng BBQ Gia Lâm Hà Nội' (HCM:914 | HN:909) | Còn thiếu: 477
+[17:21:10] [Step 88 | W3] 'pizza Nam Từ Liêm Hà Nội' (HCM:914 | HN:909) | Còn thiếu: 477
+[17:21:12]   ➖ [Step 85] 0 quán mới thỏa điều kiện
+[17:21:13] [Step 89 | W2] 'quán cafe Ba Đình Hà Nội' (HCM:914 | HN:909) | Còn thiếu: 477
+[17:21:17]   ✅ [Step 88] +1 mới | Tổng: 1824/2300 (HCM:914, HN:910)
+[17:21:19] [Step 90 | W3] 'bún bò Long Biên Hà Nội' (HCM:914 | HN:910) | Còn thiếu: 476
+[17:21:41]   ✅ [Step 87] +1 mới | Tổng: 1825/2300 (HCM:914, HN:911)
+[17:21:57]   ✅ [Step 89] +8 mới | Tổng: 1833/2300 (HCM:914, HN:919)
+[17:22:02]   ➖ [Step 90] 0 quán mới thỏa điều kiện
+[17:22:04] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:22:05] [Step 91 | W1] 'bún đậu mắm tôm Quận 7 TP.HCM' (HCM:914 | HN:919) | Còn thiếu: 467
+[17:22:05] [Step 92 | W2] 'cơm tấm Quận 7 TP.HCM' (HCM:914 | HN:919) | Còn thiếu: 467
+[17:22:05] [Step 93 | W3] 'quán cafe Bình Tân TP.HCM' (HCM:914 | HN:919) | Còn thiếu: 467
+[17:22:20]   ✅ [Step 92] +7 mới | Tổng: 1840/2300 (HCM:921, HN:919)
+[17:22:20]   ✅ [Step 91] +5 mới | Tổng: 1845/2300 (HCM:926, HN:919)
+[17:22:21] [Step 94 | W2] 'cơm niêu Đống Đa Hà Nội' (HCM:926 | HN:919) | Còn thiếu: 455
+[17:22:21] [Step 95 | W1] 'quán phở Đông Anh Hà Nội' (HCM:926 | HN:919) | Còn thiếu: 455
+[17:22:27]   ➖ [Step 95] 0 quán mới thỏa điều kiện
+[17:22:29] [Step 96 | W1] 'quán lẩu Ba Đình Hà Nội' (HCM:926 | HN:919) | Còn thiếu: 455
+[17:22:30]   ➖ [Step 94] 0 quán mới thỏa điều kiện
+[17:22:32] [Step 97 | W2] 'quán chay Tây Hồ Hà Nội' (HCM:926 | HN:919) | Còn thiếu: 455
+[17:22:38]   ➖ [Step 97] 0 quán mới thỏa điều kiện
+[17:22:41] [Step 98 | W2] 'bún đậu mắm tôm Nam Từ Liêm Hà Nội' (HCM:926 | HN:919) | Còn thiếu: 455
+[17:22:46]   ✅ [Step 96] +2 mới | Tổng: 1847/2300 (HCM:926, HN:921)
+[17:22:48]   ✅ [Step 93] +11 mới | Tổng: 1858/2300 (HCM:937, HN:921)
+[17:22:49] [Step 99 | W1] 'tiệm bánh Cầu Giấy Hà Nội' (HCM:937 | HN:921) | Còn thiếu: 442
+[17:22:49] [Step 100 | W3] 'quán ốc Hoài Đức Hà Nội' (HCM:937 | HN:921) | Còn thiếu: 442
+[17:22:55]   ➖ [Step 99] 0 quán mới thỏa điều kiện
+[17:22:56] [Step 101 | W1] 'quán chè Hoài Đức Hà Nội' (HCM:937 | HN:921) | Còn thiếu: 442
+[17:23:03]   ✅ [Step 98] +1 mới | Tổng: 1859/2300 (HCM:937, HN:922)
+[17:23:03]   ➖ [Step 100] 0 quán mới thỏa điều kiện
+[17:23:05] [Step 102 | W2] 'quán cafe Cầu Giấy Hà Nội' (HCM:937 | HN:922) | Còn thiếu: 441
+[17:23:06] [Step 103 | W3] 'cơm tấm Tây Hồ Hà Nội' (HCM:937 | HN:922) | Còn thiếu: 441
+[17:23:37]   ➖ [Step 101] 0 quán mới thỏa điều kiện
+[17:23:38]   ✅ [Step 103] +1 mới | Tổng: 1860/2300 (HCM:937, HN:923)
+[17:23:38]   ✅ [Step 102] +4 mới | Tổng: 1864/2300 (HCM:937, HN:927)
+[17:23:39] [Step 104 | W1] 'pizza Long Biên Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:23:40] [Step 105 | W2] 'món thái Thanh Trì Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:23:40] [Step 106 | W3] 'quán chay Hoàn Kiếm Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:24:09]   Error query 'pizza Long Biên Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/pizza+Long+Bi%C3%AAn+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:24:09]   ➖ [Step 104] 0 quán mới thỏa điều kiện
+[17:24:10]   Error query 'món thái Thanh Trì Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+th%C3%A1i+Thanh+Tr%C3%AC+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:24:10]   ➖ [Step 105] 0 quán mới thỏa điều kiện
+[17:24:10]   Error query 'quán chay Hoàn Kiếm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+chay+Ho%C3%A0n+Ki%E1%BA%BFm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:24:10]   ➖ [Step 106] 0 quán mới thỏa điều kiện
+[17:24:11] [Step 107 | W3] 'quán lẩu Nam Từ Liêm Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:24:11] [Step 108 | W1] 'quán phở Hoàng Mai Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:24:12] [Step 109 | W2] 'quán chay Đống Đa Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:24:41]   Error query 'quán lẩu Nam Từ Liêm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+l%E1%BA%A9u+Nam+T%E1%BB%AB+Li%C3%AAm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:24:41]   ➖ [Step 107] 0 quán mới thỏa điều kiện
+[17:24:41]   Error query 'quán phở Hoàng Mai Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+ph%E1%BB%9F+Ho%C3%A0ng+Mai+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:24:41]   ➖ [Step 108] 0 quán mới thỏa điều kiện
+[17:24:42]   Error query 'quán chay Đống Đa Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+chay+%C4%90%E1%BB%91ng+%C4%90a+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:24:42]   ➖ [Step 109] 0 quán mới thỏa điều kiện
+[17:24:43] [Step 110 | W1] 'món hàn Ba Đình Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:24:44] [Step 111 | W3] 'bò né Hoàn Kiếm Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:24:44] [Step 112 | W2] 'cơm niêu Thanh Xuân Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:25:13]   Error query 'món hàn Ba Đình Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+h%C3%A0n+Ba+%C4%90%C3%ACnh+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:25:13]   ➖ [Step 110] 0 quán mới thỏa điều kiện
+[17:25:14]   Error query 'bò né Hoàn Kiếm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%B2+n%C3%A9+Ho%C3%A0n+Ki%E1%BA%BFm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:25:14]   ➖ [Step 111] 0 quán mới thỏa điều kiện
+[17:25:14]   Error query 'cơm niêu Thanh Xuân Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/c%C6%A1m+ni%C3%AAu+Thanh+Xu%C3%A2n+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:25:14]   ➖ [Step 112] 0 quán mới thỏa điều kiện
+[17:25:15] [Step 113 | W3] 'quán phở Hoài Đức Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:25:16] [Step 114 | W1] 'quán ăn vặt Đông Anh Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:25:16] [Step 115 | W2] 'quán chè Tây Hồ Hà Nội' (HCM:937 | HN:927) | Còn thiếu: 436
+[17:25:57]   ➖ [Step 114] 0 quán mới thỏa điều kiện
+[17:25:57]   ✅ [Step 115] +1 mới | Tổng: 1865/2300 (HCM:937, HN:928)
+[17:25:58]   ➖ [Step 113] 0 quán mới thỏa điều kiện
+[17:25:58] [Step 116 | W1] 'quán ăn Thanh Xuân Hà Nội' (HCM:937 | HN:928) | Còn thiếu: 435
+[17:25:59] [Step 117 | W2] 'trà sữa Thanh Trì Hà Nội' (HCM:937 | HN:928) | Còn thiếu: 435
+[17:26:00] [Step 118 | W3] 'bánh mì Cầu Giấy Hà Nội' (HCM:937 | HN:928) | Còn thiếu: 435
+[17:26:28]   ➖ [Step 116] 0 quán mới thỏa điều kiện
+[17:26:29]   ➖ [Step 117] 0 quán mới thỏa điều kiện
+[17:26:30] [Step 119 | W1] 'gà rán Thanh Trì Hà Nội' (HCM:937 | HN:928) | Còn thiếu: 435
+[17:26:30]   ✅ [Step 118] +1 mới | Tổng: 1866/2300 (HCM:937, HN:929)
+[17:26:31] [Step 120 | W2] 'gà rán Hoàn Kiếm Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:26:32] [Step 121 | W3] 'trà sữa Gia Lâm Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:27:00]   Error query 'gà rán Thanh Trì Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/g%C3%A0+r%C3%A1n+Thanh+Tr%C3%AC+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:27:00]   ➖ [Step 119] 0 quán mới thỏa điều kiện
+[17:27:01]   Error query 'gà rán Hoàn Kiếm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/g%C3%A0+r%C3%A1n+Ho%C3%A0n+Ki%E1%BA%BFm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:27:01]   ➖ [Step 120] 0 quán mới thỏa điều kiện
+[17:27:02] [Step 122 | W1] 'quán ốc Đống Đa Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:27:02]   Error query 'trà sữa Gia Lâm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/tr%C3%A0+s%E1%BB%AFa+Gia+L%C3%A2m+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:27:02]   ➖ [Step 121] 0 quán mới thỏa điều kiện
+[17:27:02] [Step 123 | W2] 'cơm tấm Cầu Giấy Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:27:04] [Step 124 | W3] 'nhà hàng Nam Từ Liêm Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:27:32]   Error query 'quán ốc Đống Đa Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+%E1%BB%91c+%C4%90%E1%BB%91ng+%C4%90a+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:27:32]   ➖ [Step 122] 0 quán mới thỏa điều kiện
+[17:27:32]   Error query 'cơm tấm Cầu Giấy Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/c%C6%A1m+t%E1%BA%A5m+C%E1%BA%A7u+Gi%E1%BA%A5y+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:27:32]   ➖ [Step 123] 0 quán mới thỏa điều kiện
+[17:27:33] [Step 125 | W1] 'quán chay Hai Bà Trưng Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:27:34]   Error query 'nhà hàng Nam Từ Liêm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/nh%C3%A0+h%C3%A0ng+Nam+T%E1%BB%AB+Li%C3%AAm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:27:34]   ➖ [Step 124] 0 quán mới thỏa điều kiện
+[17:27:35] [Step 126 | W2] 'cháo Hà Đông Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:27:36] [Step 127 | W3] 'bún đậu mắm tôm Ba Đình Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:28:03]   Error query 'quán chay Hai Bà Trưng Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+chay+Hai+B%C3%A0+Tr%C6%B0ng+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:28:03]   ➖ [Step 125] 0 quán mới thỏa điều kiện
+[17:28:05]   Error query 'cháo Hà Đông Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/ch%C3%A1o+H%C3%A0+%C4%90%C3%B4ng+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:28:05]   ➖ [Step 126] 0 quán mới thỏa điều kiện
+[17:28:05] [Step 128 | W1] 'bánh mì Bắc Từ Liêm Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:28:06]   Error query 'bún đậu mắm tôm Ba Đình Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+Ba+%C4%90%C3%ACnh+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:28:06]   ➖ [Step 127] 0 quán mới thỏa điều kiện
+[17:28:07] [Step 129 | W2] 'tiệm bánh Hoài Đức Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:28:08] [Step 130 | W3] 'cơm niêu Thanh Trì Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:28:35]   Error query 'bánh mì Bắc Từ Liêm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%A1nh+m%C3%AC+B%E1%BA%AFc+T%E1%BB%AB+Li%C3%AAm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:28:35]   ➖ [Step 128] 0 quán mới thỏa điều kiện
+[17:28:36] [Step 131 | W1] 'quán phở Gia Lâm Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:28:37]   Error query 'tiệm bánh Hoài Đức Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/ti%E1%BB%87m+b%C3%A1nh+Ho%C3%A0i+%C4%90%E1%BB%A9c+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:28:37]   ➖ [Step 129] 0 quán mới thỏa điều kiện
+[17:28:38]   Error query 'cơm niêu Thanh Trì Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/c%C6%A1m+ni%C3%AAu+Thanh+Tr%C3%AC+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:28:38]   ➖ [Step 130] 0 quán mới thỏa điều kiện
+[17:28:39] [Step 132 | W2] 'nhà hàng Bắc Từ Liêm Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:28:39] [Step 133 | W3] 'bún bò Đông Anh Hà Nội' (HCM:937 | HN:929) | Còn thiếu: 434
+[17:29:05]   ✅ [Step 131] +1 mới | Tổng: 1867/2300 (HCM:937, HN:930)
+[17:29:05]   ✅ [Step 132] +1 mới | Tổng: 1868/2300 (HCM:937, HN:931)
+[17:29:05]   ✅ [Step 133] +1 mới | Tổng: 1869/2300 (HCM:937, HN:932)
+[17:29:06] [Step 134 | W1] 'quán nướng BBQ Hà Đông Hà Nội' (HCM:937 | HN:932) | Còn thiếu: 431
+[17:29:07] [Step 135 | W2] 'cơm tấm Long Biên Hà Nội' (HCM:937 | HN:932) | Còn thiếu: 431
+[17:29:18]   ➖ [Step 135] 0 quán mới thỏa điều kiện
+[17:29:27]   ➖ [Step 134] 0 quán mới thỏa điều kiện
+[17:29:29] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:29:29] [Step 136 | W1] 'bún bò Ba Đình Hà Nội' (HCM:937 | HN:932) | Còn thiếu: 431
+[17:29:29] [Step 137 | W2] 'món nhật Cầu Giấy Hà Nội' (HCM:937 | HN:932) | Còn thiếu: 431
+[17:29:29] [Step 138 | W3] 'quán chè Hà Đông Hà Nội' (HCM:937 | HN:932) | Còn thiếu: 431
+[17:29:41]   ✅ [Step 137] +1 mới | Tổng: 1870/2300 (HCM:937, HN:933)
+[17:29:43] [Step 139 | W2] 'mì cay Hoàng Mai Hà Nội' (HCM:937 | HN:933) | Còn thiếu: 430
+[17:30:02]   ➖ [Step 136] 0 quán mới thỏa điều kiện
+[17:30:04] [Step 140 | W1] 'bánh cuốn Hoàng Mai Hà Nội' (HCM:937 | HN:933) | Còn thiếu: 430
+[17:30:08]   ✅ [Step 139] +1 mới | Tổng: 1871/2300 (HCM:937, HN:934)
+[17:30:09]   ✅ [Step 138] +1 mới | Tổng: 1872/2300 (HCM:937, HN:935)
+[17:30:09] [Step 141 | W2] 'dimsum Thanh Xuân Hà Nội' (HCM:937 | HN:935) | Còn thiếu: 428
+[17:30:10] [Step 142 | W3] 'cơm niêu Hoài Đức Hà Nội' (HCM:937 | HN:935) | Còn thiếu: 428
+[17:30:20]   ➖ [Step 140] 0 quán mới thỏa điều kiện
+[17:30:23] [Step 143 | W1] 'cơm niêu Hoàng Mai Hà Nội' (HCM:937 | HN:935) | Còn thiếu: 428
+[17:30:24]   ➖ [Step 142] 0 quán mới thỏa điều kiện
+[17:30:24]   ➖ [Step 141] 0 quán mới thỏa điều kiện
+[17:30:26] [Step 144 | W3] 'món hàn Thanh Xuân Hà Nội' (HCM:937 | HN:935) | Còn thiếu: 428
+[17:30:26] [Step 145 | W2] 'bánh cuốn Bắc Từ Liêm Hà Nội' (HCM:937 | HN:935) | Còn thiếu: 428
+[17:30:30]   ✅ [Step 143] +1 mới | Tổng: 1873/2300 (HCM:937, HN:936)
+[17:30:32]   ➖ [Step 144] 0 quán mới thỏa điều kiện
+[17:30:32] [Step 146 | W1] 'dimsum Đông Anh Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:30:33] [Step 147 | W3] 'hải sản Bắc Từ Liêm Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:30:39]   ➖ [Step 145] 0 quán mới thỏa điều kiện
+[17:30:41] [Step 148 | W2] 'bánh mì Thanh Xuân Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:02]   Error query 'dimsum Đông Anh Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/dimsum+%C4%90%C3%B4ng+Anh+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:31:02]   ➖ [Step 146] 0 quán mới thỏa điều kiện
+[17:31:03]   Error query 'hải sản Bắc Từ Liêm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/h%E1%BA%A3i+s%E1%BA%A3n+B%E1%BA%AFc+T%E1%BB%AB+Li%C3%AAm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:31:03]   ➖ [Step 147] 0 quán mới thỏa điều kiện
+[17:31:03] [Step 149 | W1] 'dimsum Hoàn Kiếm Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:05] [Step 150 | W3] 'sushi Long Biên Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:11]   ➖ [Step 150] 0 quán mới thỏa điều kiện
+[17:31:13] [Step 151 | W3] 'bún bò Bắc Từ Liêm Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:19]   ➖ [Step 149] 0 quán mới thỏa điều kiện
+[17:31:19]   ➖ [Step 148] 0 quán mới thỏa điều kiện
+[17:31:21] [Step 152 | W2] 'bún đậu mắm tôm Hai Bà Trưng Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:21] [Step 153 | W1] 'bánh mì Đống Đa Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:43]   Error query 'bún bò Bắc Từ Liêm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%BAn+b%C3%B2+B%E1%BA%AFc+T%E1%BB%AB+Li%C3%AAm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:31:43]   ➖ [Step 151] 0 quán mới thỏa điều kiện
+[17:31:45] [Step 154 | W3] 'món hàn Đống Đa Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:51]   Error query 'bún đậu mắm tôm Hai Bà Trưng Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+Hai+B%C3%A0+Tr%C6%B0ng+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:31:51]   ➖ [Step 152] 0 quán mới thỏa điều kiện
+[17:31:51]   Error query 'bánh mì Đống Đa Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%A1nh+m%C3%AC+%C4%90%E1%BB%91ng+%C4%90a+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:31:51]   ➖ [Step 153] 0 quán mới thỏa điều kiện
+[17:31:52] [Step 155 | W2] 'cơm tấm Hoàn Kiếm Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:31:53] [Step 156 | W1] 'sushi Cầu Giấy Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:32:15]   Error query 'món hàn Đống Đa Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+h%C3%A0n+%C4%90%E1%BB%91ng+%C4%90a+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:32:15]   ➖ [Step 154] 0 quán mới thỏa điều kiện
+[17:32:17] [Step 157 | W3] 'dimsum Hai Bà Trưng Hà Nội' (HCM:937 | HN:936) | Còn thiếu: 427
+[17:32:24]   ✅ [Step 157] +1 mới | Tổng: 1874/2300 (HCM:937, HN:937)
+[17:32:25] [Step 158 | W3] 'quán nướng BBQ Thủ Đức TP.HCM' (HCM:937 | HN:937) | Còn thiếu: 426
+[17:32:39]   ✅ [Step 155] +4 mới | Tổng: 1878/2300 (HCM:937, HN:941)
+[17:32:40] [Step 159 | W2] 'quán phở Quận 6 TP.HCM' (HCM:937 | HN:941) | Còn thiếu: 422
+[17:32:43]   ➖ [Step 156] 0 quán mới thỏa điều kiện
+[17:32:45] [Step 160 | W1] 'buffet Tân Bình TP.HCM' (HCM:937 | HN:941) | Còn thiếu: 422
+[17:32:46]   ➖ [Step 159] 0 quán mới thỏa điều kiện
+[17:32:48] [Step 161 | W2] 'pizza TP Thủ Đức TP.HCM' (HCM:937 | HN:941) | Còn thiếu: 422
+[17:32:54]   ✅ [Step 161] +1 mới | Tổng: 1879/2300 (HCM:938, HN:941)
+[17:32:54]   ✅ [Step 158] +3 mới | Tổng: 1882/2300 (HCM:941, HN:941)
+[17:32:56] [Step 162 | W2] 'bún bò Quận 5 TP.HCM' (HCM:941 | HN:941) | Còn thiếu: 418
+[17:32:56] [Step 163 | W3] 'quán chay Quận 3 TP.HCM' (HCM:941 | HN:941) | Còn thiếu: 418
+[17:33:01]   ✅ [Step 160] +3 mới | Tổng: 1885/2300 (HCM:944, HN:941)
+[17:33:02] [Step 164 | W1] 'hải sản Gia Lâm Hà Nội' (HCM:944 | HN:941) | Còn thiếu: 415
+[17:33:06]   ✅ [Step 162] +2 mới | Tổng: 1887/2300 (HCM:946, HN:941)
+[17:33:07] [Step 165 | W2] 'dimsum Cầu Giấy Hà Nội' (HCM:946 | HN:941) | Còn thiếu: 413
+[17:33:13]   ✅ [Step 163] +4 mới | Tổng: 1891/2300 (HCM:950, HN:941)
+[17:33:15] [Step 166 | W3] 'cơm tấm Bắc Từ Liêm Hà Nội' (HCM:950 | HN:941) | Còn thiếu: 409
+[17:33:21]   ✅ [Step 166] +1 mới | Tổng: 1892/2300 (HCM:950, HN:942)
+[17:33:23] [Step 167 | W3] 'quán ốc Ba Đình Hà Nội' (HCM:950 | HN:942) | Còn thiếu: 408
+[17:33:26]   ✅ [Step 164] +1 mới | Tổng: 1893/2300 (HCM:950, HN:943)
+[17:33:27] [Step 168 | W1] 'sushi Tây Hồ Hà Nội' (HCM:950 | HN:943) | Còn thiếu: 407
+[17:33:33]   ✅ [Step 165] +2 mới | Tổng: 1895/2300 (HCM:950, HN:945)
+[17:33:35] [Step 169 | W2] 'cháo Đông Anh Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:33:37]   ➖ [Step 167] 0 quán mới thỏa điều kiện
+[17:33:39] [Step 170 | W3] 'món thái Cầu Giấy Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:33:44]   ➖ [Step 168] 0 quán mới thỏa điều kiện
+[17:33:46] [Step 171 | W1] 'dimsum Đống Đa Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:33:51]   ➖ [Step 170] 0 quán mới thỏa điều kiện
+[17:33:53] [Step 172 | W3] 'món thái Đông Anh Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:33:58]   ➖ [Step 169] 0 quán mới thỏa điều kiện
+[17:33:59]   ➖ [Step 172] 0 quán mới thỏa điều kiện
+[17:34:00] [Step 173 | W2] 'cơm tấm Ba Đình Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:34:01] [Step 174 | W3] 'gà rán Đống Đa Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:34:02]   ➖ [Step 171] 0 quán mới thỏa điều kiện
+[17:34:04] [Step 175 | W1] 'hải sản Đống Đa Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:34:26]   ➖ [Step 173] 0 quán mới thỏa điều kiện
+[17:34:28] [Step 176 | W2] 'quán nhậu Cầu Giấy Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:34:32]   ➖ [Step 174] 0 quán mới thỏa điều kiện
+[17:34:32]   ➖ [Step 175] 0 quán mới thỏa điều kiện
+[17:34:34] [Step 177 | W3] 'sushi Hoài Đức Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:34:34] [Step 178 | W1] 'hải sản Hoàng Mai Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:34:58]   Error query 'quán nhậu Cầu Giấy Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+nh%E1%BA%ADu+C%E1%BA%A7u+Gi%E1%BA%A5y+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:34:58]   ➖ [Step 176] 0 quán mới thỏa điều kiện
+[17:35:01] [Step 179 | W2] 'quán chè Đống Đa Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:35:04]   ➖ [Step 177] 0 quán mới thỏa điều kiện
+[17:35:05] [Step 180 | W3] 'mì cay Đống Đa Hà Nội' (HCM:950 | HN:945) | Còn thiếu: 405
+[17:35:11]   ➖ [Step 178] 0 quán mới thỏa điều kiện
+[17:35:15]   ➖ [Step 180] 0 quán mới thỏa điều kiện
+[17:35:40]   ✅ [Step 179] +1 mới | Tổng: 1896/2300 (HCM:950, HN:946)
+[17:35:42] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:35:42] [Step 181 | W1] 'cơm tấm Thanh Xuân Hà Nội' (HCM:950 | HN:946) | Còn thiếu: 404
+[17:35:42] [Step 182 | W2] 'cháo Hoài Đức Hà Nội' (HCM:950 | HN:946) | Còn thiếu: 404
+[17:35:42] [Step 183 | W3] 'món thái Hà Đông Hà Nội' (HCM:950 | HN:946) | Còn thiếu: 404
+[17:35:48]   ✅ [Step 183] +1 mới | Tổng: 1897/2300 (HCM:950, HN:947)
+[17:35:50] [Step 184 | W3] 'bún đậu mắm tôm Hà Đông Hà Nội' (HCM:950 | HN:947) | Còn thiếu: 403
+[17:36:05]   ➖ [Step 182] 0 quán mới thỏa điều kiện
+[17:36:07]   ✅ [Step 181] +1 mới | Tổng: 1898/2300 (HCM:950, HN:948)
+[17:36:07] [Step 185 | W2] 'cơm tấm Nam Từ Liêm Hà Nội' (HCM:950 | HN:948) | Còn thiếu: 402
+[17:36:09] [Step 186 | W1] 'món nhật Hoàn Kiếm Hà Nội' (HCM:950 | HN:948) | Còn thiếu: 402
+[17:36:13]   ➖ [Step 184] 0 quán mới thỏa điều kiện
+[17:36:15] [Step 187 | W3] 'pizza Gia Lâm Hà Nội' (HCM:950 | HN:948) | Còn thiếu: 402
+[17:36:40]   ✅ [Step 185] +7 mới | Tổng: 1905/2300 (HCM:950, HN:955)
+[17:36:42]   ✅ [Step 187] +1 mới | Tổng: 1906/2300 (HCM:950, HN:956)
+[17:36:42] [Step 188 | W2] 'sushi Quận 3 TP.HCM' (HCM:950 | HN:956) | Còn thiếu: 394
+[17:36:44] [Step 189 | W3] 'món nhật Bình Thạnh TP.HCM' (HCM:950 | HN:956) | Còn thiếu: 394
+[17:36:55]   ✅ [Step 186] +4 mới | Tổng: 1910/2300 (HCM:950, HN:960)
+[17:36:57] [Step 190 | W1] 'bún đậu mắm tôm Thủ Đức TP.HCM' (HCM:950 | HN:960) | Còn thiếu: 390
+[17:37:01]   ➖ [Step 190] 0 quán mới thỏa điều kiện
+[17:37:03]   ✅ [Step 189] +4 mới | Tổng: 1914/2300 (HCM:954, HN:960)
+[17:37:03] [Step 191 | W1] 'sushi Quận 6 TP.HCM' (HCM:954 | HN:960) | Còn thiếu: 386
+[17:37:04] [Step 192 | W3] 'bò né Quận 12 TP.HCM' (HCM:954 | HN:960) | Còn thiếu: 386
+[17:37:11]   ➖ [Step 192] 0 quán mới thỏa điều kiện
+[17:37:13] [Step 193 | W3] 'nhà hàng Quận 11 TP.HCM' (HCM:954 | HN:960) | Còn thiếu: 386
+[17:37:17]   ➖ [Step 191] 0 quán mới thỏa điều kiện
+[17:37:19] [Step 194 | W1] 'bánh cuốn Tân Bình TP.HCM' (HCM:954 | HN:960) | Còn thiếu: 386
+[17:37:20]   ✅ [Step 188] +14 mới | Tổng: 1928/2300 (HCM:968, HN:960)
+[17:37:21] [Step 195 | W2] 'quán lẩu Đống Đa Hà Nội' (HCM:968 | HN:960) | Còn thiếu: 372
+[17:37:28]   ✅ [Step 194] +1 mới | Tổng: 1929/2300 (HCM:969, HN:960)
+[17:37:30] [Step 196 | W1] 'pizza Hà Đông Hà Nội' (HCM:969 | HN:960) | Còn thiếu: 371
+[17:37:43]   ✅ [Step 193] +5 mới | Tổng: 1934/2300 (HCM:974, HN:960)
+[17:37:45] [Step 197 | W3] 'bánh mì Long Biên Hà Nội' (HCM:974 | HN:960) | Còn thiếu: 366
+[17:37:59]   ✅ [Step 196] +2 mới | Tổng: 1936/2300 (HCM:974, HN:962)
+[17:38:01] [Step 198 | W1] 'cháo Hoàn Kiếm Hà Nội' (HCM:974 | HN:962) | Còn thiếu: 364
+[17:38:07]   ➖ [Step 195] 0 quán mới thỏa điều kiện
+[17:38:10] [Step 199 | W2] 'quán lẩu Hoàn Kiếm Hà Nội' (HCM:974 | HN:962) | Còn thiếu: 364
+[17:38:31]   ✅ [Step 197] +3 mới | Tổng: 1939/2300 (HCM:974, HN:965)
+[17:38:33] [Step 200 | W3] 'món hàn Long Biên Hà Nội' (HCM:974 | HN:965) | Còn thiếu: 361
+[17:38:38]   ✅ [Step 198] +2 mới | Tổng: 1941/2300 (HCM:974, HN:967)
+[17:38:39] [Step 201 | W1] 'cháo Long Biên Hà Nội' (HCM:974 | HN:967) | Còn thiếu: 359
+[17:38:44]   ✅ [Step 199] +2 mới | Tổng: 1943/2300 (HCM:974, HN:969)
+[17:38:46] [Step 202 | W2] 'bánh mì Nam Từ Liêm Hà Nội' (HCM:974 | HN:969) | Còn thiếu: 357
+[17:38:46]   ➖ [Step 200] 0 quán mới thỏa điều kiện
+[17:38:48] [Step 203 | W3] 'sushi Đông Anh Hà Nội' (HCM:974 | HN:969) | Còn thiếu: 357
+[17:38:54]   ➖ [Step 203] 0 quán mới thỏa điều kiện
+[17:38:56] [Step 204 | W3] 'cơm niêu Long Biên Hà Nội' (HCM:974 | HN:969) | Còn thiếu: 357
+[17:39:01]   ➖ [Step 204] 0 quán mới thỏa điều kiện
+[17:39:02] [Step 205 | W3] 'món nhật Thanh Xuân Hà Nội' (HCM:974 | HN:969) | Còn thiếu: 357
+[17:39:11]   ➖ [Step 201] 0 quán mới thỏa điều kiện
+[17:39:12]   ✅ [Step 202] +1 mới | Tổng: 1944/2300 (HCM:974, HN:970)
+[17:39:14] [Step 206 | W1] 'gà rán Cầu Giấy Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:39:14] [Step 207 | W2] 'mì cay Ba Đình Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:39:18]   ➖ [Step 207] 0 quán mới thỏa điều kiện
+[17:39:19]   ➖ [Step 206] 0 quán mới thỏa điều kiện
+[17:39:19] [Step 208 | W2] 'buffet Thanh Trì Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:39:21] [Step 209 | W1] 'bánh mì Hà Đông Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:39:34]   ➖ [Step 208] 0 quán mới thỏa điều kiện
+[17:39:36] [Step 210 | W2] 'cơm tấm Hoài Đức Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:39:51]   ➖ [Step 205] 0 quán mới thỏa điều kiện
+[17:39:53] [Step 211 | W3] 'trà sữa Hoàng Mai Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:40:04]   ➖ [Step 209] 0 quán mới thỏa điều kiện
+[17:40:05] [Step 212 | W1] 'gà rán Hai Bà Trưng Hà Nội' (HCM:974 | HN:970) | Còn thiếu: 356
+[17:40:08]   ✅ [Step 210] +8 mới | Tổng: 1952/2300 (HCM:974, HN:978)
+[17:40:09]   ✅ [Step 212] +1 mới | Tổng: 1953/2300 (HCM:974, HN:979)
+[17:40:09] [Step 213 | W2] 'món hàn Quận 4 TP.HCM' (HCM:974 | HN:979) | Còn thiếu: 347
+[17:40:11] [Step 214 | W1] 'dimsum Quận 10 TP.HCM' (HCM:974 | HN:979) | Còn thiếu: 347
+[17:40:17]   ✅ [Step 211] +2 mới | Tổng: 1955/2300 (HCM:974, HN:981)
+[17:40:19] [Step 215 | W3] 'tiệm bánh Quận 12 TP.HCM' (HCM:974 | HN:981) | Còn thiếu: 345
+[17:40:24]   ➖ [Step 214] 0 quán mới thỏa điều kiện
+[17:40:25] [Step 216 | W1] 'món thái Quận 8 TP.HCM' (HCM:974 | HN:981) | Còn thiếu: 345
+[17:40:27]   ✅ [Step 215] +2 mới | Tổng: 1957/2300 (HCM:976, HN:981)
+[17:40:30] [Step 217 | W3] 'nhà hàng Bình Chánh TP.HCM' (HCM:976 | HN:981) | Còn thiếu: 343
+[17:40:32]   ✅ [Step 213] +17 mới | Tổng: 1974/2300 (HCM:993, HN:981)
+[17:40:33] [Step 218 | W2] 'bún bò Cầu Giấy Hà Nội' (HCM:993 | HN:981) | Còn thiếu: 326
+[17:40:51]   ✅ [Step 216] +25 mới | Tổng: 1999/2300 (HCM:1018, HN:981)
+[17:40:52] [Step 219 | W1] 'bún bò Hai Bà Trưng Hà Nội' (HCM:1018 | HN:981) | Còn thiếu: 301
+[17:40:56]   ✅ [Step 217] +3 mới | Tổng: 2002/2300 (HCM:1021, HN:981)
+[17:40:58] [Step 220 | W3] 'bánh cuốn Nam Từ Liêm Hà Nội' (HCM:1021 | HN:981) | Còn thiếu: 298
+[17:41:05]   ✅ [Step 220] +3 mới | Tổng: 2005/2300 (HCM:1021, HN:984)
+[17:41:07]   ✅ [Step 218] +8 mới | Tổng: 2013/2300 (HCM:1021, HN:992)
+[17:41:07] [Step 221 | W3] 'sushi Bắc Từ Liêm Hà Nội' (HCM:1021 | HN:992) | Còn thiếu: 287
+[17:41:08] [Step 222 | W2] 'mì cay Hà Đông Hà Nội' (HCM:1021 | HN:992) | Còn thiếu: 287
+[17:41:13]   ➖ [Step 222] 0 quán mới thỏa điều kiện
+[17:41:15] [Step 223 | W2] 'bò né Nam Từ Liêm Hà Nội' (HCM:1021 | HN:992) | Còn thiếu: 287
+[17:41:20]   ➖ [Step 221] 0 quán mới thỏa điều kiện
+[17:41:22] [Step 224 | W3] 'sushi Hai Bà Trưng Hà Nội' (HCM:1021 | HN:992) | Còn thiếu: 287
+[17:41:27]   ➖ [Step 223] 0 quán mới thỏa điều kiện
+[17:41:30] [Step 225 | W2] 'món nhật Hoài Đức Hà Nội' (HCM:1021 | HN:992) | Còn thiếu: 287
+[17:41:32]   ➖ [Step 224] 0 quán mới thỏa điều kiện
+[17:41:35]   ✅ [Step 219] +3 mới | Tổng: 2016/2300 (HCM:1021, HN:995)
+[17:42:10]   ➖ [Step 225] 0 quán mới thỏa điều kiện
+[17:42:12] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:42:12] [Step 226 | W1] 'trà sữa Thanh Xuân Hà Nội' (HCM:1021 | HN:995) | Còn thiếu: 284
+[17:42:12] [Step 227 | W2] 'quán chay Cầu Giấy Hà Nội' (HCM:1021 | HN:995) | Còn thiếu: 284
+[17:42:12] [Step 228 | W3] 'pizza Ba Đình Hà Nội' (HCM:1021 | HN:995) | Còn thiếu: 284
+[17:42:27]   ➖ [Step 227] 0 quán mới thỏa điều kiện
+[17:42:29] [Step 229 | W2] 'cơm niêu Ba Đình Hà Nội' (HCM:1021 | HN:995) | Còn thiếu: 284
+[17:42:49]   ✅ [Step 229] +2 mới | Tổng: 2018/2300 (HCM:1021, HN:997)
+[17:42:51] [Step 230 | W2] 'nhà hàng Gia Lâm Hà Nội' (HCM:1021 | HN:997) | Còn thiếu: 282
+[17:42:58]   ✅ [Step 230] +1 mới | Tổng: 2019/2300 (HCM:1021, HN:998)
+[17:43:00]   ✅ [Step 226] +5 mới | Tổng: 2024/2300 (HCM:1021, HN:1003)
+[17:43:00] [Step 231 | W2] 'gà rán Nam Từ Liêm Hà Nội' (HCM:1021 | HN:1003) | Còn thiếu: 276
+[17:43:01] [Step 232 | W1] 'gà rán Hoàng Mai Hà Nội' (HCM:1021 | HN:1003) | Còn thiếu: 276
+[17:43:02]   ✅ [Step 228] +11 mới | Tổng: 2035/2300 (HCM:1021, HN:1014)
+[17:43:04] [Step 233 | W3] 'món hàn Hoài Đức Hà Nội' (HCM:1021 | HN:1014) | Còn thiếu: 265
+[17:43:05]   ✅ [Step 231] +3 mới | Tổng: 2038/2300 (HCM:1021, HN:1017)
+[17:43:08] [Step 234 | W2] 'món hàn Hà Đông Hà Nội' (HCM:1021 | HN:1017) | Còn thiếu: 262
+[17:43:12]   ➖ [Step 233] 0 quán mới thỏa điều kiện
+[17:43:14] [Step 235 | W3] 'bánh cuốn Thanh Trì Hà Nội' (HCM:1021 | HN:1017) | Còn thiếu: 262
+[17:43:42]   ➖ [Step 235] 0 quán mới thỏa điều kiện
+[17:43:44] [Step 236 | W3] 'quán nhậu Hai Bà Trưng Hà Nội' (HCM:1021 | HN:1017) | Còn thiếu: 262
+[17:43:44]   ✅ [Step 234] +2 mới | Tổng: 2040/2300 (HCM:1021, HN:1019)
+[17:43:46] [Step 237 | W2] 'quán chè Gia Lâm Hà Nội' (HCM:1021 | HN:1019) | Còn thiếu: 260
+[17:43:51]   ✅ [Step 232] +9 mới | Tổng: 2049/2300 (HCM:1021, HN:1028)
+[17:43:51]   ➖ [Step 237] 0 quán mới thỏa điều kiện
+[17:43:53] [Step 238 | W2] 'cháo Tân Phú TP.HCM' (HCM:1021 | HN:1028) | Còn thiếu: 251
+[17:43:53] [Step 239 | W1] 'quán phở Quận 8 TP.HCM' (HCM:1021 | HN:1028) | Còn thiếu: 251
+[17:44:14]   ✅ [Step 238] +2 mới | Tổng: 2051/2300 (HCM:1023, HN:1028)
+[17:44:16] [Step 240 | W2] 'món nhật Quận 8 TP.HCM' (HCM:1023 | HN:1028) | Còn thiếu: 249
+[17:44:20]   ✅ [Step 239] +1 mới | Tổng: 2052/2300 (HCM:1024, HN:1028)
+[17:44:21] [Step 241 | W1] 'dimsum Nhà Bè TP.HCM' (HCM:1024 | HN:1028) | Còn thiếu: 248
+[17:44:25]   ✅ [Step 236] +4 mới | Tổng: 2056/2300 (HCM:1024, HN:1032)
+[17:44:27] [Step 242 | W3] 'bò né Quận 1 TP.HCM' (HCM:1024 | HN:1032) | Còn thiếu: 244
+[17:44:34]   ✅ [Step 242] +1 mới | Tổng: 2057/2300 (HCM:1025, HN:1032)
+[17:44:36]   ✅ [Step 241] +5 mới | Tổng: 2062/2300 (HCM:1030, HN:1032)
+[17:44:36] [Step 243 | W3] 'quán nhậu Quận 2 TP.HCM' (HCM:1030 | HN:1032) | Còn thiếu: 238
+[17:44:37] [Step 244 | W1] 'quán ăn vặt Quận 2 TP.HCM' (HCM:1030 | HN:1032) | Còn thiếu: 238
+[17:44:37]   ✅ [Step 240] +6 mới | Tổng: 2068/2300 (HCM:1036, HN:1032)
+[17:44:39] [Step 245 | W2] 'mì cay Gia Lâm Hà Nội' (HCM:1036 | HN:1032) | Còn thiếu: 232
+[17:44:48]   ➖ [Step 245] 0 quán mới thỏa điều kiện
+[17:44:48]   ✅ [Step 243] +2 mới | Tổng: 2070/2300 (HCM:1038, HN:1032)
+[17:44:50] [Step 246 | W2] 'pizza Hoàng Mai Hà Nội' (HCM:1038 | HN:1032) | Còn thiếu: 230
+[17:44:50] [Step 247 | W3] 'quán ăn vặt Thanh Xuân Hà Nội' (HCM:1038 | HN:1032) | Còn thiếu: 230
+[17:44:57]   ✅ [Step 244] +3 mới | Tổng: 2073/2300 (HCM:1041, HN:1032)
+[17:44:59] [Step 248 | W1] 'quán chay Hoài Đức Hà Nội' (HCM:1041 | HN:1032) | Còn thiếu: 227
+[17:45:19]   ➖ [Step 246] 0 quán mới thỏa điều kiện
+[17:45:20] [Step 249 | W2] 'quán ăn vặt Hoàn Kiếm Hà Nội' (HCM:1041 | HN:1032) | Còn thiếu: 227
+[17:45:27]   ➖ [Step 247] 0 quán mới thỏa điều kiện
+[17:45:27]   ➖ [Step 248] 0 quán mới thỏa điều kiện
+[17:45:29] [Step 250 | W3] 'quán ăn vặt Tây Hồ Hà Nội' (HCM:1041 | HN:1032) | Còn thiếu: 227
+[17:45:29] [Step 251 | W1] 'cơm niêu Hai Bà Trưng Hà Nội' (HCM:1041 | HN:1032) | Còn thiếu: 227
+[17:45:40]   ✅ [Step 249] +1 mới | Tổng: 2074/2300 (HCM:1041, HN:1033)
+[17:45:43] [Step 252 | W2] 'bún đậu mắm tôm Gia Lâm Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:45:44]   ➖ [Step 250] 0 quán mới thỏa điều kiện
+[17:45:44]   ➖ [Step 251] 0 quán mới thỏa điều kiện
+[17:45:45] [Step 253 | W3] 'quán ăn vặt Ba Đình Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:45:45] [Step 254 | W1] 'món hàn Hai Bà Trưng Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:46:13]   Error query 'bún đậu mắm tôm Gia Lâm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+Gia+L%C3%A2m+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:46:13]   ➖ [Step 252] 0 quán mới thỏa điều kiện
+[17:46:14] [Step 255 | W2] 'quán lẩu Hà Đông Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:46:26]   ➖ [Step 254] 0 quán mới thỏa điều kiện
+[17:46:26]   ➖ [Step 253] 0 quán mới thỏa điều kiện
+[17:46:27]   ➖ [Step 255] 0 quán mới thỏa điều kiện
+[17:46:28] [Step 256 | W3] 'hải sản Cầu Giấy Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:46:28] [Step 257 | W1] 'quán chay Thanh Xuân Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:46:29] [Step 258 | W2] 'mì cay Tây Hồ Hà Nội' (HCM:1041 | HN:1033) | Còn thiếu: 226
+[17:46:35]   ✅ [Step 257] +1 mới | Tổng: 2075/2300 (HCM:1041, HN:1034)
+[17:46:37] [Step 259 | W1] 'bánh mì Hoàn Kiếm Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:46:38]   ➖ [Step 256] 0 quán mới thỏa điều kiện
+[17:46:40] [Step 260 | W3] 'bún đậu mắm tôm Thanh Trì Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:46:48]   ➖ [Step 260] 0 quán mới thỏa điều kiện
+[17:46:49] [Step 261 | W3] 'cơm tấm Gia Lâm Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:46:52]   ➖ [Step 258] 0 quán mới thỏa điều kiện
+[17:46:53] [Step 262 | W2] 'bánh mì Hoàng Mai Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:46:55]   ➖ [Step 259] 0 quán mới thỏa điều kiện
+[17:46:57] [Step 263 | W1] 'món nhật Tây Hồ Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:47:04]   ➖ [Step 261] 0 quán mới thỏa điều kiện
+[17:47:06] [Step 264 | W3] 'dimsum Hoàng Mai Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:47:09]   ➖ [Step 262] 0 quán mới thỏa điều kiện
+[17:47:11] [Step 265 | W2] 'cháo Hoàng Mai Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:47:11]   ➖ [Step 264] 0 quán mới thỏa điều kiện
+[17:47:13] [Step 266 | W3] 'bò né Hoài Đức Hà Nội' (HCM:1041 | HN:1034) | Còn thiếu: 225
+[17:47:16]   ✅ [Step 263] +1 mới | Tổng: 2076/2300 (HCM:1041, HN:1035)
+[17:47:18] [Step 267 | W1] 'cháo Đống Đa Hà Nội' (HCM:1041 | HN:1035) | Còn thiếu: 224
+[17:47:19]   ➖ [Step 266] 0 quán mới thỏa điều kiện
+[17:47:21] [Step 268 | W3] 'bò né Hoàng Mai Hà Nội' (HCM:1041 | HN:1035) | Còn thiếu: 224
+[17:47:28]   ➖ [Step 265] 0 quán mới thỏa điều kiện
+[17:47:29] [Step 269 | W2] 'bò né Hai Bà Trưng Hà Nội' (HCM:1041 | HN:1035) | Còn thiếu: 224
+[17:47:35]   ➖ [Step 268] 0 quán mới thỏa điều kiện
+[17:47:37] [Step 270 | W3] 'quán chè Hoàng Mai Hà Nội' (HCM:1041 | HN:1035) | Còn thiếu: 224
+[17:47:42]   ✅ [Step 267] +1 mới | Tổng: 2077/2300 (HCM:1041, HN:1036)
+[17:47:44]   ➖ [Step 269] 0 quán mới thỏa điều kiện
+[17:47:51]   ✅ [Step 270] +3 mới | Tổng: 2080/2300 (HCM:1041, HN:1039)
+[17:47:53] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:47:53] [Step 271 | W1] 'bún đậu mắm tôm Cầu Giấy Hà Nội' (HCM:1041 | HN:1039) | Còn thiếu: 220
+[17:47:53] [Step 272 | W2] 'bún bò Gia Lâm Hà Nội' (HCM:1041 | HN:1039) | Còn thiếu: 220
+[17:47:53] [Step 273 | W3] 'món thái Ba Đình Hà Nội' (HCM:1041 | HN:1039) | Còn thiếu: 220
+[17:48:08]   ✅ [Step 273] +1 mới | Tổng: 2081/2300 (HCM:1041, HN:1040)
+[17:48:09] [Step 274 | W3] 'tiệm bánh Bắc Từ Liêm Hà Nội' (HCM:1041 | HN:1040) | Còn thiếu: 219
+[17:48:12]   ✅ [Step 272] +1 mới | Tổng: 2082/2300 (HCM:1041, HN:1041)
+[17:48:13] [Step 275 | W2] 'hải sản Quận 12 TP.HCM' (HCM:1041 | HN:1041) | Còn thiếu: 218
+[17:48:23]   Error query 'bún đậu mắm tôm Cầu Giấy Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%BAn+%C4%91%E1%BA%ADu+m%E1%BA%AFm+t%C3%B4m+C%E1%BA%A7u+Gi%E1%BA%A5y+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:48:23]   ➖ [Step 271] 0 quán mới thỏa điều kiện
+[17:48:25] [Step 276 | W1] 'quán ăn TP Thủ Đức TP.HCM' (HCM:1041 | HN:1041) | Còn thiếu: 218
+[17:48:26]   ➖ [Step 275] 0 quán mới thỏa điều kiện
+[17:48:27] [Step 277 | W2] 'nhà hàng Bình Tân TP.HCM' (HCM:1041 | HN:1041) | Còn thiếu: 218
+[17:48:33]   ➖ [Step 274] 0 quán mới thỏa điều kiện
+[17:48:36] [Step 278 | W3] 'buffet Hóc Môn TP.HCM' (HCM:1041 | HN:1041) | Còn thiếu: 218
+[17:48:41]   ➖ [Step 276] 0 quán mới thỏa điều kiện
+[17:48:42] [Step 279 | W1] 'bánh mì Quận 4 TP.HCM' (HCM:1041 | HN:1041) | Còn thiếu: 218
+[17:48:55]   ✅ [Step 279] +4 mới | Tổng: 2086/2300 (HCM:1045, HN:1041)
+[17:48:55]   ✅ [Step 278] +1 mới | Tổng: 2087/2300 (HCM:1046, HN:1041)
+[17:48:56]   ✅ [Step 277] +3 mới | Tổng: 2090/2300 (HCM:1049, HN:1041)
+[17:48:56] [Step 280 | W1] 'buffet Hoàng Mai Hà Nội' (HCM:1049 | HN:1041) | Còn thiếu: 210
+[17:48:56] [Step 281 | W3] 'món thái Bắc Từ Liêm Hà Nội' (HCM:1049 | HN:1041) | Còn thiếu: 210
+[17:48:58] [Step 282 | W2] 'hải sản Nam Từ Liêm Hà Nội' (HCM:1049 | HN:1041) | Còn thiếu: 210
+[17:49:24]   ➖ [Step 280] 0 quán mới thỏa điều kiện
+[17:49:25]   ➖ [Step 282] 0 quán mới thỏa điều kiện
+[17:49:25]   ✅ [Step 281] +1 mới | Tổng: 2091/2300 (HCM:1049, HN:1042)
+[17:49:26] [Step 283 | W1] 'cơm tấm Hà Đông Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:49:26] [Step 284 | W2] 'món nhật Thanh Trì Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:49:27] [Step 285 | W3] 'quán ăn vặt Gia Lâm Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:49:56]   Error query 'cơm tấm Hà Đông Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/c%C6%A1m+t%E1%BA%A5m+H%C3%A0+%C4%90%C3%B4ng+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:49:56]   ➖ [Step 283] 0 quán mới thỏa điều kiện
+[17:49:56]   Error query 'món nhật Thanh Trì Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+nh%E1%BA%ADt+Thanh+Tr%C3%AC+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:49:56]   ➖ [Step 284] 0 quán mới thỏa điều kiện
+[17:49:57]   Error query 'quán ăn vặt Gia Lâm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+%C4%83n+v%E1%BA%B7t+Gia+L%C3%A2m+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:49:57]   ➖ [Step 285] 0 quán mới thỏa điều kiện
+[17:49:58] [Step 286 | W1] 'pizza Thanh Xuân Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:49:58] [Step 287 | W2] 'mì cay Bắc Từ Liêm Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:49:59] [Step 288 | W3] 'bánh cuốn Hai Bà Trưng Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:50:11]   ➖ [Step 287] 0 quán mới thỏa điều kiện
+[17:50:13] [Step 289 | W2] 'quán nhậu Hoàn Kiếm Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:50:14]   ➖ [Step 286] 0 quán mới thỏa điều kiện
+[17:50:14]   ➖ [Step 288] 0 quán mới thỏa điều kiện
+[17:50:15] [Step 290 | W3] 'sushi Ba Đình Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:50:16] [Step 291 | W1] 'hải sản Đông Anh Hà Nội' (HCM:1049 | HN:1042) | Còn thiếu: 209
+[17:50:38]   ✅ [Step 290] +1 mới | Tổng: 2092/2300 (HCM:1049, HN:1043)
+[17:50:40] [Step 292 | W3] 'dimsum Gia Lâm Hà Nội' (HCM:1049 | HN:1043) | Còn thiếu: 208
+[17:50:46]   ✅ [Step 289] +2 mới | Tổng: 2094/2300 (HCM:1049, HN:1045)
+[17:50:47] [Step 293 | W2] 'quán nhậu Hà Đông Hà Nội' (HCM:1049 | HN:1045) | Còn thiếu: 206
+[17:50:49]   ➖ [Step 291] 0 quán mới thỏa điều kiện
+[17:50:51] [Step 294 | W1] 'quán nhậu Tây Hồ Hà Nội' (HCM:1049 | HN:1045) | Còn thiếu: 206
+[17:51:17]   ✅ [Step 293] +1 mới | Tổng: 2095/2300 (HCM:1049, HN:1046)
+[17:51:19]   ➖ [Step 292] 0 quán mới thỏa điều kiện
+[17:51:19]   ✅ [Step 294] +3 mới | Tổng: 2098/2300 (HCM:1049, HN:1049)
+[17:51:20] [Step 295 | W2] 'quán chè Bình Tân TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:51:21] [Step 296 | W3] 'buffet Phú Nhuận TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:51:22] [Step 297 | W1] 'bò né Quận 11 TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:51:50]   Error query 'quán chè Bình Tân TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+ch%C3%A8+B%C3%ACnh+T%C3%A2n+TP.HCM", waiting until "domcontentloaded"
+
+[17:51:50]   ➖ [Step 295] 0 quán mới thỏa điều kiện
+[17:51:51] [Step 298 | W2] 'sushi Quận 10 TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:51:51]   Error query 'buffet Phú Nhuận TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/buffet+Ph%C3%BA+Nhu%E1%BA%ADn+TP.HCM", waiting until "domcontentloaded"
+
+[17:51:51]   ➖ [Step 296] 0 quán mới thỏa điều kiện
+[17:51:52]   Error query 'bò né Quận 11 TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/b%C3%B2+n%C3%A9+Qu%E1%BA%ADn+11+TP.HCM", waiting until "domcontentloaded"
+
+[17:51:52]   ➖ [Step 297] 0 quán mới thỏa điều kiện
+[17:51:53] [Step 299 | W1] 'tiệm bánh Thủ Đức TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:51:53] [Step 300 | W3] 'món nhật Thủ Đức TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:21]   Error query 'sushi Quận 10 TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/sushi+Qu%E1%BA%ADn+10+TP.HCM", waiting until "domcontentloaded"
+
+[17:52:21]   ➖ [Step 298] 0 quán mới thỏa điều kiện
+[17:52:23]   Error query 'tiệm bánh Thủ Đức TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/ti%E1%BB%87m+b%C3%A1nh+Th%E1%BB%A7+%C4%90%E1%BB%A9c+TP.HCM", waiting until "domcontentloaded"
+
+[17:52:23]   ➖ [Step 299] 0 quán mới thỏa điều kiện
+[17:52:23]   Error query 'món nhật Thủ Đức TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+nh%E1%BA%ADt+Th%E1%BB%A7+%C4%90%E1%BB%A9c+TP.HCM", waiting until "domcontentloaded"
+
+[17:52:23]   ➖ [Step 300] 0 quán mới thỏa điều kiện
+[17:52:23] [Step 301 | W2] 'món thái Bình Tân TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:25] [Step 302 | W1] 'món hàn Quận 3 TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:26] [Step 303 | W3] 'quán chay Quận 10 TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:31]   Error query 'món thái Bình Tân TP.HCM': Page.goto: net::ERR_CONNECTION_CLOSED at https://www.google.com/maps/search/m%C3%B3n+th%C3%A1i+B%C3%ACnh+T%C3%A2n+TP.HCM
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+th%C3%A1i+B%C3%ACnh+T%C3%A2n+TP.HCM", waiting until "domcontentloaded"
+
+[17:52:31]   ➖ [Step 301] 0 quán mới thỏa điều kiện
+[17:52:31]   Error query 'món hàn Quận 3 TP.HCM': Page.goto: net::ERR_CONNECTION_CLOSED at https://www.google.com/maps/search/m%C3%B3n+h%C3%A0n+Qu%E1%BA%ADn+3+TP.HCM
+Call log:
+  - navigating to "https://www.google.com/maps/search/m%C3%B3n+h%C3%A0n+Qu%E1%BA%ADn+3+TP.HCM", waiting until "domcontentloaded"
+
+[17:52:31]   ➖ [Step 302] 0 quán mới thỏa điều kiện
+[17:52:31]   Error query 'quán chay Quận 10 TP.HCM': Page.goto: net::ERR_CONNECTION_CLOSED at https://www.google.com/maps/search/qu%C3%A1n+chay+Qu%E1%BA%ADn+10+TP.HCM
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+chay+Qu%E1%BA%ADn+10+TP.HCM", waiting until "domcontentloaded"
+
+[17:52:31]   ➖ [Step 303] 0 quán mới thỏa điều kiện
+[17:52:33] [Step 304 | W2] 'pizza Quận 3 TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:33] [Step 305 | W3] 'quán nướng BBQ Tân Bình TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:33] [Step 306 | W1] 'bánh cuốn Quận 1 TP.HCM' (HCM:1049 | HN:1049) | Còn thiếu: 202
+[17:52:45]   ✅ [Step 306] +6 mới | Tổng: 2104/2300 (HCM:1055, HN:1049)
+[17:52:47] [Step 307 | W1] 'bún bò Đống Đa Hà Nội' (HCM:1055 | HN:1049) | Còn thiếu: 196
+[17:52:50]   ✅ [Step 304] +2 mới | Tổng: 2106/2300 (HCM:1057, HN:1049)
+[17:52:50]   ✅ [Step 305] +1 mới | Tổng: 2107/2300 (HCM:1058, HN:1049)
+[17:52:52] [Step 308 | W2] 'quán ốc Long Biên Hà Nội' (HCM:1058 | HN:1049) | Còn thiếu: 193
+[17:52:52] [Step 309 | W3] 'quán ốc Cầu Giấy Hà Nội' (HCM:1058 | HN:1049) | Còn thiếu: 193
+[17:53:05]   ➖ [Step 307] 0 quán mới thỏa điều kiện
+[17:53:07] [Step 310 | W1] 'quán ăn Nam Từ Liêm Hà Nội' (HCM:1058 | HN:1049) | Còn thiếu: 193
+[17:53:12]   ➖ [Step 309] 0 quán mới thỏa điều kiện
+[17:53:14] [Step 311 | W3] 'trà sữa Tây Hồ Hà Nội' (HCM:1058 | HN:1049) | Còn thiếu: 193
+[17:53:21]   ➖ [Step 308] 0 quán mới thỏa điều kiện
+[17:53:23] [Step 312 | W2] 'món hàn Nam Từ Liêm Hà Nội' (HCM:1058 | HN:1049) | Còn thiếu: 193
+[17:53:32]   ✅ [Step 310] +2 mới | Tổng: 2109/2300 (HCM:1058, HN:1051)
+[17:53:32]   ➖ [Step 311] 0 quán mới thỏa điều kiện
+[17:53:34] [Step 313 | W1] 'pizza Thanh Trì Hà Nội' (HCM:1058 | HN:1051) | Còn thiếu: 191
+[17:53:34] [Step 314 | W3] 'sushi Thanh Xuân Hà Nội' (HCM:1058 | HN:1051) | Còn thiếu: 191
+[17:53:41]   ➖ [Step 313] 0 quán mới thỏa điều kiện
+[17:53:41]   ✅ [Step 312] +2 mới | Tổng: 2111/2300 (HCM:1058, HN:1053)
+[17:53:43] [Step 315 | W2] 'gà rán Ba Đình Hà Nội' (HCM:1058 | HN:1053) | Còn thiếu: 189
+[17:53:49]   ➖ [Step 314] 0 quán mới thỏa điều kiện
+[17:54:27]   ✅ [Step 315] +10 mới | Tổng: 2121/2300 (HCM:1058, HN:1063)
+[17:54:29] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[17:54:29] [Step 316 | W1] 'món nhật Bình Tân TP.HCM' (HCM:1058 | HN:1063) | Còn thiếu: 179
+[17:54:29] [Step 317 | W2] 'gà rán Bình Chánh TP.HCM' (HCM:1058 | HN:1063) | Còn thiếu: 179
+[17:54:29] [Step 318 | W3] 'quán chay Quận 9 TP.HCM' (HCM:1058 | HN:1063) | Còn thiếu: 179
+[17:54:36]   ➖ [Step 317] 0 quán mới thỏa điều kiện
+[17:54:39] [Step 319 | W2] 'nhà hàng Quận 7 TP.HCM' (HCM:1058 | HN:1063) | Còn thiếu: 179
+[17:54:40]   ✅ [Step 318] +2 mới | Tổng: 2123/2300 (HCM:1060, HN:1063)
+[17:54:41]   ✅ [Step 316] +1 mới | Tổng: 2124/2300 (HCM:1061, HN:1063)
+[17:54:42] [Step 320 | W3] 'món nhật Quận 11 TP.HCM' (HCM:1061 | HN:1063) | Còn thiếu: 176
+[17:54:42] [Step 321 | W1] 'cơm niêu Bình Thạnh TP.HCM' (HCM:1061 | HN:1063) | Còn thiếu: 176
+[17:54:50]   ➖ [Step 321] 0 quán mới thỏa điều kiện
+[17:54:52] [Step 322 | W1] 'mì cay Quận 4 TP.HCM' (HCM:1061 | HN:1063) | Còn thiếu: 176
+[17:55:05]   ➖ [Step 322] 0 quán mới thỏa điều kiện
+[17:55:07] [Step 323 | W1] 'quán cafe Tân Bình TP.HCM' (HCM:1061 | HN:1063) | Còn thiếu: 176
+[17:55:14]   ✅ [Step 319] +11 mới | Tổng: 2135/2300 (HCM:1072, HN:1063)
+[17:55:15]   ✅ [Step 320] +1 mới | Tổng: 2136/2300 (HCM:1073, HN:1063)
+[17:55:16] [Step 324 | W3] 'cơm niêu Đông Anh Hà Nội' (HCM:1073 | HN:1063) | Còn thiếu: 164
+[17:55:16] [Step 325 | W2] 'gà rán Hoài Đức Hà Nội' (HCM:1073 | HN:1063) | Còn thiếu: 164
+[17:55:37]   Error query 'quán cafe Tân Bình TP.HCM': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+cafe+T%C3%A2n+B%C3%ACnh+TP.HCM", waiting until "domcontentloaded"
+
+[17:55:37]   ➖ [Step 323] 0 quán mới thỏa điều kiện
+[17:55:39] [Step 326 | W1] 'bún đậu mắm tôm Hoài Đức Hà Nội' (HCM:1073 | HN:1063) | Còn thiếu: 164
+[17:55:46]   Error query 'cơm niêu Đông Anh Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/c%C6%A1m+ni%C3%AAu+%C4%90%C3%B4ng+Anh+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:55:46]   ➖ [Step 324] 0 quán mới thỏa điều kiện
+[17:55:46]   Error query 'gà rán Hoài Đức Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/g%C3%A0+r%C3%A1n+Ho%C3%A0i+%C4%90%E1%BB%A9c+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[17:55:46]   ➖ [Step 325] 0 quán mới thỏa điều kiện
+[17:55:47] [Step 327 | W3] 'nhà hàng Long Biên Hà Nội' (HCM:1073 | HN:1063) | Còn thiếu: 164
+[17:55:49] [Step 328 | W2] 'bánh cuốn Hà Đông Hà Nội' (HCM:1073 | HN:1063) | Còn thiếu: 164
+[17:56:01]   ➖ [Step 326] 0 quán mới thỏa điều kiện
+[17:56:04] [Step 329 | W1] 'quán chè Nam Từ Liêm Hà Nội' (HCM:1073 | HN:1063) | Còn thiếu: 164
+[17:56:16]   ✅ [Step 328] +1 mới | Tổng: 2137/2300 (HCM:1073, HN:1064)
+[17:56:17]   ✅ [Step 327] +1 mới | Tổng: 2138/2300 (HCM:1073, HN:1065)
+[17:56:18] [Step 330 | W2] 'bún bò Nam Từ Liêm Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:19] [Step 331 | W3] 'nhà hàng Ba Đình Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:20]   ➖ [Step 329] 0 quán mới thỏa điều kiện
+[17:56:22] [Step 332 | W1] 'quán bún Thanh Trì Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:31]   ➖ [Step 330] 0 quán mới thỏa điều kiện
+[17:56:33] [Step 333 | W2] 'pizza Hoàn Kiếm Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:33]   ➖ [Step 331] 0 quán mới thỏa điều kiện
+[17:56:35] [Step 334 | W3] 'quán ăn vặt Thanh Trì Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:50]   ➖ [Step 333] 0 quán mới thỏa điều kiện
+[17:56:51]   ➖ [Step 334] 0 quán mới thỏa điều kiện
+[17:56:53] [Step 335 | W2] 'món hàn Tây Hồ Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:54] [Step 336 | W3] 'quán chè Long Biên Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:56:54]   ➖ [Step 332] 0 quán mới thỏa điều kiện
+[17:56:56] [Step 337 | W1] 'bún bò Hà Đông Hà Nội' (HCM:1073 | HN:1065) | Còn thiếu: 162
+[17:57:09]   ✅ [Step 337] +1 mới | Tổng: 2139/2300 (HCM:1073, HN:1066)
+[17:57:12] [Step 338 | W1] 'quán cafe Long Biên Hà Nội' (HCM:1073 | HN:1066) | Còn thiếu: 161
+[17:57:12]   ➖ [Step 335] 0 quán mới thỏa điều kiện
+[17:57:15] [Step 339 | W2] 'quán chè Cầu Giấy Hà Nội' (HCM:1073 | HN:1066) | Còn thiếu: 161
+[17:57:20]   ➖ [Step 339] 0 quán mới thỏa điều kiện
+[17:57:22] [Step 340 | W2] 'cơm niêu Hà Đông Hà Nội' (HCM:1073 | HN:1066) | Còn thiếu: 161
+[17:57:40]   ➖ [Step 340] 0 quán mới thỏa điều kiện
+[17:57:42] [Step 341 | W2] 'quán chè Ba Đình Hà Nội' (HCM:1073 | HN:1066) | Còn thiếu: 161
+[17:57:51]   ✅ [Step 336] +2 mới | Tổng: 2141/2300 (HCM:1073, HN:1068)
+[17:57:53] [Step 342 | W3] 'mì cay Nam Từ Liêm Hà Nội' (HCM:1073 | HN:1068) | Còn thiếu: 159
+[17:57:56]   ✅ [Step 338] +7 mới | Tổng: 2148/2300 (HCM:1073, HN:1075)
+[17:57:59] [Step 343 | W1] 'buffet Gò Vấp TP.HCM' (HCM:1073 | HN:1075) | Còn thiếu: 152
+[17:58:10]   ✅ [Step 342] +1 mới | Tổng: 2149/2300 (HCM:1073, HN:1076)
+[17:58:12] [Step 344 | W3] 'hải sản Bình Chánh TP.HCM' (HCM:1073 | HN:1076) | Còn thiếu: 151
+[17:58:15]   ✅ [Step 341] +1 mới | Tổng: 2150/2300 (HCM:1073, HN:1077)
+[17:58:17] [Step 345 | W2] 'quán ốc Quận 2 TP.HCM' (HCM:1073 | HN:1077) | Còn thiếu: 150
+[17:58:25]   ➖ [Step 344] 0 quán mới thỏa điều kiện
+[17:58:27] [Step 346 | W3] 'quán bún Hóc Môn TP.HCM' (HCM:1073 | HN:1077) | Còn thiếu: 150
+[17:58:40]   ✅ [Step 343] +7 mới | Tổng: 2157/2300 (HCM:1080, HN:1077)
+[17:58:41] [Step 347 | W1] 'nhà hàng Thanh Xuân Hà Nội' (HCM:1080 | HN:1077) | Còn thiếu: 143
+[17:58:43]   ✅ [Step 346] +2 mới | Tổng: 2159/2300 (HCM:1082, HN:1077)
+[17:58:45] [Step 348 | W3] 'cháo Cầu Giấy Hà Nội' (HCM:1082 | HN:1077) | Còn thiếu: 141
+[17:58:59]   ✅ [Step 345] +17 mới | Tổng: 2176/2300 (HCM:1099, HN:1077)
+[17:59:01] [Step 349 | W2] 'quán bún Hoàng Mai Hà Nội' (HCM:1099 | HN:1077) | Còn thiếu: 124
+[17:59:27]   ➖ [Step 347] 0 quán mới thỏa điều kiện
+[17:59:29] [Step 350 | W1] 'sushi Thanh Trì Hà Nội' (HCM:1099 | HN:1077) | Còn thiếu: 124
+[17:59:32]   ✅ [Step 348] +3 mới | Tổng: 2179/2300 (HCM:1099, HN:1080)
+[17:59:34] [Step 351 | W3] 'bò né Cầu Giấy Hà Nội' (HCM:1099 | HN:1080) | Còn thiếu: 121
+[17:59:38]   ➖ [Step 351] 0 quán mới thỏa điều kiện
+[17:59:39] [Step 352 | W3] 'món thái Hoài Đức Hà Nội' (HCM:1099 | HN:1080) | Còn thiếu: 121
+[17:59:47]   ➖ [Step 349] 0 quán mới thỏa điều kiện
+[17:59:48] [Step 353 | W2] 'món nhật Long Biên Hà Nội' (HCM:1099 | HN:1080) | Còn thiếu: 121
+[17:59:53]   ➖ [Step 353] 0 quán mới thỏa điều kiện
+[17:59:55] [Step 354 | W2] 'món hàn Cầu Giấy Hà Nội' (HCM:1099 | HN:1080) | Còn thiếu: 121
+[17:59:57]   ➖ [Step 350] 0 quán mới thỏa điều kiện
+[17:59:59] [Step 355 | W1] 'bò né Hà Đông Hà Nội' (HCM:1099 | HN:1080) | Còn thiếu: 121
+[18:00:12]   ✅ [Step 354] +2 mới | Tổng: 2181/2300 (HCM:1099, HN:1082)
+[18:00:15] [Step 356 | W2] 'trà sữa Hai Bà Trưng Hà Nội' (HCM:1099 | HN:1082) | Còn thiếu: 119
+[18:00:21]   ➖ [Step 355] 0 quán mới thỏa điều kiện
+[18:00:22] [Step 357 | W1] 'nhà hàng Hà Đông Hà Nội' (HCM:1099 | HN:1082) | Còn thiếu: 119
+[18:00:27]   ➖ [Step 352] 0 quán mới thỏa điều kiện
+[18:00:29] [Step 358 | W3] 'quán chay Ba Đình Hà Nội' (HCM:1099 | HN:1082) | Còn thiếu: 119
+[18:00:30]   ➖ [Step 356] 0 quán mới thỏa điều kiện
+[18:00:32] [Step 359 | W2] 'quán chè Thanh Trì Hà Nội' (HCM:1099 | HN:1082) | Còn thiếu: 119
+[18:00:44]   ➖ [Step 357] 0 quán mới thỏa điều kiện
+[18:00:46] [Step 360 | W1] 'quán ốc Hoàn Kiếm Hà Nội' (HCM:1099 | HN:1082) | Còn thiếu: 119
+[18:00:49]   ➖ [Step 358] 0 quán mới thỏa điều kiện
+[18:00:57]   ✅ [Step 359] +1 mới | Tổng: 2182/2300 (HCM:1099, HN:1083)
+[18:01:03]   ✅ [Step 360] +1 mới | Tổng: 2183/2300 (HCM:1099, HN:1084)
+[18:01:05] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[18:01:05] [Step 361 | W1] 'pizza Cầu Giấy Hà Nội' (HCM:1099 | HN:1084) | Còn thiếu: 117
+[18:01:05] [Step 362 | W2] 'pizza Tây Hồ Hà Nội' (HCM:1099 | HN:1084) | Còn thiếu: 117
+[18:01:05] [Step 363 | W3] 'quán lẩu Bắc Từ Liêm Hà Nội' (HCM:1099 | HN:1084) | Còn thiếu: 117
+[18:01:35]   Error query 'pizza Cầu Giấy Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/pizza+C%E1%BA%A7u+Gi%E1%BA%A5y+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[18:01:35]   ➖ [Step 361] 0 quán mới thỏa điều kiện
+[18:01:35]   Error query 'quán lẩu Bắc Từ Liêm Hà Nội': Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/qu%C3%A1n+l%E1%BA%A9u+B%E1%BA%AFc+T%E1%BB%AB+Li%C3%AAm+H%C3%A0+N%E1%BB%99i", waiting until "domcontentloaded"
+
+[18:01:35]   ➖ [Step 363] 0 quán mới thỏa điều kiện
+[18:01:37] [Step 364 | W3] 'món nhật Hà Đông Hà Nội' (HCM:1099 | HN:1084) | Còn thiếu: 117
+[18:01:37] [Step 365 | W1] 'món nhật Bắc Từ Liêm Hà Nội' (HCM:1099 | HN:1084) | Còn thiếu: 117
+[18:01:44]   ➖ [Step 362] 0 quán mới thỏa điều kiện
+[18:01:46] [Step 366 | W2] 'quán bún Cầu Giấy Hà Nội' (HCM:1099 | HN:1084) | Còn thiếu: 117
+[18:01:57]   ✅ [Step 364] +1 mới | Tổng: 2184/2300 (HCM:1099, HN:1085)
+[18:01:59] [Step 367 | W3] 'quán cafe Nam Từ Liêm Hà Nội' (HCM:1099 | HN:1085) | Còn thiếu: 116
+[18:02:03]   ✅ [Step 366] +1 mới | Tổng: 2185/2300 (HCM:1099, HN:1086)
+[18:02:05] [Step 368 | W2] 'quán nhậu Thanh Trì Hà Nội' (HCM:1099 | HN:1086) | Còn thiếu: 115
+[18:02:06]   ➖ [Step 365] 0 quán mới thỏa điều kiện
+[18:02:07] [Step 369 | W1] 'buffet Đông Anh Hà Nội' (HCM:1099 | HN:1086) | Còn thiếu: 115
+[18:02:16]   ✅ [Step 367] +2 mới | Tổng: 2187/2300 (HCM:1099, HN:1088)
+[18:02:18] [Step 370 | W3] 'quán ốc Đông Anh Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:21]   ➖ [Step 369] 0 quán mới thỏa điều kiện
+[18:02:23] [Step 371 | W1] 'quán chè Thanh Xuân Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:28]   ➖ [Step 368] 0 quán mới thỏa điều kiện
+[18:02:30] [Step 372 | W2] 'tiệm bánh Thanh Trì Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:33]   ➖ [Step 370] 0 quán mới thỏa điều kiện
+[18:02:35] [Step 373 | W3] 'bánh cuốn Hoàn Kiếm Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:38]   ➖ [Step 371] 0 quán mới thỏa điều kiện
+[18:02:39] [Step 374 | W1] 'bò né Ba Đình Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:51]   ➖ [Step 372] 0 quán mới thỏa điều kiện
+[18:02:52]   ➖ [Step 374] 0 quán mới thỏa điều kiện
+[18:02:53] [Step 375 | W1] 'pizza Đông Anh Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:53] [Step 376 | W2] 'sushi Gia Lâm Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:02:57]   ➖ [Step 373] 0 quán mới thỏa điều kiện
+[18:02:59] [Step 377 | W3] 'quán chay Hoàng Mai Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:03:17]   ➖ [Step 375] 0 quán mới thỏa điều kiện
+[18:03:20] [Step 378 | W1] 'quán ăn vặt Cầu Giấy Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:03:26]   ➖ [Step 376] 0 quán mới thỏa điều kiện
+[18:03:28] [Step 379 | W2] 'món hàn Hoàng Mai Hà Nội' (HCM:1099 | HN:1088) | Còn thiếu: 113
+[18:03:34]   ✅ [Step 377] +1 mới | Tổng: 2188/2300 (HCM:1099, HN:1089)
+[18:03:36] [Step 380 | W3] 'hải sản Thanh Trì Hà Nội' (HCM:1099 | HN:1089) | Còn thiếu: 112
+[18:04:02]   ✅ [Step 379] +2 mới | Tổng: 2190/2300 (HCM:1099, HN:1091)
+[18:04:04] [Step 381 | W2] 'món thái Long Biên Hà Nội' (HCM:1099 | HN:1091) | Còn thiếu: 110
+[18:04:12]   ✅ [Step 380] +3 mới | Tổng: 2193/2300 (HCM:1099, HN:1094)
+[18:04:13]   ✅ [Step 378] +8 mới | Tổng: 2201/2300 (HCM:1099, HN:1102)
+[18:04:14] [Step 382 | W3] 'món hàn Quận 8 TP.HCM' (HCM:1099 | HN:1102) | Còn thiếu: 99
+[18:04:15] [Step 383 | W1] 'pizza Bình Thạnh TP.HCM' (HCM:1099 | HN:1102) | Còn thiếu: 99
+[18:04:18]   ➖ [Step 382] 0 quán mới thỏa điều kiện
+[18:04:20] [Step 384 | W3] 'dimsum Tân Bình TP.HCM' (HCM:1099 | HN:1102) | Còn thiếu: 99
+[18:04:25]   ➖ [Step 384] 0 quán mới thỏa điều kiện
+[18:04:25]   ➖ [Step 381] 0 quán mới thỏa điều kiện
+[18:04:26] [Step 385 | W3] 'tiệm bánh Nhà Bè TP.HCM' (HCM:1099 | HN:1102) | Còn thiếu: 99
+[18:04:27] [Step 386 | W2] 'pizza Tân Bình TP.HCM' (HCM:1099 | HN:1102) | Còn thiếu: 99
+[18:04:34]   ✅ [Step 385] +1 mới | Tổng: 2202/2300 (HCM:1100, HN:1102)
+[18:04:35] [Step 387 | W3] 'món nhật Quận 5 TP.HCM' (HCM:1100 | HN:1102) | Còn thiếu: 98
+[18:04:37]   ✅ [Step 383] +8 mới | Tổng: 2210/2300 (HCM:1108, HN:1102)
+[18:04:39] [Step 388 | W1] 'bò né Gia Lâm Hà Nội' (HCM:1108 | HN:1102) | Còn thiếu: 90
+[18:04:51]   ✅ [Step 387] +2 mới | Tổng: 2212/2300 (HCM:1110, HN:1102)
+[18:04:51]   ✅ [Step 388] +1 mới | Tổng: 2213/2300 (HCM:1110, HN:1103)
+[18:04:52] [Step 389 | W3] 'quán phở Nam Từ Liêm Hà Nội' (HCM:1110 | HN:1103) | Còn thiếu: 87
+[18:04:54] [Step 390 | W1] 'gà rán Bắc Từ Liêm Hà Nội' (HCM:1110 | HN:1103) | Còn thiếu: 87
+[18:05:01]   ✅ [Step 386] +13 mới | Tổng: 2226/2300 (HCM:1123, HN:1103)
+[18:05:03] [Step 391 | W2] 'pizza Bắc Từ Liêm Hà Nội' (HCM:1123 | HN:1103) | Còn thiếu: 74
+[18:05:07]   ➖ [Step 391] 0 quán mới thỏa điều kiện
+[18:05:09] [Step 392 | W2] 'quán chè Hoàn Kiếm Hà Nội' (HCM:1123 | HN:1103) | Còn thiếu: 74
+[18:05:19]   ✅ [Step 390] +10 mới | Tổng: 2236/2300 (HCM:1123, HN:1113)
+[18:05:20] [Step 393 | W1] 'bún đậu mắm tôm Hoàng Mai Hà Nội' (HCM:1123 | HN:1113) | Còn thiếu: 64
+[18:05:23]   ✅ [Step 389] +2 mới | Tổng: 2238/2300 (HCM:1123, HN:1115)
+[18:05:25] [Step 394 | W3] 'bún đậu mắm tôm Bắc Từ Liêm Hà Nội' (HCM:1123 | HN:1115) | Còn thiếu: 62
+[18:05:25]   ➖ [Step 393] 0 quán mới thỏa điều kiện
+[18:05:26] [Step 395 | W1] 'mì cay Hai Bà Trưng Hà Nội' (HCM:1123 | HN:1115) | Còn thiếu: 62
+[18:05:31]   ✅ [Step 395] +1 mới | Tổng: 2239/2300 (HCM:1123, HN:1116)
+[18:05:32] [Step 396 | W1] 'bánh mì Đông Anh Hà Nội' (HCM:1123 | HN:1116) | Còn thiếu: 61
+[18:05:37]   ✅ [Step 392] +1 mới | Tổng: 2240/2300 (HCM:1123, HN:1117)
+[18:05:38]   ➖ [Step 396] 0 quán mới thỏa điều kiện
+[18:05:39] [Step 397 | W2] 'quán lẩu Gia Lâm Hà Nội' (HCM:1123 | HN:1117) | Còn thiếu: 60
+[18:05:40] [Step 398 | W1] 'quán chay Nam Từ Liêm Hà Nội' (HCM:1123 | HN:1117) | Còn thiếu: 60
+[18:05:45]   ➖ [Step 398] 0 quán mới thỏa điều kiện
+[18:05:47] [Step 399 | W1] 'pizza Hoài Đức Hà Nội' (HCM:1123 | HN:1117) | Còn thiếu: 60
+[18:05:51]   ➖ [Step 399] 0 quán mới thỏa điều kiện
+[18:05:54] [Step 400 | W1] 'cơm tấm Đống Đa Hà Nội' (HCM:1123 | HN:1117) | Còn thiếu: 60
+[18:06:08]   ➖ [Step 394] 0 quán mới thỏa điều kiện
+[18:06:09] [Step 401 | W3] 'món hàn Thanh Trì Hà Nội' (HCM:1123 | HN:1117) | Còn thiếu: 60
+[18:06:13]   ➖ [Step 401] 0 quán mới thỏa điều kiện
+[18:06:15] [Step 402 | W3] 'hải sản Tây Hồ Hà Nội' (HCM:1123 | HN:1117) | Còn thiếu: 60
+[18:06:18]   ✅ [Step 400] +1 mới | Tổng: 2241/2300 (HCM:1123, HN:1118)
+[18:06:20] [Step 403 | W1] 'quán lẩu Hai Bà Trưng Hà Nội' (HCM:1123 | HN:1118) | Còn thiếu: 59
+[18:06:22]   ➖ [Step 397] 0 quán mới thỏa điều kiện
+[18:06:23] [Step 404 | W2] 'cơm tấm Hoàng Mai Hà Nội' (HCM:1123 | HN:1118) | Còn thiếu: 59
+[18:06:45]   ➖ [Step 404] 0 quán mới thỏa điều kiện
+[18:06:46] [Step 405 | W2] 'món hàn Hoàn Kiếm Hà Nội' (HCM:1123 | HN:1118) | Còn thiếu: 59
+[18:06:54]   ✅ [Step 402] +6 mới | Tổng: 2247/2300 (HCM:1123, HN:1124)
+[18:06:58]   ✅ [Step 403] +4 mới | Tổng: 2251/2300 (HCM:1123, HN:1128)
+[18:07:27]   ✅ [Step 405] +1 mới | Tổng: 2252/2300 (HCM:1123, HN:1129)
+[18:07:29] 🔄 Dọn dẹp bộ nhớ browser context định kỳ...
+[18:07:29] [Step 406 | W1] 'quán lẩu Gò Vấp TP.HCM' (HCM:1123 | HN:1129) | Còn thiếu: 48
+[18:07:29] [Step 407 | W2] 'mì cay Tân Phú TP.HCM' (HCM:1123 | HN:1129) | Còn thiếu: 48
+[18:07:29] [Step 408 | W3] 'quán chay Quận 4 TP.HCM' (HCM:1123 | HN:1129) | Còn thiếu: 48
+[18:07:36]   ➖ [Step 408] 0 quán mới thỏa điều kiện
+[18:07:37] [Step 409 | W3] 'tiệm bánh Phú Nhuận TP.HCM' (HCM:1123 | HN:1129) | Còn thiếu: 48
+[18:07:45]   ✅ [Step 407] +9 mới | Tổng: 2261/2300 (HCM:1132, HN:1129)
+[18:07:47] [Step 410 | W2] 'quán ăn vặt Hoài Đức Hà Nội' (HCM:1132 | HN:1129) | Còn thiếu: 39
+[18:08:15]   ✅ [Step 409] +6 mới | Tổng: 2267/2300 (HCM:1138, HN:1129)
+[18:08:15]   ✅ [Step 406] +12 mới | Tổng: 2279/2300 (HCM:1150, HN:1129)
+[18:08:17] [Step 411 | W1] 'quán chay Bắc Từ Liêm Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:08:17] [Step 412 | W3] 'cháo Tây Hồ Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:08:34]   ➖ [Step 410] 0 quán mới thỏa điều kiện
+[18:08:35] [Step 413 | W2] 'gà rán Đông Anh Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:08:42]   ➖ [Step 411] 0 quán mới thỏa điều kiện
+[18:08:44] [Step 414 | W1] 'cháo Ba Đình Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:08:48]   ➖ [Step 413] 0 quán mới thỏa điều kiện
+[18:08:50] [Step 415 | W2] 'món thái Nam Từ Liêm Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:08:56]   ➖ [Step 414] 0 quán mới thỏa điều kiện
+[18:08:58] [Step 416 | W1] 'quán ăn vặt Đống Đa Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:09:00]   ➖ [Step 412] 0 quán mới thỏa điều kiện
+[18:09:02] [Step 417 | W3] 'cơm niêu Cầu Giấy Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:09:07]   ➖ [Step 417] 0 quán mới thỏa điều kiện
+[18:09:09] [Step 418 | W3] 'cháo Gia Lâm Hà Nội' (HCM:1150 | HN:1129) | Còn thiếu: 21
+[18:09:39]   ✅ [Step 415] +5 mới | Tổng: 2284/2300 (HCM:1150, HN:1134)
+[18:09:41] [Step 419 | W2] 'bún đậu mắm tôm Long Biên Hà Nội' (HCM:1150 | HN:1134) | Còn thiếu: 16
+[18:09:44]   ✅ [Step 416] +2 mới | Tổng: 2286/2300 (HCM:1150, HN:1136)
+[18:09:46] [Step 420 | W1] 'quán nướng BBQ Long Biên Hà Nội' (HCM:1150 | HN:1136) | Còn thiếu: 14
+[18:09:50]   ➖ [Step 418] 0 quán mới thỏa điều kiện
+[18:09:51] [Step 421 | W3] 'bánh cuốn Gia Lâm Hà Nội' (HCM:1150 | HN:1136) | Còn thiếu: 14
+[18:10:14]   ✅ [Step 419] +2 mới | Tổng: 2288/2300 (HCM:1150, HN:1138)
+[18:10:15] [Step 422 | W2] 'quán chay Hà Đông Hà Nội' (HCM:1150 | HN:1138) | Còn thiếu: 12
+[18:10:29]   ➖ [Step 420] 0 quán mới thỏa điều kiện
+[18:10:31] [Step 423 | W1] 'bánh mì Gia Lâm Hà Nội' (HCM:1150 | HN:1138) | Còn thiếu: 12
+[18:10:37]   ✅ [Step 422] +1 mới | Tổng: 2289/2300 (HCM:1150, HN:1139)
+[18:10:39] [Step 424 | W2] 'dimsum Tây Hồ Hà Nội' (HCM:1150 | HN:1139) | Còn thiếu: 11
+[18:10:39]   ✅ [Step 421] +2 mới | Tổng: 2291/2300 (HCM:1150, HN:1141)
+[18:10:41] [Step 425 | W3] 'dimsum Hoài Đức Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:10:45]   ➖ [Step 425] 0 quán mới thỏa điều kiện
+[18:10:48] [Step 426 | W3] 'cơm niêu Hoàn Kiếm Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:10:54]   ➖ [Step 424] 0 quán mới thỏa điều kiện
+[18:10:57] [Step 427 | W2] 'dimsum Bắc Từ Liêm Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:11:01]   ➖ [Step 426] 0 quán mới thỏa điều kiện
+[18:11:02] [Step 428 | W3] 'bánh cuốn Tây Hồ Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:11:17]   ➖ [Step 423] 0 quán mới thỏa điều kiện
+[18:11:19] [Step 429 | W1] 'gà rán Hà Đông Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:11:44]   ➖ [Step 427] 0 quán mới thỏa điều kiện
+[18:11:45] [Step 430 | W2] 'món nhật Hoàng Mai Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:11:48]   ➖ [Step 428] 0 quán mới thỏa điều kiện
+[18:11:50] [Step 431 | W3] 'món nhật Ba Đình Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:11:58]   ➖ [Step 430] 0 quán mới thỏa điều kiện
+[18:12:00] [Step 432 | W2] 'quán cafe Đống Đa Hà Nội' (HCM:1150 | HN:1141) | Còn thiếu: 9
+[18:12:07]   ✅ [Step 429] +3 mới | Tổng: 2294/2300 (HCM:1150, HN:1144)
+[18:12:10] [Step 433 | W1] 'món hàn Bắc Từ Liêm Hà Nội' (HCM:1150 | HN:1144) | Còn thiếu: 6
+[18:12:37]   ✅ [Step 431] +3 mới | Tổng: 2297/2300 (HCM:1150, HN:1147)
+[18:12:38] [Step 434 | W3] 'món thái Hoàng Mai Hà Nội' (HCM:1150 | HN:1147) | Còn thiếu: 3
+[18:12:46]   ✅ [Step 432] +7 mới | Tổng: 2304/2300 (HCM:1150, HN:1154)
+[18:12:47]   ✅ [Step 433] +8 mới | Tổng: 2312/2300 (HCM:1150, HN:1162)
+[18:12:51]   ➖ [Step 434] 0 quán mới thỏa điều kiện
+[18:12:55] 
+============================================================
+[18:12:55] 📊 KIỂM TRA CHẤT LƯỢNG DỮ LIỆU & XUẤT BẢN FILE CHÍNH THỨC
+[18:12:55] ============================================================
+[18:12:55] ✅ Đã ghi thành công 2300 hàng vào fnb_hcm_hn_leads.csv
+[18:12:56] ✅ Đã lưu 2300 dòng vào fnb_hcm_hn_leads.xlsx
+[18:12:56]   📌 Tổng số dòng duy nhất         : 2300
+[18:12:56]   ⭐ Đạt rating 3.0 đến 4.4        : 2300 / 2300 (100.0%)
+[18:12:56]   📝 Đạt reviews >= 300            : 2300 / 2300 (100.0%)
+[18:12:56]   🔁 Trùng lặp URL Google Maps     : 0
+[18:12:56]   🏙️ TP. Hồ Chí Minh               : 1150 quán
+[18:12:56]   🏛️ Hà Nội                        : 1150 quán
+[18:12:56] 
+🎉 HOÀN TẤT XUẤT SẮC! TOÀN BỘ 2,300 QUÁN ĐỀU ĐẠT CHUẨN.
+[18:12:56] 
+📁 File CSV : C:\Users\ZiLing05\Desktop\IE403.R11\1.Crawl_link\fnb_hcm_hn_leads.csv
+[18:12:56] 📁 File XLSX: C:\Users\ZiLing05\Desktop\IE403.R11\1.Crawl_link\fnb_hcm_hn_leads.xlsx
+[18:12:56] 🏁 CHƯƠNG TRÌNH KẾT THÚC THÀNH CÔNG.
+[22:02:12] ============================================================
+[22:02:12] SCRAPER F&B GOOGLE MAPS - PRODUCTION RESILIENT (MULTI-TAB)
+[22:02:12] Target: 2400 | Concurrency: 3 | Rating: 3.0-4.4 | Reviews >= 300
+[22:02:12] ============================================================
+[22:02:12] 📂 Đã nạp thành công 2300 quán từ fnb_hcm_hn_leads.csv
+[22:02:12]    Trong đó: TP.HCM = 1150 quán | Hà Nội = 1150 quán
+[22:02:12] 📋 Truy vấn còn lại: Hà Nội = 230 | TP.HCM = 810
+[22:02:13] [Step 1 | W1] 'bún chả Quận 4 TP.HCM' (HCM:1150 | HN:1150) | Còn thiếu: 100
+[22:02:13] [Step 2 | W2] 'quán cafe Quận 3 TP.HCM' (HCM:1150 | HN:1150) | Còn thiếu: 100
+[22:02:13] [Step 3 | W3] 'quán ốc Quận 7 TP.HCM' (HCM:1150 | HN:1150) | Còn thiếu: 100
+[22:02:23]   ✅ [Step 3] +3 mới | Tổng: 2303/2400 (HCM:1153, HN:1150)
+[22:02:25] [Step 4 | W3] 'quán ăn vặt Hai Bà Trưng Hà Nội' (HCM:1153 | HN:1150) | Còn thiếu: 97
+[22:02:36]   ➖ [Step 1] 0 quán mới thỏa điều kiện
+[22:02:37] [Step 5 | W1] 'bún cá Cầu Giấy Hà Nội' (HCM:1153 | HN:1150) | Còn thiếu: 97
+[22:02:58]   ✅ [Step 2] +31 mới | Tổng: 2334/2400 (HCM:1184, HN:1150)
+[22:03:00] [Step 6 | W2] 'buffet Bắc Từ Liêm Hà Nội' (HCM:1184 | HN:1150) | Còn thiếu: 66
+[22:03:00]   ✅ [Step 4] +5 mới | Tổng: 2339/2400 (HCM:1184, HN:1155)
+[22:03:02] [Step 7 | W3] 'bánh xèo Nam Từ Liêm Hà Nội' (HCM:1184 | HN:1155) | Còn thiếu: 61
+[22:03:06]   ➖ [Step 6] 0 quán mới thỏa điều kiện
+[22:03:08] [Step 8 | W2] 'mì quảng Tây Hồ Hà Nội' (HCM:1184 | HN:1155) | Còn thiếu: 61
+[22:03:20]   ➖ [Step 8] 0 quán mới thỏa điều kiện
+[22:03:22] [Step 9 | W2] 'cơm văn phòng Bắc Từ Liêm Hà Nội' (HCM:1184 | HN:1155) | Còn thiếu: 61
+[22:03:24]   ✅ [Step 5] +1 mới | Tổng: 2340/2400 (HCM:1184, HN:1156)
+[22:03:26] [Step 10 | W1] 'bánh xèo Hoàn Kiếm Hà Nội' (HCM:1184 | HN:1156) | Còn thiếu: 60
+[22:03:28]   ➖ [Step 9] 0 quán mới thỏa điều kiện
+[22:03:30] [Step 11 | W2] 'mì quảng Hai Bà Trưng Hà Nội' (HCM:1184 | HN:1156) | Còn thiếu: 60
+[22:03:34]   ✅ [Step 7] +8 mới | Tổng: 2348/2400 (HCM:1184, HN:1164)
+[22:03:35]   ✅ [Step 11] +1 mới | Tổng: 2349/2400 (HCM:1184, HN:1165)
+[22:03:35] [Step 12 | W3] 'bún chả Bắc Từ Liêm Hà Nội' (HCM:1184 | HN:1165) | Còn thiếu: 51
+[22:03:37] [Step 13 | W2] 'cơm văn phòng Hoàn Kiếm Hà Nội' (HCM:1184 | HN:1165) | Còn thiếu: 51
+[22:03:44]   ➖ [Step 13] 0 quán mới thỏa điều kiện
+[22:03:45] [Step 14 | W2] 'quán ăn vặt Long Biên Hà Nội' (HCM:1184 | HN:1165) | Còn thiếu: 51
+[22:04:01]   ✅ [Step 10] +1 mới | Tổng: 2350/2400 (HCM:1184, HN:1166)
+[22:04:04] [Step 15 | W1] 'quán chay Thanh Trì Hà Nội' (HCM:1184 | HN:1166) | Còn thiếu: 50
+[22:04:12]   ✅ [Step 12] +4 mới | Tổng: 2354/2400 (HCM:1184, HN:1170)
+[22:04:13] [Step 16 | W3] 'cơm văn phòng Hà Đông Hà Nội' (HCM:1184 | HN:1170) | Còn thiếu: 46
+[22:04:17]   ➖ [Step 15] 0 quán mới thỏa điều kiện
+[22:04:18]   ➖ [Step 16] 0 quán mới thỏa điều kiện
+[22:04:19] [Step 17 | W1] 'nem nướng Ba Đình Hà Nội' (HCM:1184 | HN:1170) | Còn thiếu: 46
+[22:04:20] [Step 18 | W3] 'lẩu thái Hoài Đức Hà Nội' (HCM:1184 | HN:1170) | Còn thiếu: 46
+[22:04:27]   ➖ [Step 18] 0 quán mới thỏa điều kiện
+[22:04:30] [Step 19 | W3] 'cơm văn phòng Hai Bà Trưng Hà Nội' (HCM:1184 | HN:1170) | Còn thiếu: 46
+[22:04:30]   ✅ [Step 14] +3 mới | Tổng: 2357/2400 (HCM:1184, HN:1173)
+[22:04:32] [Step 20 | W2] 'bún chả Đống Đa Hà Nội' (HCM:1184 | HN:1173) | Còn thiếu: 43
+[22:04:34]   ➖ [Step 19] 0 quán mới thỏa điều kiện
+[22:04:37] [Step 21 | W3] 'mì quảng Ba Đình Hà Nội' (HCM:1184 | HN:1173) | Còn thiếu: 43
+[22:04:41]   ✅ [Step 21] +1 mới | Tổng: 2358/2400 (HCM:1184, HN:1174)
+[22:04:43] [Step 22 | W3] 'phở cuốn Cầu Giấy Hà Nội' (HCM:1184 | HN:1174) | Còn thiếu: 42
+[22:04:55]   ➖ [Step 22] 0 quán mới thỏa điều kiện
+[22:04:57] [Step 23 | W3] 'bún cá Hai Bà Trưng Hà Nội' (HCM:1184 | HN:1174) | Còn thiếu: 42
+[22:04:57]   ✅ [Step 17] +5 mới | Tổng: 2363/2400 (HCM:1184, HN:1179)
+[22:04:59] [Step 24 | W1] 'bánh xèo Bắc Từ Liêm Hà Nội' (HCM:1184 | HN:1179) | Còn thiếu: 37
+[22:05:04]   ➖ [Step 24] 0 quán mới thỏa điều kiện
+[22:05:05] [Step 25 | W1] 'quán ăn Long Biên Hà Nội' (HCM:1184 | HN:1179) | Còn thiếu: 37
+[22:05:18]   ✅ [Step 23] +1 mới | Tổng: 2364/2400 (HCM:1184, HN:1180)
+[22:05:18]   ✅ [Step 20] +2 mới | Tổng: 2366/2400 (HCM:1184, HN:1182)
+[22:05:19] [Step 26 | W3] 'nem nướng Hà Đông Hà Nội' (HCM:1184 | HN:1182) | Còn thiếu: 34
+[22:05:20] [Step 27 | W2] 'lẩu thái Thanh Trì Hà Nội' (HCM:1184 | HN:1182) | Còn thiếu: 34
+[22:05:26]   ➖ [Step 27] 0 quán mới thỏa điều kiện
+[22:05:28] [Step 28 | W2] 'bún cá Ba Đình Hà Nội' (HCM:1184 | HN:1182) | Còn thiếu: 34
+[22:05:35]   ✅ [Step 28] +1 mới | Tổng: 2367/2400 (HCM:1184, HN:1183)
+[22:05:37] [Step 29 | W2] 'nem nướng Hoàng Mai Hà Nội' (HCM:1184 | HN:1183) | Còn thiếu: 33
+[22:05:49]   ✅ [Step 25] +1 mới | Tổng: 2368/2400 (HCM:1184, HN:1184)
+[22:05:51] [Step 30 | W1] 'bún chả Quận 12 TP.HCM' (HCM:1184 | HN:1184) | Còn thiếu: 32
+[22:05:53]   ➖ [Step 26] 0 quán mới thỏa điều kiện
+[22:05:55] [Step 31 | W3] 'lẩu thái Bình Tân TP.HCM' (HCM:1184 | HN:1184) | Còn thiếu: 32
+[22:05:56]   ✅ [Step 30] +5 mới | Tổng: 2373/2400 (HCM:1189, HN:1184)
+[22:05:58] [Step 32 | W1] 'bún chả Hà Đông Hà Nội' (HCM:1189 | HN:1184) | Còn thiếu: 27
+[22:06:02]   ➖ [Step 32] 0 quán mới thỏa điều kiện
+[22:06:05] [Step 33 | W1] 'bún riêu Đông Anh Hà Nội' (HCM:1189 | HN:1184) | Còn thiếu: 27
+[22:06:08]   ✅ [Step 29] +2 mới | Tổng: 2375/2400 (HCM:1189, HN:1186)
+[22:06:10] [Step 34 | W2] 'bún cá Đống Đa Hà Nội' (HCM:1189 | HN:1186) | Còn thiếu: 25
+[22:06:21]   ✅ [Step 31] +3 mới | Tổng: 2378/2400 (HCM:1192, HN:1186)
+[22:06:23] [Step 35 | W3] 'bò né Thanh Trì Hà Nội' (HCM:1192 | HN:1186) | Còn thiếu: 22
+[22:06:36]   ➖ [Step 35] 0 quán mới thỏa điều kiện
+[22:06:38] [Step 36 | W3] 'hải sản Hoàn Kiếm Hà Nội' (HCM:1192 | HN:1186) | Còn thiếu: 22
+[22:06:38]   ➖ [Step 33] 0 quán mới thỏa điều kiện
+[22:06:40] [Step 37 | W1] 'bún riêu Hai Bà Trưng Hà Nội' (HCM:1192 | HN:1186) | Còn thiếu: 22
+[22:06:47]   ➖ [Step 37] 0 quán mới thỏa điều kiện
+[22:06:49] [Step 38 | W1] 'bún chả Long Biên Hà Nội' (HCM:1192 | HN:1186) | Còn thiếu: 22
+[22:06:50]   ➖ [Step 34] 0 quán mới thỏa điều kiện
+[22:06:53] [Step 39 | W2] 'quán cafe Hai Bà Trưng Hà Nội' (HCM:1192 | HN:1186) | Còn thiếu: 22
+[22:07:19]   ✅ [Step 36] +3 mới | Tổng: 2381/2400 (HCM:1192, HN:1189)
+[22:07:21] [Step 40 | W3] 'bánh xèo Long Biên Hà Nội' (HCM:1192 | HN:1189) | Còn thiếu: 19
+[22:07:26]   ➖ [Step 40] 0 quán mới thỏa điều kiện
+[22:07:28] [Step 41 | W3] 'quán chay Long Biên Hà Nội' (HCM:1192 | HN:1189) | Còn thiếu: 19
+[22:07:32]   ➖ [Step 38] 0 quán mới thỏa điều kiện
+[22:07:34] [Step 42 | W1] 'bún cá Hà Đông Hà Nội' (HCM:1192 | HN:1189) | Còn thiếu: 19
+[22:07:38]   ✅ [Step 39] +10 mới | Tổng: 2391/2400 (HCM:1192, HN:1199)
+[22:07:40] [Step 43 | W2] 'trà sữa Quận 4 TP.HCM' (HCM:1192 | HN:1199) | Còn thiếu: 9
+[22:07:43]   ➖ [Step 42] 0 quán mới thỏa điều kiện
+[22:07:45] [Step 44 | W1] 'nem nướng Phú Nhuận TP.HCM' (HCM:1192 | HN:1199) | Còn thiếu: 9
+[22:07:45]   ➖ [Step 41] 0 quán mới thỏa điều kiện
+[22:07:46] [Step 45 | W3] 'phở cuốn TP Thủ Đức TP.HCM' (HCM:1192 | HN:1199) | Còn thiếu: 9
+[22:07:57]   ✅ [Step 45] +2 mới | Tổng: 2393/2400 (HCM:1194, HN:1199)
+[22:07:58]   ✅ [Step 43] +9 mới | Tổng: 2402/2400 (HCM:1203, HN:1199)
+[22:07:58]   ➖ [Step 44] 0 quán mới thỏa điều kiện
+[22:08:02] 
+============================================================
+[22:08:02] 📊 KIỂM TRA CHẤT LƯỢNG DỮ LIỆU & XUẤT BẢN FILE CHÍNH THỨC
+[22:08:02] ============================================================
+[22:08:02] ✅ Đã ghi thành công 2400 hàng vào fnb_hcm_hn_leads.csv
+[22:08:03] ✅ Đã lưu 2400 dòng vào fnb_hcm_hn_leads.xlsx
+[22:08:03]   📌 Tổng số dòng duy nhất         : 2400
+[22:08:03]   ⭐ Đạt rating 3.0 đến 4.4        : 2400 / 2400 (100.0%)
+[22:08:03]   📝 Đạt reviews >= 300            : 2400 / 2400 (100.0%)
+[22:08:03]   🔁 Trùng lặp URL Google Maps     : 0
+[22:08:03]   🏙️ TP. Hồ Chí Minh               : 1201 quán
+[22:08:03]   🏛️ Hà Nội                        : 1199 quán
+[22:08:03] 
+🎉 HOÀN TẤT XUẤT SẮC! TOÀN BỘ 2,400 QUÁN ĐỀU ĐẠT CHUẨN.
+[22:08:03] 
+📁 File CSV : C:\Users\ZiLing05\Desktop\IE403.R11\1.Crawl_link\fnb_hcm_hn_leads.csv
+[22:08:03] 📁 File XLSX: C:\Users\ZiLing05\Desktop\IE403.R11\1.Crawl_link\fnb_hcm_hn_leads.xlsx
+[22:08:03] 🏁 CHƯƠNG TRÌNH KẾT THÚC THÀNH CÔNG.
