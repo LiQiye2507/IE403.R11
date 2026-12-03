@@ -96,3 +96,58 @@ Mỗi bản ghi đại diện cho một quán F&B bao gồm 10 trường thông 
    python -X utf8 fnb_scraper.py --target 2400 --concurrency 3
    ```
    *Lưu ý: Script hỗ trợ resume tự động thông qua `scraper_progress.json`, bảo toàn các dòng đã thu thập và chống khóa file an toàn.*
+
+---
+
+## 🔄 6. Sơ Đồ Luồng Xử Lý (`fnb_scraper.py`)
+
+### 6.1. Luồng tổng quát
+
+```mermaid
+flowchart TD
+    A(["Bắt đầu: --target, --concurrency"]) --> B["Nạp checkpoint<br/>scraper_progress.json"]
+    B --> C["Nạp CSV cũ<br/>tạo tập URL và (tên, địa chỉ) để khử trùng"]
+    C --> D{"Đã đủ target?"}
+    D -- Có --> Z([Kết thúc])
+    D -- Chưa --> E["Sinh truy vấn: Từ khóa × Quận/Huyện<br/>bỏ truy vấn đã chạy, xáo trộn (seed 42)<br/>tách 2 hàng đợi HN / HCM"]
+    E --> F["Mở Chromium headless"]
+    F --> G["Tạo browser context mới<br/>+ N tab (mặc định 3)"]
+    G --> H["Mỗi tab = 1 worker chạy song song"]
+    H --> I["Lấy truy vấn tiếp theo (có lock)<br/>ưu tiên thành phố đang ít quán hơn"]
+    I --> J["scrape_query()"]
+    J -- CAPTCHA --> X["Dừng mọi worker<br/>exit code 2"]
+    J -- Danh sách quán --> K["Khử trùng lần cuối (có lock)<br/>theo URL và (tên, địa chỉ)"]
+    K --> L["Đánh stt, ghi JSONL backup + CSV<br/>lưu checkpoint"]
+    L --> M{"Đủ target hoặc<br/>tab đã chạy 45 truy vấn?"}
+    M -- Chưa --> I
+    M -- Rồi --> N{"Còn thiếu quán<br/>và còn truy vấn?"}
+    N -- Có --> G
+    N -- Không --> O["Cắt đúng target, đánh lại stt<br/>ghi lại CSV + XLSX"]
+    O --> P["QC: kiểm tra rating, số review,<br/>trùng URL, tỷ lệ HN / HCM"]
+    P --> Z
+```
+
+### 6.2. Chi tiết một truy vấn (`scrape_query`)
+
+```mermaid
+flowchart TD
+    A(["Truy vấn: từ khóa + quận + thành phố"]) --> B["Mở google.com/maps/search/..."]
+    B --> C{"Bị CAPTCHA?"}
+    C -- Có --> X([Báo CaptchaBlockedError])
+    C -- Không --> D{"Có khung kết quả<br/>[role=feed]?"}
+    D -- Không --> R([Trả về rỗng])
+    D -- Có --> E["Cuộn danh sách<br/>tối đa 25 lần, nghỉ ngẫu nhiên"]
+    E --> F{"Hết kết quả hoặc<br/>3 lần cuộn không có quán mới?"}
+    F -- Chưa --> E
+    F -- Rồi --> G["Duyệt từng quán [role=article]"]
+    G --> H["Lấy tên + link /maps/place<br/>chuẩn hóa URL"]
+    H --> I["Bóc rating và số review<br/>từ aria-label, dự phòng từ text"]
+    I --> J{"3.0 ≤ rating ≤ 4.4<br/>và review ≥ 300?"}
+    J -- Không --> G
+    J -- Có --> K["Tách loại quán, địa chỉ, SĐT<br/>suy ra phân loại và quận/huyện"]
+    K --> L{"Trùng URL hoặc<br/>(tên, địa chỉ)?"}
+    L -- Có --> G
+    L -- Không --> M["Thêm vào kết quả"]
+    M --> G
+    G -- Hết quán --> N([Trả về danh sách quán])
+```
