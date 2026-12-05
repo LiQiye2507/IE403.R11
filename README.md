@@ -38,6 +38,13 @@ IE403.R11/
 │   ├── results/                        # Kappa, kết quả đánh giá LLM, nhãn dự đoán
 │   └── data/dataset_15000_labeled.csv  # Bộ dữ liệu cuối 15.000 review đã gán nhãn 5 khía cạnh
 │
+├── 5.Model_training/                   # Giai đoạn 5: Huấn luyện & so sánh 4 model ABSA
+│   ├── README.md                       # Cách chia dữ liệu và thiết lập huấn luyện chung
+│   ├── scripts/split_data.py           # Chia train/dev/test_llm (80/10/10) + test_gold (200 review người gán)
+│   ├── data/                           # train.csv, dev.csv, test_llm.csv, test_gold.csv
+│   ├── notebooks/                      # TF-IDF, BiLSTM, PhoBERT, ViSoBERT (Colab/Kaggle)
+│   └── docs/                           # Hướng dẫn chạy & chỉnh tham số cho từng model
+│
 └── README.md                           # Tài liệu tổng quan dự án (file này)
 ```
 
