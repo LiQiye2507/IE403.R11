@@ -14,7 +14,7 @@ Giai đoạn này thực hiện quy trình tiền xử lý và khám phá dữ l
    - Giữ nguyên tuyệt đối **10.000 mẫu ban đầu** (`REV_00001`–`REV_10000`).
    - Lọc và lấy mẫu cân bằng đúng **5.000 mẫu mới** từ đợt 2 (`REV_10001`–`REV_15000`: 1.667 Tiêu cực, 1.666 Trung tính, 1.667 Tích cực).
    - Hợp nhất liền mạch thành tập **15.000 mẫu** cân bằng hoàn hảo **5.000 : 5.000 : 5.000** (*33,33% mỗi cực*) phục vụ gán nhãn bằng LLM.
-5. **Bảo toàn tập đối chứng chuẩn ABSA (Gold Standard - 200 mẫu)**: Tập 200 mẫu ẩn số sao theo cấu trúc **5 khía cạnh (`FOOD`, `SERVICE`, `PRICE`, `AMBIENCE`, `GENERAL`) × 3 cực (`POSITIVE`, `NEUTRAL`, `NEGATIVE`) + `NONE`** cùng 3 file Excel trong `annotation_3_members/` giữ nguyên và khớp 100% với tập 15.000 mẫu.
+5. **Bảo toàn tập đối chứng chuẩn ABSA (Gold Standard - 200 mẫu)**: Tập 200 mẫu ẩn số sao theo cấu trúc **5 khía cạnh (`FOOD`, `SERVICE`, `PRICE`, `AMBIENCE`, `GENERAL`) × 3 cực (`POSITIVE`, `NEUTRAL`, `NEGATIVE`) + `NONE`** cùng 3 file Excel trong `data/annotation_3_members/` giữ nguyên và khớp 100% với tập 15.000 mẫu.
 6. **Khảo sát đặc trưng ngôn ngữ mạng (15.000 mẫu)**: Phân tích độ dài câu (kiểm chứng ngưỡng `max_length=128` cho PhoBERT / ViSoBERT / CafeBERT), thống kê tần suất *Teencode* và *Emoji*.
 
 ---
@@ -23,28 +23,28 @@ Giai đoạn này thực hiện quy trình tiền xử lý và khám phá dữ l
 
 ```text
 3.EDA/
-│
-├── filter_sample_15k.py            # Script tái lập 10k cũ, lọc sạch đợt 2 (+5k mới) và gộp liền mạch 15k
-├── export_excel_annotation.py      # Script xuất file Excel có Guideline, Dropdown & Conditional Formatting cho 3 người
-├── generate_figures.py             # Script vẽ và xuất 4 biểu đồ EDA độ phân giải cao (DPI=300) cho tập 15k
-├── execute_notebook_inprocess.py   # Script thực thi tự động các cell và xuất outputs cho Notebook
-├── eda_raw_and_sampled.ipynb       # Jupyter Notebook hoàn chỉnh có sẵn outputs và phân tích học thuật (15k)
-│
-├── dataset_15000_unlabeled.csv     # Bộ dữ liệu 15.000 đánh giá cân bằng 5.000:5.000:5.000 cho LLM gán nhãn
-├── gold_standard_200_template.csv  # Mẫu đối chứng 200 đánh giá (ẨN số sao) định dạng CSV
-├── gold_standard_200_template.xlsx # Mẫu đối chứng 200 đánh giá định dạng Excel (2 sheets: Hướng dẫn + Gán nhãn)
-├── annotation_3_members/           # Thư mục chứa 3 file Excel độc lập cho 3 thành viên gán nhãn
-│   ├── annotator_1.xlsx            # File gán nhãn của Thành viên 1
-│   ├── annotator_2.xlsx            # File gán nhãn của Thành viên 2
-│   └── annotator_3.xlsx            # File gán nhãn của Thành viên 3
-│
-├── figures/                        # Thư mục lưu trữ biểu đồ trực quan hóa độ phân giải cao (300 DPI)
-│   ├── star_distribution_comparison.png  # So sánh phân bố số sao trước (thô) và sau lấy mẫu (15k)
-│   ├── word_count_analysis.png           # Phân bố độ dài từ & Boxplot theo nhóm cảm xúc (15k)
-│   ├── teencode_and_emoji_stats.png      # Tỷ lệ sử dụng Emoji & Top 10 Teencode (15k)
-│   └── location_and_category_dist.png    # Phân bố địa lý và danh mục ngành hàng F&B (15k)
-│
-└── README.md                       # Tài liệu báo cáo chi tiết Giai đoạn 3 (file này)
+├── README.md                           # Tài liệu báo cáo chi tiết Giai đoạn 3 (file này)
+├── scripts/
+│   ├── filter_sample_15k.py            # Script tái lập 10k cũ, lọc sạch đợt 2 (+5k mới) và gộp liền mạch 15k
+│   ├── export_excel_annotation.py      # Script xuất file Excel có Guideline, Dropdown & Conditional Formatting cho 3 người
+│   ├── generate_figures.py             # Script vẽ và xuất 4 biểu đồ EDA độ phân giải cao (DPI=300) cho tập 15k
+│   ├── generate_and_execute_notebook.py # Script sinh lại và thực thi Notebook
+│   └── execute_notebook_inprocess.py   # Script thực thi tự động các cell và xuất outputs cho Notebook
+├── notebooks/
+│   └── eda_raw_and_sampled.ipynb       # Jupyter Notebook hoàn chỉnh có sẵn outputs và phân tích học thuật (15k)
+├── data/
+│   ├── dataset_15000_unlabeled.csv     # Bộ dữ liệu 15.000 đánh giá cân bằng 5.000:5.000:5.000 cho LLM gán nhãn
+│   ├── gold_standard_200_template.csv  # Mẫu đối chứng 200 đánh giá (ẨN số sao) định dạng CSV
+│   ├── gold_standard_200_template.xlsx # Mẫu đối chứng 200 đánh giá định dạng Excel (2 sheets: Hướng dẫn + Gán nhãn)
+│   └── annotation_3_members/           # Thư mục chứa 3 file Excel độc lập cho 3 thành viên gán nhãn
+│       ├── annotator_1.xlsx            # File gán nhãn của Thành viên 1
+│       ├── annotator_2.xlsx            # File gán nhãn của Thành viên 2
+│       └── annotator_3.xlsx            # File gán nhãn của Thành viên 3
+└── figures/                            # Thư mục lưu trữ biểu đồ trực quan hóa độ phân giải cao (300 DPI)
+    ├── star_distribution_comparison.png  # So sánh phân bố số sao trước (thô) và sau lấy mẫu (15k)
+    ├── word_count_analysis.png           # Phân bố độ dài từ & Boxplot theo nhóm cảm xúc (15k)
+    ├── teencode_and_emoji_stats.png      # Tỷ lệ sử dụng Emoji & Top 10 Teencode (15k)
+    └── location_and_category_dist.png    # Phân bố địa lý và danh mục ngành hàng F&B (15k)
 ```
 
 ---
@@ -55,7 +55,7 @@ Giai đoạn này thực hiện quy trình tiền xử lý và khám phá dữ l
 
 | Bước thực hiện | Đợt 1 (`stt_quan` ≤ 1500) | Đợt 2 (`stt_quan` > 1500) | Tổng hợp 2 đợt | Ghi chú |
 | :--- | :---: | :---: | :---: | :--- |
-| **0. Dữ liệu thô ban đầu** | **42.273** (1.414 quán) | **22.506** (832 quán) | **64.779** (2.246 quán) | Đọc từ `2.Crawl_data/fnb_reviews_30_per_place.csv` |
+| **0. Dữ liệu thô ban đầu** | **42.273** (1.414 quán) | **22.506** (832 quán) | **64.779** (2.246 quán) | Đọc từ `2.Crawl_data/data/fnb_reviews_30_per_place.csv` |
 | **1. Khử khuyết thiếu (NaN)** | 42.008 (-265) | 22.419 (-87) | **64.427** (-352) | Loại dòng thiếu `so_sao` hoặc `noi_dung_review` |
 | **2. Làm sạch & Lọc độ dài** | 41.930 (-78) | 22.383 (-36) | **64.313** (-114) | Xóa tag Google Translate, yêu cầu $\ge 4$ từ & chữ cái |
 | **3. Khử trùng lặp nội bộ** | 41.652 (-278) | 22.309 (-74) | **63.961** (-352) | `drop_duplicates(subset=['noi_dung_review'])` từng đợt |
@@ -165,7 +165,7 @@ Trong các mô hình Transformer tiếng Việt (PhoBERT `vinai/phobert-base-v2`
 
 ## 🎯 5. Tập Đối Chứng Chuẩn ABSA (Gold Standard - 200 Mẫu, 5 Khía Cạnh × 3 Cực Cảm Xúc)
 
-File `3.EDA/gold_standard_200_template.csv` và bộ 3 file Excel trong `3.EDA/annotation_3_members/` giữ nguyên 200 mẫu chuẩn phân tầng trích xuất từ `REV_00001`–`REV_10000` (66 Tiêu cực, 68 Trung tính, 66 Tích cực; ẩn cột `so_sao`) và **khớp 100%** với `dataset_15000_unlabeled.csv`:
+File `3.EDA/data/gold_standard_200_template.csv` và bộ 3 file Excel trong `3.EDA/data/annotation_3_members/` giữ nguyên 200 mẫu chuẩn phân tầng trích xuất từ `REV_00001`–`REV_10000` (66 Tiêu cực, 68 Trung tính, 66 Tích cực; ẩn cột `so_sao`) và **khớp 100%** với `dataset_15000_unlabeled.csv`:
 - **5 Khía cạnh**: `FOOD`, `SERVICE`, `PRICE`, `AMBIENCE`, `GENERAL`.
 - **4 Giá trị gán**: `POSITIVE`, `NEGATIVE`, `NEUTRAL`, `NONE`.
 - **Kiểm định đồng thuận**: Tính *Average Pairwise Cohen's Kappa* ($\kappa = \frac{\kappa_{12} + \kappa_{23} + \kappa_{13}}{3}$) và *Fleiss' Kappa* giữa 3 thành viên trước khi đối sánh với LLM trên tập 15.000 mẫu.
@@ -176,16 +176,16 @@ File `3.EDA/gold_standard_200_template.csv` và bộ 3 file Excel trong `3.EDA/a
 
 ```bash
 # 1. Lọc bổ sung 5.000 mẫu sạch, kiểm chứng 10k cũ và xuất dataset_15000_unlabeled.csv
-python -X utf8 3.EDA/filter_sample_15k.py
+python -X utf8 3.EDA/scripts/filter_sample_15k.py
 
 # 2. (Nếu cần xuất lại bộ Excel 200 mẫu cho 3 thành viên)
-python -X utf8 3.EDA/export_excel_annotation.py
+python -X utf8 3.EDA/scripts/export_excel_annotation.py
 
 # 3. Vẽ và xuất 4 biểu đồ độ phân giải cao (DPI=300) vào 3.EDA/figures/
-python -X utf8 3.EDA/generate_figures.py
+python -X utf8 3.EDA/scripts/generate_figures.py
 
 # 4. Tạo và thực thi toàn bộ cells vào Jupyter Notebook
-python -X utf8 3.EDA/generate_and_execute_notebook.py
+python -X utf8 3.EDA/scripts/generate_and_execute_notebook.py
 ```
 
-Sau khi chạy xong, mở trực tiếp `3.EDA/eda_raw_and_sampled.ipynb` để xem toàn bộ bảng thống kê và biểu đồ đã render sẵn.
+Sau khi chạy xong, mở trực tiếp `3.EDA/notebooks/eda_raw_and_sampled.ipynb` để xem toàn bộ bảng thống kê và biểu đồ đã render sẵn.

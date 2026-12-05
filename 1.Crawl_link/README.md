@@ -21,18 +21,22 @@ Thư mục này chứa toàn bộ mã nguồn, cấu hình, dữ liệu kiểm t
 
 ```text
 1.Crawl_link/
-├── README.md                   # Tài liệu mô tả chi tiết thư mục
-├── fnb_scraper.py              # Script cào dữ liệu chính (Playwright đa tab, resume liền mạch)
-├── pilot_test.py               # Script chạy thử nghiệm 5 truy vấn kiểm định logic
-├── test_scraper.py             # Script kiểm tra feed, scroll & selector Google Maps
-├── test_scraper2.py            # Script phân tích cấu trúc article, rating, reviews
-├── article_sample.html         # File HTML mẫu của 1 article quán ăn (phục vụ debug)
-├── test_page.html              # File HTML mẫu toàn trang kết quả tìm kiếm (phục vụ debug)
-├── scraper_progress.json       # Checkpoint lưu 643 query đã hoàn thành & trạng thái cào
-├── scraper_log.txt             # Nhật ký ghi log chi tiết của quá trình cào
-├── fnb_hcm_hn_leads.csv        # Dữ liệu 2.400 quán đã cào (Định dạng CSV UTF-8-SIG, stt 1..2400)
-├── fnb_hcm_hn_leads.xlsx       # Dữ liệu 2.400 quán đã cào (Định dạng Excel)
-└── fnb_leads_backup.jsonl      # Bản sao lưu thời gian thực từng dòng dữ liệu (JSON Lines)
+├── README.md                       # Tài liệu mô tả chi tiết thư mục
+├── scripts/
+│   └── fnb_scraper.py              # Script cào dữ liệu chính (Playwright đa tab, resume liền mạch)
+├── tests/
+│   ├── pilot_test.py               # Script chạy thử nghiệm 5 truy vấn kiểm định logic
+│   ├── test_scraper.py             # Script kiểm tra feed, scroll & selector Google Maps
+│   ├── test_scraper2.py            # Script phân tích cấu trúc article, rating, reviews
+│   ├── article_sample.html         # File HTML mẫu của 1 article quán ăn (phục vụ debug)
+│   └── test_page.html              # File HTML mẫu toàn trang kết quả tìm kiếm (phục vụ debug)
+├── data/
+│   ├── fnb_hcm_hn_leads.csv        # Dữ liệu 2.400 quán đã cào (Định dạng CSV UTF-8-SIG, stt 1..2400)
+│   ├── fnb_hcm_hn_leads.xlsx       # Dữ liệu 2.400 quán đã cào (Định dạng Excel)
+│   └── fnb_leads_backup.jsonl      # Bản sao lưu thời gian thực từng dòng dữ liệu (JSON Lines)
+└── logs/
+    ├── scraper_progress.json       # Checkpoint lưu 643 query đã hoàn thành & trạng thái cào
+    └── scraper_log.txt             # Nhật ký ghi log chi tiết của quá trình cào
 ```
 
 ---
@@ -87,15 +91,15 @@ Mỗi bản ghi đại diện cho một quán F&B bao gồm 10 trường thông 
 ### Các Lệnh Thực Thi
 1. **Kiểm tra DOM / Selector & Pilot**:
    ```bash
-   python test_scraper.py
-   python test_scraper2.py
-   python pilot_test.py
+   python tests/test_scraper.py
+   python tests/test_scraper2.py
+   python tests/pilot_test.py
    ```
 2. **Chạy Production Scraper (hỗ trợ resume và đặt mục tiêu)**:
    ```bash
-   python -X utf8 fnb_scraper.py --target 2400 --concurrency 3
+   python -X utf8 scripts/fnb_scraper.py --target 2400 --concurrency 3
    ```
-   *Lưu ý: Script hỗ trợ resume tự động thông qua `scraper_progress.json`, bảo toàn các dòng đã thu thập và chống khóa file an toàn.*
+   *Lưu ý: Script hỗ trợ resume tự động thông qua `logs/scraper_progress.json`, bảo toàn các dòng đã thu thập và chống khóa file an toàn.*
 
 ---
 

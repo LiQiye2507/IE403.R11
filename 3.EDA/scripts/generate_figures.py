@@ -29,13 +29,13 @@ plt.rcParams['axes.unicode_minus'] = False
 plt.rcParams['figure.autolayout'] = True
 plt.style.use('seaborn-v0_8-whitegrid' if 'seaborn-v0_8-whitegrid' in plt.style.available else 'default')
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục 3.EDA
 PROJECT_ROOT = os.path.abspath(os.path.join(BASE_DIR, ".."))
 FIG_DIR = os.path.join(BASE_DIR, "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
-RAW_PATH = os.path.join(PROJECT_ROOT, "2.Crawl_data", "fnb_reviews_30_per_place.csv")
-SAMPLED_PATH = os.path.join(BASE_DIR, "dataset_15000_unlabeled.csv")
+RAW_PATH = os.path.join(PROJECT_ROOT, "2.Crawl_data", "data", "fnb_reviews_30_per_place.csv")
+SAMPLED_PATH = os.path.join(BASE_DIR, "data", "dataset_15000_unlabeled.csv")
 
 
 def load_data():

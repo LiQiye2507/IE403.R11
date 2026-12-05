@@ -1,5 +1,6 @@
 """Test chi tiết cấu trúc article để lấy rating, reviews, address"""
 import asyncio
+import os
 import re
 import sys
 
@@ -48,7 +49,7 @@ async def test_article_structure():
             art = articles[0]
             html = await art.inner_html()
             # Lưu để xem
-            with open("article_sample.html", "w", encoding="utf-8") as f:
+            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "article_sample.html"), "w", encoding="utf-8") as f:
                 f.write(html)
             print(f"Inner HTML saved ({len(html)} bytes)", flush=True)
 

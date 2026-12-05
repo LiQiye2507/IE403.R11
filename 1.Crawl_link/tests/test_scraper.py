@@ -1,5 +1,6 @@
 """Test scraper với 1 truy vấn để kiểm tra selectors"""
 import asyncio
+import os
 import re
 import random
 from playwright.async_api import async_playwright, TimeoutError as PlaywrightTimeoutError
@@ -27,7 +28,7 @@ async def test_one_query():
         
         # Lưu HTML để phân tích
         content = await page.content()
-        with open("test_page.html", "w", encoding="utf-8") as f:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "test_page.html"), "w", encoding="utf-8") as f:
             f.write(content)
         print(f"Saved HTML: {len(content)} bytes")
         

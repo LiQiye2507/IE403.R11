@@ -3,7 +3,7 @@
 """
 generate_and_execute_notebook.py
 --------------------------------
-Script tự động sinh Jupyter Notebook `3.EDA/eda_raw_and_sampled.ipynb`
+Script tự động sinh Jupyter Notebook `3.EDA/notebooks/eda_raw_and_sampled.ipynb`
 cho tập dữ liệu mở rộng 15.000 mẫu (10.000 mẫu ban đầu + 5.000 mẫu bổ sung liền mạch),
 với đầy đủ markdown học thuật, code trực quan hóa và thực thi để lưu outputs.
 """
@@ -16,7 +16,7 @@ from nbclient import NotebookClient
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "notebooks")
 NOTEBOOK_PATH = os.path.join(BASE_DIR, "eda_raw_and_sampled.ipynb")
 
 
@@ -73,14 +73,14 @@ print("✅ Đã nạp thành công các thư viện phân tích dữ liệu và 
     cells.append(nbf.v4.new_markdown_cell("""---
 ## PHẦN 1: KHÁM PHÁ TẬP DỮ LIỆU THÔ (RAW DATASET PROFILING)
 
-Tập dữ liệu thô trong `2.Crawl_data/fnb_reviews_30_per_place.csv` bao gồm **64.779** đánh giá thu thập nối tiếp từ **2.246** cơ sở F&B (trong tổng số 2.400 quán tại TP.HCM và Hà Nội):
+Tập dữ liệu thô trong `2.Crawl_data/data/fnb_reviews_30_per_place.csv` bao gồm **64.779** đánh giá thu thập nối tiếp từ **2.246** cơ sở F&B (trong tổng số 2.400 quán tại TP.HCM và Hà Nội):
 - **Đợt 1 (`stt_quan` 1–1.500)**: 42.273 đánh giá từ 1.414 quán.
 - **Đợt 2 bổ sung (`stt_quan` 1.501–2.400)**: 22.506 đánh giá từ 832 quán."""))
 
     # =========================================================================
     # CELL 4: Code đọc dữ liệu thô
     # =========================================================================
-    cells.append(nbf.v4.new_code_cell("""raw_csv_path = "../2.Crawl_data/fnb_reviews_30_per_place.csv"
+    cells.append(nbf.v4.new_code_cell("""raw_csv_path = "../../2.Crawl_data/data/fnb_reviews_30_per_place.csv"
 df_raw = pd.read_csv(raw_csv_path)
 
 print(f"Tổng số dòng dữ liệu thô: {len(df_raw):,} dòng")
@@ -153,7 +153,7 @@ Nhằm mở rộng quy mô dữ liệu nhưng vẫn bảo toàn hoàn toàn 10.0
     # =========================================================================
     # CELL 9: Code nạp tập 15k
     # =========================================================================
-    cells.append(nbf.v4.new_code_cell("""dataset_15k_path = "dataset_15000_unlabeled.csv"
+    cells.append(nbf.v4.new_code_cell("""dataset_15k_path = "../data/dataset_15000_unlabeled.csv"
 df_15k = pd.read_csv(dataset_15k_path)
 
 print(f"Kích thước tập dữ liệu chuẩn mở rộng: {df_15k.shape}")
@@ -467,7 +467,7 @@ File `gold_standard_200_template.csv` và bộ 3 file Excel trong `annotation_3_
     # =========================================================================
     # CELL 21: Code kiểm tra file 200 mẫu
     # =========================================================================
-    cells.append(nbf.v4.new_code_cell("""gold_path = "gold_standard_200_template.csv"
+    cells.append(nbf.v4.new_code_cell("""gold_path = "../data/gold_standard_200_template.csv"
 df_gold = pd.read_csv(gold_path)
 
 matched = df_gold[['id', 'noi_dung_review']].merge(

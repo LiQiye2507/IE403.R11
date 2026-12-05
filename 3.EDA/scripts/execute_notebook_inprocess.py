@@ -17,7 +17,7 @@ import nbformat as nbf
 import matplotlib.pyplot as plt
 from IPython.display import display
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "notebooks")
 NOTEBOOK_PATH = os.path.join(BASE_DIR, "eda_raw_and_sampled.ipynb")
 
 

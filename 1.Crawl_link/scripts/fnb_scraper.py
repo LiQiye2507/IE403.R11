@@ -24,12 +24,13 @@ sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
 # ─── CẤU HÌNH ───────────────────────────────────────────────────────────────
-OUTPUT_DIR    = Path(__file__).resolve().parent
+OUTPUT_DIR    = Path(__file__).resolve().parent.parent / "data"
+LOG_DIR       = OUTPUT_DIR.parent / "logs"
 CSV_FILE      = OUTPUT_DIR / "fnb_hcm_hn_leads.csv"
 XLSX_FILE     = OUTPUT_DIR / "fnb_hcm_hn_leads.xlsx"
-PROGRESS_FILE = OUTPUT_DIR / "scraper_progress.json"
+PROGRESS_FILE = LOG_DIR / "scraper_progress.json"
 BACKUP_JSONL  = OUTPUT_DIR / "fnb_leads_backup.jsonl"
-LOG_FILE      = OUTPUT_DIR / "scraper_log.txt"
+LOG_FILE      = LOG_DIR / "scraper_log.txt"
 
 DEFAULT_TARGET_TOTAL = 2300
 DEFAULT_CONCURRENCY  = 3

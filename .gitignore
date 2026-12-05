@@ -1,7 +1,7 @@
 # Chrome user data and crawler cache
 2.Crawl_data/chrome_user_data/
 chrome_user_data/
-2.Crawl_data/crawl_log.txt
+2.Crawl_data/logs/crawl_log.txt
 
 # Python cache
 __pycache__/

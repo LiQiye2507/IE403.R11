@@ -3,9 +3,9 @@
 """
 export_excel_annotation.py
 --------------------------
-Xuất file `3.EDA/gold_standard_200_template.csv` thành:
-  1. `3.EDA/gold_standard_200_template.xlsx` (File Excel mẫu chuẩn)
-  2. 3 bản sao độc lập cho 3 thành viên gán nhãn trong `3.EDA/annotation_3_members/`:
+Xuất file `3.EDA/data/gold_standard_200_template.csv` thành:
+  1. `3.EDA/data/gold_standard_200_template.xlsx` (File Excel mẫu chuẩn)
+  2. 3 bản sao độc lập cho 3 thành viên gán nhãn trong `3.EDA/data/annotation_3_members/`:
      - `annotator_1.xlsx`
      - `annotator_2.xlsx`
      - `annotator_3.xlsx`
@@ -35,7 +35,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.formatting.rule import CellIsRule
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 CSV_PATH = os.path.join(BASE_DIR, "gold_standard_200_template.csv")
 MASTER_XLSX_PATH = os.path.join(BASE_DIR, "gold_standard_200_template.xlsx")
 ANNOTATOR_DIR = os.path.join(BASE_DIR, "annotation_3_members")

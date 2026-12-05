@@ -6,7 +6,7 @@ Thư mục này chứa mã nguồn và dữ liệu thu thập **đánh giá (rev
 
 ## 📌 1. Mục Tiêu & Kết Quả
 
-- **Mục tiêu**: Lấy tối đa **30 đánh giá mới nhất** cho mỗi quán trong `1.Crawl_link/fnb_hcm_hn_leads.csv`, làm dữ liệu thô cho bài toán phân tích cảm xúc đa khía cạnh (ABSA).
+- **Mục tiêu**: Lấy tối đa **30 đánh giá mới nhất** cho mỗi quán trong `1.Crawl_link/data/fnb_hcm_hn_leads.csv`, làm dữ liệu thô cho bài toán phân tích cảm xúc đa khía cạnh (ABSA).
 - **Kết quả**: **64.779 đánh giá** từ **2.246 quán** (trung bình 28,8 đánh giá/quán, trung vị 30). 154 quán còn lại không lấy được đủ đánh giá hợp lệ nên không có trong file.
 
 | Đợt thu thập | Phạm vi `stt_quan` | Số quán | Số đánh giá |
@@ -30,19 +30,22 @@ Thư mục này chứa mã nguồn và dữ liệu thu thập **đánh giá (rev
 
 ```text
 2.Crawl_data/
-├── README.md                     # Tài liệu mô tả thư mục (file này)
-├── crawl_data.py                 # Script cào đánh giá (Playwright, đa tab, lưu phiên đăng nhập)
-├── fnb_reviews_30_per_place.csv  # Dữ liệu 64.779 đánh giá thô (CSV UTF-8 with BOM)
-├── review_checkpoint.json        # Checkpoint: danh sách URL 2.246 quán đã cào xong
-├── crawl_log.txt                 # Nhật ký chạy (không đưa lên Git)
-└── chrome_user_data/             # Hồ sơ Chrome lưu phiên đăng nhập Google (không đưa lên Git)
+├── README.md                       # Tài liệu mô tả thư mục (file này)
+├── scripts/
+│   └── crawl_data.py               # Script cào đánh giá (Playwright, đa tab, lưu phiên đăng nhập)
+├── data/
+│   └── fnb_reviews_30_per_place.csv # Dữ liệu 64.779 đánh giá thô (CSV UTF-8 with BOM)
+├── logs/
+│   ├── review_checkpoint.json      # Checkpoint: danh sách URL 2.246 quán đã cào xong
+│   └── crawl_log.txt               # Nhật ký chạy (không đưa lên Git)
+└── chrome_user_data/               # Hồ sơ Chrome lưu phiên đăng nhập Google (không đưa lên Git)
 ```
 
 ---
 
 ## ⚙️ 3. Cách Hoạt Động Của `crawl_data.py`
 
-1. **Đọc danh sách quán** từ `../1.Crawl_link/fnb_hcm_hn_leads.csv`, bỏ qua các quán đã có trong checkpoint.
+1. **Đọc danh sách quán** từ `../1.Crawl_link/data/fnb_hcm_hn_leads.csv`, bỏ qua các quán đã có trong checkpoint.
 2. **Mở Chrome với hồ sơ cố định** (`chrome_user_data/`) để giữ phiên đăng nhập Google – khi đã đăng nhập, Google Maps hiển thị đầy đủ danh sách đánh giá.
 3. **Với mỗi quán** (chạy song song nhiều tab):
    - Tìm quán theo `tên + địa chỉ + quận + thành phố`, mở trang chi tiết và chuyển sang tab **"Bài đánh giá"**.
@@ -77,7 +80,7 @@ Mỗi dòng là một đánh giá, gồm 12 cột:
 | `noi_dung_review` | Chuỗi | `Quán nhỏ nhỏ ngay đường...` | Nội dung bình luận (32 dòng trống) |
 | `so_luot_thich` | Số nguyên | `1` | Số lượt thích đánh giá |
 
-> ⚠️ File thô chứa tên người đánh giá. Chỉ dùng `3.EDA/dataset_15000_unlabeled.csv` (đã ẩn danh) cho các bước gán nhãn và huấn luyện.
+> ⚠️ File thô chứa tên người đánh giá. Chỉ dùng `3.EDA/data/dataset_15000_unlabeled.csv` (đã ẩn danh) cho các bước gán nhãn và huấn luyện.
 
 ---
 
@@ -92,7 +95,7 @@ Nên cài sẵn Google Chrome; script ưu tiên dùng Chrome thật và tự chu
 
 ### Lần chạy đầu – đăng nhập Google
 ```bash
-python -X utf8 crawl_data.py --interactive --min-stt 1
+python -X utf8 scripts/crawl_data.py --interactive --min-stt 1
 ```
 Trình duyệt mở ra, đăng nhập tài khoản Google rồi nhấn **Enter** trong terminal. Phiên đăng nhập được lưu trong `chrome_user_data/` cho các lần sau.
 
@@ -107,7 +110,7 @@ Trình duyệt mở ra, đăng nhập tài khoản Google rồi nhấn **Enter**
 
 Ví dụ cào lại toàn bộ danh sách từ đầu:
 ```bash
-python -X utf8 crawl_data.py --min-stt 1 --concurrency 3
+python -X utf8 scripts/crawl_data.py --min-stt 1 --concurrency 3
 ```
 
 ### Mã thoát

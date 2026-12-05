@@ -23,12 +23,12 @@ sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
 # ==================== CẤU HÌNH ĐƯỜNG DẪN ====================
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục 2.Crawl_data
 
 CANDIDATE_INPUT_PATHS = [
-    os.path.join(BASE_DIR, "..", "1.Crawl_link", "fnb_hcm_hn_leads.csv"),
-    os.path.join(BASE_DIR, "..", "1.Crawl_link", "fnb_hcm_hn_1500_leads.csv"),
-    os.path.join(BASE_DIR, "1.Crawl_link", "fnb_hcm_hn_leads.csv"),
+    os.path.join(BASE_DIR, "..", "1.Crawl_link", "data", "fnb_hcm_hn_leads.csv"),
+    os.path.join(BASE_DIR, "..", "1.Crawl_link", "data", "fnb_hcm_hn_1500_leads.csv"),
+    os.path.join(BASE_DIR, "1.Crawl_link", "data", "fnb_hcm_hn_leads.csv"),
     os.path.join(BASE_DIR, "fnb_hcm_hn_leads.csv"),
 ]
 
@@ -41,10 +41,10 @@ for path in CANDIDATE_INPUT_PATHS:
 if not INPUT_CSV:
     INPUT_CSV = os.path.abspath(CANDIDATE_INPUT_PATHS[0])
 
-OUTPUT_CSV = os.path.join(BASE_DIR, "fnb_reviews_30_per_place.csv")
-PROGRESS_JSON = os.path.join(BASE_DIR, "review_checkpoint.json")
+OUTPUT_CSV = os.path.join(BASE_DIR, "data", "fnb_reviews_30_per_place.csv")
+PROGRESS_JSON = os.path.join(BASE_DIR, "logs", "review_checkpoint.json")
 USER_DATA_DIR = os.path.join(BASE_DIR, "chrome_user_data")
-LOG_FILE = os.path.join(BASE_DIR, "crawl_log.txt")
+LOG_FILE = os.path.join(BASE_DIR, "logs", "crawl_log.txt")
 
 TARGET_REVIEWS_PER_PLACE = 30
 MIN_VALID_REVIEWS = 6

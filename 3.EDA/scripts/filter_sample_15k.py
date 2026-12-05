@@ -5,7 +5,7 @@ filter_sample_15k.py
 --------------------
 Đồ án môn học: Khai thác Dữ liệu Truyền thông Xã hội (IE403)
 Nhiệm vụ:
-  1. Đọc toàn bộ dữ liệu đánh giá F&B thô từ `2.Crawl_data/fnb_reviews_30_per_place.csv`.
+  1. Đọc toàn bộ dữ liệu đánh giá F&B thô từ `2.Crawl_data/data/fnb_reviews_30_per_place.csv`.
   2. Áp dụng cùng quy trình làm sạch & ẩn danh hóa (Data Cleaning & Anonymization):
      - Loại bỏ NaN ở `so_sao`, `noi_dung_review`.
      - Xóa tag dịch tự động của Google: (Dịch bởi Google), (Translated by Google), (Bản gốc), (Original).
@@ -20,7 +20,7 @@ Nhiệm vụ:
      - Trung tính (3.0 sao)     : 1.666 mẫu
      - Tích cực (4.0 & 5.0 sao) : 1.667 mẫu
      Gán id nối tiếp REV_10001..REV_15000.
-  5. Gộp liền mạch thành `3.EDA/dataset_15000_unlabeled.csv` (15.000 mẫu: 5.000 : 5.000 : 5.000),
+  5. Gộp liền mạch thành `3.EDA/data/dataset_15000_unlabeled.csv` (15.000 mẫu: 5.000 : 5.000 : 5.000),
      đối chiếu khớp 100% với `gold_standard_200_template.csv` và in đầy đủ thống kê EDA.
 """
 
@@ -74,10 +74,10 @@ TEENCODE_DICT = {
 
 
 def get_file_paths():
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    project_root = os.path.abspath(os.path.join(base_dir, ".."))
+    base_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+    project_root = os.path.abspath(os.path.join(base_dir, "..", ".."))
     return {
-        "raw": os.path.join(project_root, "2.Crawl_data", "fnb_reviews_30_per_place.csv"),
+        "raw": os.path.join(project_root, "2.Crawl_data", "data", "fnb_reviews_30_per_place.csv"),
         "old_10k": os.path.join(base_dir, "dataset_10000_unlabeled.csv"),
         "out_15k": os.path.join(base_dir, "dataset_15000_unlabeled.csv"),
         "gold_200": os.path.join(base_dir, "gold_standard_200_template.csv"),
