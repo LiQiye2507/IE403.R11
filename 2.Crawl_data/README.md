@@ -6,7 +6,7 @@ Thư mục này chứa mã nguồn và dữ liệu thu thập **đánh giá (rev
 
 ## 📌 1. Mục Tiêu & Kết Quả
 
-- **Mục tiêu**: Lấy tối đa **30 đánh giá mới nhất** cho mỗi quán trong `1.Crawl_link/data/fnb_hcm_hn_leads.csv`, làm dữ liệu thô cho bài toán phân tích cảm xúc đa khía cạnh (ABSA).
+- **Mục tiêu**: Lấy tối đa **30 đánh giá đầu tiên theo thứ tự mặc định của Google Maps ("Phù hợp nhất")** cho mỗi quán trong `1.Crawl_link/data/fnb_hcm_hn_leads.csv`, làm dữ liệu thô cho bài toán phân tích cảm xúc đa khía cạnh (ABSA).
 - **Kết quả**: **64.779 đánh giá** từ **2.246 quán** (trung bình 28,8 đánh giá/quán, trung vị 30). 154 quán còn lại không lấy được đủ đánh giá hợp lệ nên không có trong file.
 
 | Đợt thu thập | Phạm vi `stt_quan` | Số quán | Số đánh giá |
