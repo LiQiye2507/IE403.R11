@@ -23,3 +23,6 @@ ENV/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Model weights (too large for GitHub)
+*.pt
