@@ -43,6 +43,7 @@ IE403.R11/
 │   ├── scripts/split_data.py           # Chia train/dev/test_llm (80/10/10) + test_gold (200 review người gán)
 │   ├── data/                           # train.csv, dev.csv, test_llm.csv, test_gold.csv
 │   ├── notebooks/                      # TF-IDF, BiLSTM, PhoBERT, ViSoBERT (Colab/Kaggle)
+│   ├── results/                        # Nhật ký chỉnh tham số, kết quả cuối, nhãn dự đoán của từng model
 │   └── docs/                           # Hướng dẫn chạy & chỉnh tham số cho từng model
 │
 └── README.md                           # Tài liệu tổng quan dự án (file này)
@@ -75,3 +76,8 @@ IE403.R11/
    - **Gold set 200 review** (bỏ phiếu đa số, nhóm chốt 11 ô bất đồng hoàn toàn), chia **dev 50 / test 150** giữ phân bố nhãn.
    - **Đánh giá 4 LLM mã nguồn mở** (qwen3.5:9b, qwen3.5:4b, llama3.1:8b, gemma4:e4b) qua Ollama trên Kaggle: **gemma4:e4b** tốt nhất với Kappa **0,804** / Macro-F1 **0,812** trên tập test.
    - **Gán nhãn 15.000 review** bằng gemma4:e4b (200 review gold giữ nhãn người gán) → `4.LLM_labeling/data/dataset_15000_labeled.csv`.
+
+5. **[5.Model_training](5.Model_training/README.md)**:
+   - **Chia dữ liệu**: 14.800 review nhãn LLM → train 11.840 / dev 1.480 / test_llm 1.480 (stratify, seed 42); 200 review gold → test_gold.
+   - **Huấn luyện 4 model** (chọn tham số trên dev, kết quả trung bình 3 seed): TF-IDF + Logistic Regression, BiLSTM + fastText, PhoBERT, ViSoBERT.
+   - **Kết quả (Macro-F1 test_llm / test_gold)**: **PhoBERT tốt nhất 0,842 / 0,784**, ViSoBERT 0,811 / 0,758, BiLSTM 0,753 / 0,720, TF-IDF 0,702 / 0,689.
