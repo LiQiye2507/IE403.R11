@@ -46,6 +46,10 @@ IE403.R11/
 │   ├── results/                        # Nhật ký chỉnh tham số, kết quả cuối, nhãn dự đoán của từng model
 │   └── docs/                           # Hướng dẫn chạy & chỉnh tham số cho từng model
 │
+├── 6.Report/                           # Báo cáo đồ án và tài liệu giải thích
+│   ├── Bao_cao_cuoi_ky.docx            # Báo cáo cuối kỳ (6 chương + phụ lục hướng dẫn gán nhãn, prompt)
+│   └── 1.crawl_link.docx … 5.model_training.docx  # Giải thích chi tiết từng giai đoạn 1–5
+│
 └── README.md                           # Tài liệu tổng quan dự án (file này)
 ```
 
@@ -81,3 +85,7 @@ IE403.R11/
    - **Chia dữ liệu**: 14.800 review nhãn LLM → train 11.840 / dev 1.480 / test_llm 1.480 (stratify, seed 42); 200 review gold → test_gold.
    - **Huấn luyện 4 model** (chọn tham số trên dev, kết quả trung bình 3 seed): TF-IDF + Logistic Regression, BiLSTM + fastText, PhoBERT, ViSoBERT.
    - **Kết quả (Macro-F1 test_llm / test_gold)**: **PhoBERT tốt nhất 0,842 / 0,784**, ViSoBERT 0,811 / 0,758, BiLSTM 0,753 / 0,720, TF-IDF 0,702 / 0,689.
+
+6. **[6.Report](6.Report/)**:
+   - **Báo cáo cuối kỳ** `Bao_cao_cuoi_ky.docx`: giới thiệu bài toán, cơ sở lý thuyết, xây dựng bộ dữ liệu, phương pháp, thực nghiệm & phân tích lỗi, kết luận; phụ lục gồm hướng dẫn gán nhãn và prompt dùng cho LLM.
+   - **5 tài liệu giải thích** (`1.crawl_link.docx` … `5.model_training.docx`): mô tả chi tiết script, hằng số, luồng xử lý, cấu trúc file dữ liệu và những điểm dễ nhầm của từng giai đoạn.
