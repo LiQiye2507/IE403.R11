@@ -3,31 +3,24 @@
 """
 generate_figures.py
 -------------------
-Script vẽ 4 biểu đồ trực quan hóa dữ liệu EDA cho đồ án IE403:
-  1. star_distribution_comparison.png : So sánh phân bố số sao (Raw vs Sampled 15k).
-  2. word_count_analysis.png          : Phân tích độ dài câu, kiểm chứng ngưỡng 128 từ cho PhoBERT & Boxplot 3 nhóm sao.
-  3. teencode_and_emoji_stats.png     : Tỷ lệ sử dụng Emoji và Top 10 từ lóng / Teencode phổ biến.
-  4. location_and_category_dist.png   : Phân bố theo thành phố, quận huyện và loại hình kinh doanh F&B.
-Lưu toàn bộ hình ảnh độ phân giải cao 300 DPI vào thư mục `3.EDA/figures/`.
+Vẽ 4 biểu đồ EDA (PNG 300 DPI) vào thư mục `3.EDA/figures/`:
+  1. star_distribution_comparison.png : phân bố số sao trước và sau khi lấy mẫu.
+  2. word_count_analysis.png          : phân bố độ dài bình luận và theo nhóm cảm xúc.
+  3. teencode_and_emoji_stats.png     : tỉ lệ bình luận có emoji và 10 teencode phổ biến.
+  4. location_and_category_dist.png   : phân bố theo thành phố, quận/huyện và loại hình quán.
+Số được ghi theo kiểu Việt (dấu chấm phân cách nghìn, dấu phẩy thập phân).
 """
 
 import os
 import re
 import sys
-import pandas as pd
-import numpy as np
+
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import seaborn as sns
+import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.stderr.reconfigure(encoding="utf-8")
-
-# Thiết lập font hiển thị tiếng Việt chuẩn trên Windows
-plt.rcParams['font.family'] = 'sans-serif'
-plt.rcParams['font.sans-serif'] = ['Segoe UI', 'Arial', 'Calibri', 'Tahoma', 'DejaVu Sans']
-plt.rcParams['axes.unicode_minus'] = False
-plt.rcParams['figure.autolayout'] = True
-plt.style.use('seaborn-v0_8-whitegrid' if 'seaborn-v0_8-whitegrid' in plt.style.available else 'default')
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục 3.EDA
 PROJECT_ROOT = os.path.abspath(os.path.join(BASE_DIR, ".."))
@@ -37,457 +30,175 @@ os.makedirs(FIG_DIR, exist_ok=True)
 RAW_PATH = os.path.join(PROJECT_ROOT, "2.Crawl_data", "data", "fnb_reviews_30_per_place.csv")
 SAMPLED_PATH = os.path.join(BASE_DIR, "data", "dataset_15000_unlabeled.csv")
 
+INK, INK2 = "#191919", "#666666"
+POS, NEG, NEU, BAR = "#257de0", "#f47230", "#00b894", "#257de0"  # cùng màu nhãn với các hình Chương 5
+GROUPS = ["Tiêu cực (1–2 sao)", "Trung tính (3 sao)", "Tích cực (4–5 sao)"]
+GROUP_COLORS = [NEG, NEU, POS]
+plt.rcParams.update({"font.family": "Times New Roman", "font.size": 11, "axes.edgecolor": INK2,
+                     "axes.labelcolor": INK2, "xtick.color": INK2, "ytick.color": INK2,
+                     "axes.titlesize": 12, "axes.titlecolor": INK})
+
+
+def vn(x, d=0):
+    """12345.6 -> '12.345,6'"""
+    return f"{x:,.{d}f}".replace(",", "_").replace(".", ",").replace("_", ".")
+
+
+def clean(ax, grid="y"):
+    for s in ["top", "right"]:
+        ax.spines[s].set_visible(False)
+    ax.grid(axis=grid, color="#e5e5e5", linewidth=0.8)
+    ax.set_axisbelow(True)
+    fmt = matplotlib.ticker.FuncFormatter(lambda v, _: vn(v))
+    (ax.yaxis if grid == "y" else ax.xaxis).set_major_formatter(fmt)
+
+
+def group_of(star):
+    return GROUPS[0] if star <= 2 else GROUPS[1] if star == 3 else GROUPS[2]
+
+
+def save(fig, name):
+    out = os.path.join(FIG_DIR, name)
+    fig.savefig(out, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+    print("Đã lưu:", out)
+
 
 def load_data():
-    print("⏳ Đang tải dữ liệu thô và tập chuẩn 15k...")
-    df_raw = pd.read_csv(RAW_PATH)
-    df_15k = pd.read_csv(SAMPLED_PATH)
-    return df_raw, df_15k
+    return pd.read_csv(RAW_PATH), pd.read_csv(SAMPLED_PATH)
 
 
 def plot_figure_1_star_distribution(df_raw, df_15k):
-    """Biểu đồ 1: So sánh phân bố số sao trước và sau khi lấy mẫu phân tầng."""
-    print("📊 Đang vẽ Biểu đồ 1: star_distribution_comparison.png ...")
-    fig, axes = plt.subplots(1, 2, figsize=(14, 6), sharey=False)
-
-    raw_stars = df_raw['so_sao'].dropna().value_counts().sort_index()
-    total_raw = len(df_raw['so_sao'].dropna())
-    raw_pct = (raw_stars / total_raw) * 100
-
-    palette = ['#e74c3c', '#e67e22', '#f1c40f', '#2ecc71', '#27ae60']
-
-    bars1 = axes[0].bar(
-        [f"{int(s)} sao" for s in raw_stars.index],
-        raw_stars.values,
-        color=palette,
-        edgecolor='#333333',
-        linewidth=1.2,
-        alpha=0.88,
-    )
-    axes[0].set_title(
-        f"A. Phân Bố Số Sao Trước Lấy Mẫu\n(Tập Thô: N = {total_raw:,} đánh giá)",
-        fontsize=13, fontweight='bold', pad=12,
-    )
-    axes[0].set_xlabel("Đánh giá số sao (Rating)", fontsize=11, fontweight='bold')
-    axes[0].set_ylabel("Số lượng đánh giá (Tần suất)", fontsize=11, fontweight='bold')
-    axes[0].grid(axis='y', linestyle='--', alpha=0.5)
-
-    for bar, count, pct in zip(bars1, raw_stars.values, raw_pct.values):
-        height = bar.get_height()
-        axes[0].text(
-            bar.get_x() + bar.get_width() / 2.,
-            height + max(raw_stars.values) * 0.015,
-            f"{count:,}\n({pct:.1f}%)",
-            ha='center', va='bottom', fontsize=9.5, fontweight='bold', color='#2c3e50',
-        )
-    axes[0].set_ylim(0, max(raw_stars.values) * 1.18)
-
-    pct_5star = raw_pct.get(5.0, 0.0)
-    pct_45star = raw_pct.get(4.0, 0.0) + pct_5star
-    axes[0].text(
-        0.05, 0.86,
-        f"[Cảnh báo] Lệch mạnh về 5 sao ({pct_5star:.1f}%)\n"
-        f"Tổng nhóm 4-5 sao chiếm tới {pct_45star:.1f}%",
-        transform=axes[0].transAxes, fontsize=9.5,
-        bbox=dict(boxstyle="round,pad=0.5", facecolor="#ffeaa7", edgecolor="#fdcb6e", alpha=0.92),
-    )
-
-    s_stars = df_15k['so_sao'].value_counts().sort_index()
-    total_15k = len(df_15k)
-    s_pct = (s_stars / total_15k) * 100
-
-    bars2 = axes[1].bar(
-        [f"{int(s)} sao" for s in s_stars.index],
-        s_stars.values,
-        color=palette,
-        edgecolor='#333333',
-        linewidth=1.2,
-        alpha=0.88,
-    )
-    axes[1].set_title(
-        f"B. Phân Bố Số Sao Sau Khi Lấy Mẫu Phân Tầng\n(Tập Chuẩn: N = {total_15k:,} đánh giá)",
-        fontsize=13, fontweight='bold', pad=12,
-    )
-    axes[1].set_xlabel("Đánh giá số sao (Rating)", fontsize=11, fontweight='bold')
-    axes[1].set_ylabel("Số lượng đánh giá (Tần suất)", fontsize=11, fontweight='bold')
-    axes[1].grid(axis='y', linestyle='--', alpha=0.5)
-
-    for bar, count, pct in zip(bars2, s_stars.values, s_pct.values):
-        height = bar.get_height()
-        axes[1].text(
-            bar.get_x() + bar.get_width() / 2.,
-            height + max(s_stars.values) * 0.015,
-            f"{count:,}\n({pct:.1f}%)",
-            ha='center', va='bottom', fontsize=9.5, fontweight='bold', color='#2c3e50',
-        )
-    axes[1].set_ylim(0, max(s_stars.values) * 1.44)
-
-    n_neg = int(df_15k['so_sao'].isin([1.0, 2.0]).sum())
-    n_neu = int((df_15k['so_sao'] == 3.0).sum())
-    n_pos = int(df_15k['so_sao'].isin([4.0, 5.0]).sum())
-    axes[1].text(
-        0.04, 0.81,
-        f"[Tối ưu] Cân bằng hoàn hảo 3 nhóm cảm xúc:\n"
-        f"- Tiêu cực (1-2 sao): {n_neg:,} mẫu ({n_neg / total_15k * 100:.2f}%)\n"
-        f"- Trung tính (3 sao) : {n_neu:,} mẫu ({n_neu / total_15k * 100:.2f}%)\n"
-        f"- Tích cực (4-5 sao) : {n_pos:,} mẫu ({n_pos / total_15k * 100:.2f}%)",
-        transform=axes[1].transAxes, fontsize=9.2,
-        bbox=dict(boxstyle="round,pad=0.5", facecolor="#dff9fb", edgecolor="#55efc4", alpha=0.95),
-    )
-
-    out_file = os.path.join(FIG_DIR, "star_distribution_comparison.png")
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+    raw = df_raw["so_sao"].dropna()
+    for ax, s, title in [
+        (axes[0], raw, f"A. Dữ liệu thô: {vn(len(raw))} bình luận có số sao\n(bỏ {vn(len(df_raw) - len(raw))} bình luận thiếu số sao)"),
+        (axes[1], df_15k["so_sao"], f"B. Bộ dữ liệu sau lấy mẫu: {vn(len(df_15k))} bình luận\n(5.000 bình luận mỗi nhóm cảm xúc)"),
+    ]:
+        cnt = s.value_counts().sort_index()
+        colors = [GROUP_COLORS[GROUPS.index(group_of(k))] for k in cnt.index]
+        bars = ax.bar([f"{int(k)} sao" for k in cnt.index], cnt.values, color=colors, width=0.62, edgecolor="white", linewidth=2)
+        for b, v in zip(bars, cnt.values):
+            ax.text(b.get_x() + b.get_width() / 2, v, f"{vn(v)}\n({vn(v / len(s) * 100, 1)}%)",
+                    ha="center", va="bottom", fontsize=9.5, color=INK)
+        ax.set_ylim(0, cnt.max() * 1.2)
+        ax.set_title(title, loc="left")
+        ax.set_ylabel("Số bình luận")
+        clean(ax)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in GROUP_COLORS]
+    fig.legend(handles, GROUPS, ncol=3, loc="lower center", bbox_to_anchor=(0.5, -0.06), frameon=False)
     fig.tight_layout()
-    fig.savefig(out_file, dpi=300)
-    plt.close(fig)
-    print(f"   -> Đã lưu: {out_file}")
+    save(fig, "star_distribution_comparison.png")
 
 
 def plot_figure_2_word_count(df_15k):
-    """Biểu đồ 2: Phân tích độ dài câu, kiểm chứng max_length=128 cho PhoBERT & Boxplot 3 nhóm sao."""
-    print("📊 Đang vẽ Biểu đồ 2: word_count_analysis.png ...")
     df = df_15k.copy()
-    df['word_count'] = df['noi_dung_review'].apply(lambda x: len(str(x).split()))
+    df["word_count"] = df["noi_dung_review"].astype(str).str.split().str.len()
+    df["group"] = df["so_sao"].apply(group_of)
+    wc = df["word_count"]
 
-    pct_128 = (df['word_count'] <= 128).mean() * 100
-    mean_wc = df['word_count'].mean()
-    median_wc = df['word_count'].median()
-    p95_wc = np.percentile(df['word_count'], 95)
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+    ax = axes[0]
+    ax.hist(wc[wc <= 300], bins=60, color=BAR, edgecolor="white", linewidth=0.6)
+    for x, ls, label in [(wc.median(), ":", f"Trung vị = {vn(wc.median())} từ"),
+                         (wc.mean(), "-.", f"Trung bình = {vn(wc.mean(), 1)} từ"),
+                         (128, "--", f"128 từ ({vn((wc <= 128).mean() * 100, 1)}% bình luận ≤ 128)"),
+                         (256, "-", f"256 từ ({vn((wc <= 256).mean() * 100, 1)}% bình luận ≤ 256)")]:
+        ax.axvline(x, color=INK2, linestyle=ls, linewidth=1.3, label=label)
+    ax.set_xlim(0, 300)
+    ax.set_title(f"A. Phân bố độ dài ({vn(len(df))} bình luận, cắt ở 300 từ)", loc="left")
+    ax.set_xlabel("Số từ")
+    ax.set_ylabel("Số bình luận")
+    ax.legend(frameon=True, facecolor="white", edgecolor="none", framealpha=1, fontsize=9.5)
+    clean(ax)
 
-    def get_group(star):
-        if star in [1.0, 2.0]:
-            return "Tiêu cực (1-2 sao)"
-        elif star == 3.0:
-            return "Trung tính (3 sao)"
-        return "Tích cực (4-5 sao)"
-
-    df['group'] = df['so_sao'].apply(get_group)
-    group_order = ["Tiêu cực (1-2 sao)", "Trung tính (3 sao)", "Tích cực (4-5 sao)"]
-    group_colors = ['#e74c3c', '#f39c12', '#2ecc71']
-
-    fig, axes = plt.subplots(1, 2, figsize=(15, 6))
-
-    wc_filtered = df['word_count'][df['word_count'] <= 250]
-    sns.histplot(
-        wc_filtered,
-        bins=50,
-        kde=True,
-        ax=axes[0],
-        color='#3498db',
-        edgecolor='#2980b9',
-        alpha=0.6,
-        line_kws={'linewidth': 2},
-    )
-
-    axes[0].axvline(
-        128,
-        color='#c0392b',
-        linestyle='--',
-        linewidth=2.2,
-        label=f'Ngưỡng PhoBERT max_length = 128 ({pct_128:.1f}% bao phủ)',
-    )
-    axes[0].axvline(
-        median_wc,
-        color='#27ae60',
-        linestyle=':',
-        linewidth=2,
-        label=f'Trung vị (Median) = {median_wc:.0f} từ',
-    )
-    axes[0].axvline(
-        mean_wc,
-        color='#8e44ad',
-        linestyle='-.',
-        linewidth=2,
-        label=f'Trung bình (Mean) = {mean_wc:.1f} từ',
-    )
-
-    axes[0].set_title(
-        f"A. Phân Bố Độ Dài Bình Luận (N = {len(df):,})\n& Kiểm Chứng Ngưỡng Tokenization PhoBERT",
-        fontsize=12.5, fontweight='bold', pad=12,
-    )
-    axes[0].set_xlabel("Số lượng từ (Word count)", fontsize=11, fontweight='bold')
-    axes[0].set_ylabel("Số lượng bình luận", fontsize=11, fontweight='bold')
-    axes[0].set_xlim(0, 250)
-    axes[0].legend(loc='upper right', fontsize=9.5, frameon=True)
-    axes[0].grid(True, linestyle='--', alpha=0.5)
-
-    axes[0].text(
-        0.47, 0.40,
-        f"[Thực nghiệm PhoBERT]\n"
-        f"- {pct_128:.2f}% bình luận <= 128 từ\n"
-        f"- Phân vị 95%: {p95_wc:.0f} từ\n"
-        f"- Chọn max_length=128 giúp tối ưu\n"
-        f"  chi phí tính toán & giữ trọn\n"
-        f"  ngữ cảnh quan trọng nhất.",
-        transform=axes[0].transAxes,
-        fontsize=9,
-        bbox=dict(boxstyle="round,pad=0.5", facecolor="#ecf0f1", edgecolor="#bdc3c7", alpha=0.95),
-    )
-
-    sns.boxplot(
-        x='group',
-        y='word_count',
-        hue='group',
-        hue_order=group_order,
-        legend=False,
-        data=df,
-        order=group_order,
-        palette=group_colors,
-        ax=axes[1],
-        showmeans=True,
-        meanprops={"marker": "D", "markerfacecolor": "white", "markeredgecolor": "black", "markersize": 7},
-        fliersize=3,
-        linewidth=1.3,
-    )
-
-    axes[1].set_title(
-        "B. So Sánh Độ Dài Bình Luận Theo 3 Nhóm Cảm Xúc\n(Hình thoi trắng biểu thị giá trị Trung Bình - Mean)",
-        fontsize=12.5, fontweight='bold', pad=12,
-    )
-    axes[1].set_xlabel("Nhóm cảm xúc (Rating Group)", fontsize=11, fontweight='bold')
-    axes[1].set_ylabel("Số lượng từ (Word count)", fontsize=11, fontweight='bold')
-    axes[1].set_ylim(0, 220)
-    axes[1].grid(axis='y', linestyle='--', alpha=0.5)
-
-    grp_stats = df.groupby('group')['word_count'].agg(['mean', 'median']).loc[group_order]
-    for idx, (grp, row) in enumerate(grp_stats.iterrows()):
-        axes[1].text(
-            idx, row['mean'] + 6,
-            f"Mean: {row['mean']:.1f}\nMed: {row['median']:.0f}",
-            ha='center', va='bottom', fontsize=9.5, fontweight='bold',
-            bbox=dict(boxstyle="round,pad=0.2", facecolor="white", edgecolor=group_colors[idx], alpha=0.85),
-        )
-
-    out_file = os.path.join(FIG_DIR, "word_count_analysis.png")
+    ax = axes[1]
+    data = [df.loc[df["group"] == g, "word_count"] for g in GROUPS]
+    bp = ax.boxplot(data, widths=0.5, patch_artist=True, showfliers=False, showmeans=True,
+                    medianprops=dict(color="white", linewidth=1.8),
+                    meanprops=dict(marker="D", markerfacecolor="white", markeredgecolor=INK, markersize=6))
+    for patch, c in zip(bp["boxes"], GROUP_COLORS):
+        patch.set(facecolor=c, edgecolor=c)
+    for i, d in enumerate(data, 1):
+        ax.text(i + 0.3, d.mean(), f"TB {vn(d.mean(), 1)}\nTV {vn(d.median())}", va="center", fontsize=9.5, color=INK)
+    ax.set_xticks([1, 2, 3], GROUPS)
+    ax.set_title("B. Độ dài theo nhóm cảm xúc (hình thoi: trung bình, vạch trắng: trung vị)", loc="left")
+    ax.set_ylabel("Số từ")
+    clean(ax)
     fig.tight_layout()
-    fig.savefig(out_file, dpi=300)
-    plt.close(fig)
-    print(f"   -> Đã lưu: {out_file}")
+    save(fig, "word_count_analysis.png")
 
 
 def plot_figure_3_teencode_and_emoji(df_15k):
-    """Biểu đồ 3: Tỷ lệ sử dụng Emoji theo nhóm sao và Top 10 từ lóng / Teencode."""
-    print("📊 Đang vẽ Biểu đồ 3: teencode_and_emoji_stats.png ...")
     df = df_15k.copy()
+    emoji_re = re.compile(r"[\U00010000-\U0010ffff☀-➿]")
+    df["has_emoji"] = df["noi_dung_review"].astype(str).apply(lambda t: bool(emoji_re.search(t)))
+    df["group"] = df["so_sao"].apply(group_of)
+    rates = df.groupby("group")["has_emoji"].mean().loc[GROUPS] * 100
 
-    emoji_pattern = re.compile(r'[\U00010000-\U0010ffff\u2600-\u27bf]')
-    df['has_emoji'] = df['noi_dung_review'].apply(lambda x: bool(emoji_pattern.search(str(x))))
+    teencode = {"ko (không)": r"\bko\b", "k (không)": r"\bk\b", "ok (ổn)": r"\bok\b", "đc (được)": r"\bđc\b",
+                "nv (nhân viên)": r"\bnv\b", "kh (không / khách)": r"\bkh\b", "vs (với)": r"\bvs\b",
+                "dc (được)": r"\bdc\b", "mn (mọi người)": r"\bmn\b", "oke (ok)": r"\boke\b"}
+    text = df["noi_dung_review"].astype(str)
+    counts = pd.Series({k: text.apply(lambda t, r=re.compile(p, re.IGNORECASE): len(r.findall(t))).sum()
+                       for k, p in teencode.items()}).sort_values()
 
-    def get_group(star):
-        if star in [1.0, 2.0]:
-            return "Tiêu cực\n(1-2 sao)"
-        elif star == 3.0:
-            return "Trung tính\n(3 sao)"
-        return "Tích cực\n(4-5 sao)"
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4), gridspec_kw={"width_ratios": [1, 1.25]})
+    ax = axes[0]
+    bars = ax.bar(GROUPS, rates.values, color=GROUP_COLORS, width=0.55)
+    for b, v in zip(bars, rates.values):
+        ax.text(b.get_x() + b.get_width() / 2, v, f"{vn(v, 1)}%", ha="center", va="bottom", fontsize=10, color=INK)
+    ax.set_ylim(0, rates.max() * 1.2)
+    ax.set_title("A. Tỉ lệ bình luận có emoji theo nhóm cảm xúc", loc="left")
+    ax.set_ylabel("Tỉ lệ (%)")
+    clean(ax)
 
-    df['group'] = df['so_sao'].apply(get_group)
-    group_order = ["Tiêu cực\n(1-2 sao)", "Trung tính\n(3 sao)", "Tích cực\n(4-5 sao)"]
-    emoji_rates = (df.groupby('group')['has_emoji'].mean() * 100).loc[group_order]
-
-    teencode_dict = {
-        'ko (không)': r'\bko\b',
-        'k (không)': r'\bk\b',
-        'ok (ổn / đồng ý)': r'\bok\b',
-        'đc (được)': r'\bđc\b',
-        'nv (nhân viên)': r'\bnv\b',
-        'kh (không / khách)': r'\bkh\b',
-        'vs (với)': r'\bvs\b',
-        'dc (được)': r'\bdc\b',
-        'mn (mọi người)': r'\bmn\b',
-        'oke (ok / được)': r'\boke\b',
-    }
-
-    tc_counts = []
-    for label, pat in teencode_dict.items():
-        regex = re.compile(pat, re.IGNORECASE)
-        occ = df['noi_dung_review'].apply(lambda t: len(regex.findall(str(t)))).sum()
-        tc_counts.append({'label': label, 'count': occ})
-
-    df_tc = pd.DataFrame(tc_counts).sort_values(by='count', ascending=True)
-
-    fig, axes = plt.subplots(1, 2, figsize=(15, 6))
-
-    colors_emoji = ['#e74c3c', '#f39c12', '#2ecc71']
-    bars_emoji = axes[0].bar(
-        emoji_rates.index,
-        emoji_rates.values,
-        color=colors_emoji,
-        edgecolor='#333333',
-        linewidth=1.2,
-        alpha=0.88,
-        width=0.55,
-    )
-    axes[0].set_title(
-        "A. Tỷ Lệ Bình Luận Chứa Emoji Theo Cảm Xúc\n(Nghiên cứu hành vi biểu cảm của người dùng)",
-        fontsize=12.5, fontweight='bold', pad=12,
-    )
-    axes[0].set_xlabel("Nhóm cảm xúc", fontsize=11, fontweight='bold')
-    axes[0].set_ylabel("Tỷ lệ phần trăm (%)", fontsize=11, fontweight='bold')
-    axes[0].set_ylim(0, max(emoji_rates.values) * 1.38)
-    axes[0].grid(axis='y', linestyle='--', alpha=0.5)
-
-    for bar, val in zip(bars_emoji, emoji_rates.values):
-        height = bar.get_height()
-        axes[0].text(
-            bar.get_x() + bar.get_width() / 2.,
-            height + 0.3,
-            f"{val:.2f}%",
-            ha='center', va='bottom', fontsize=11, fontweight='bold', color='#2c3e50',
-        )
-
-    pos_em = emoji_rates.loc["Tích cực\n(4-5 sao)"]
-    neg_em = emoji_rates.loc["Tiêu cực\n(1-2 sao)"]
-    axes[0].text(
-        0.04, 0.78,
-        f"[Nhận xét hành vi]:\n"
-        f"- Nhóm Tích cực dùng emoji nhiều nhất ({pos_em:.2f}%),\n"
-        f"  chủ yếu biểu đạt hài lòng, yêu thích.\n"
-        f"- Nhóm Tiêu cực ({neg_em:.2f}%) dùng icon bức xúc.\n"
-        f"- Cần quy tắc chuẩn hóa teencode/emoji ở tiền xử lý.",
-        transform=axes[0].transAxes, fontsize=9.2,
-        bbox=dict(boxstyle="round,pad=0.5", facecolor="#fff9e6", edgecolor="#ffeaa7", alpha=0.95),
-    )
-
-    bars_tc = axes[1].barh(
-        df_tc['label'],
-        df_tc['count'],
-        color='#9b59b6',
-        edgecolor='#2c3e50',
-        linewidth=1.1,
-        alpha=0.85,
-        height=0.65,
-    )
-    axes[1].set_title(
-        f"B. Top 10 Từ Lóng / Teencode Phổ Biến Nhất\n(Thống kê tổng số lần xuất hiện trong {len(df):,} đánh giá)",
-        fontsize=12.5, fontweight='bold', pad=12,
-    )
-    axes[1].set_xlabel("Số lần xuất hiện (Tần suất)", fontsize=11, fontweight='bold')
-    axes[1].set_ylabel("Từ lóng / Teencode", fontsize=11, fontweight='bold')
-    axes[1].grid(axis='x', linestyle='--', alpha=0.5)
-    axes[1].set_xlim(0, max(df_tc['count']) * 1.18)
-
-    for bar in bars_tc:
-        width = bar.get_width()
-        axes[1].text(
-            width + max(df_tc['count']) * 0.02,
-            bar.get_y() + bar.get_height() / 2.,
-            f"{int(width):,} lần",
-            ha='left', va='center', fontsize=9.5, fontweight='bold', color='#34495e',
-        )
-
-    out_file = os.path.join(FIG_DIR, "teencode_and_emoji_stats.png")
+    ax = axes[1]
+    ax.barh(counts.index, counts.values, color=BAR, height=0.62)
+    for i, v in enumerate(counts.values):
+        ax.text(v + counts.max() * 0.01, i, vn(v), va="center", fontsize=9.5, color=INK)
+    ax.set_xlim(0, counts.max() * 1.12)
+    ax.set_title(f"B. Số lần xuất hiện của 10 teencode phổ biến ({vn(len(df))} bình luận)", loc="left")
+    ax.set_xlabel("Số lần xuất hiện")
+    clean(ax, "x")
     fig.tight_layout()
-    fig.savefig(out_file, dpi=300)
-    plt.close(fig)
-    print(f"   -> Đã lưu: {out_file}")
+    save(fig, "teencode_and_emoji_stats.png")
 
 
 def plot_figure_4_location_and_category(df_15k):
-    """Biểu đồ 4: Phân bố theo thành phố, top quận huyện và loại hình ẩm thực."""
-    print("📊 Đang vẽ Biểu đồ 4: location_and_category_dist.png ...")
-    df = df_15k.copy()
+    df = df_15k
+    fig, axes = plt.subplots(1, 3, figsize=(13, 4.4), gridspec_kw={"width_ratios": [0.8, 1.1, 1.3]})
 
-    fig = plt.figure(figsize=(16, 7))
-    gs = fig.add_gridspec(1, 3, width_ratios=[1, 1.25, 1.45])
+    ax = axes[0]
+    city = df["thanh_pho"].value_counts()
+    ax.barh(city.index[::-1], city.values[::-1], color=BAR, height=0.5)
+    for i, v in enumerate(city.values[::-1]):
+        ax.text(v / 2, i, f"{vn(v)}\n({vn(v / len(df) * 100, 1)}%)", ha="center", va="center", fontsize=10, color="white")
+    ax.set_title("A. Theo thành phố", loc="left")
+    ax.set_xlabel("Số bình luận")
+    clean(ax, "x")
 
-    ax_city = fig.add_subplot(gs[0])
-    ax_dist = fig.add_subplot(gs[1])
-    ax_cat = fig.add_subplot(gs[2])
-
-    city_counts = df['thanh_pho'].value_counts()
-    city_colors = ['#3498db', '#e67e22']
-    wedges, texts, autotexts = ax_city.pie(
-        city_counts.values,
-        labels=city_counts.index,
-        autopct='%1.1f%%',
-        pctdistance=0.77,
-        startangle=140,
-        colors=city_colors,
-        wedgeprops=dict(width=0.45, edgecolor='white', linewidth=2),
-        textprops=dict(fontsize=11, fontweight='bold'),
-    )
-    for at in autotexts:
-        at.set_color('white')
-        at.set_fontsize(11)
-        at.set_weight('bold')
-    ax_city.set_title(
-        f"A. Phân Bố Theo Thành Phố\n(N = {len(df):,} đánh giá)",
-        fontsize=12, fontweight='bold', pad=12,
-    )
-
-    top_dist = df['quan_huyen'].value_counts().head(10).sort_values(ascending=True)
-    bars_dist = ax_dist.barh(
-        top_dist.index,
-        top_dist.values,
-        color='#1abc9c',
-        edgecolor='#16a085',
-        linewidth=1,
-        alpha=0.88,
-        height=0.65,
-    )
-    ax_dist.set_title(
-        "B. Top 10 Quận / Huyện Đóng Góp\nNhiều Đánh Giá Nhất",
-        fontsize=12, fontweight='bold', pad=12,
-    )
-    ax_dist.set_xlabel("Số lượng đánh giá", fontsize=10.5, fontweight='bold')
-    ax_dist.grid(axis='x', linestyle='--', alpha=0.5)
-    ax_dist.set_xlim(0, max(top_dist.values) * 1.18)
-
-    for bar in bars_dist:
-        width = bar.get_width()
-        ax_dist.text(
-            width + max(top_dist.values) * 0.02,
-            bar.get_y() + bar.get_height() / 2.,
-            f"{int(width):,}",
-            ha='left', va='center', fontsize=9, fontweight='bold', color='#2c3e50',
-        )
-
-    top_cat = df['phan_loai'].value_counts().head(10).sort_values(ascending=True)
-    bars_cat = ax_cat.barh(
-        top_cat.index,
-        top_cat.values,
-        color='#e74c3c',
-        edgecolor='#c0392b',
-        linewidth=1,
-        alpha=0.85,
-        height=0.65,
-    )
-    ax_cat.set_title(
-        "C. Top Loại Hình Ẩm Thực (F&B)\nPhổ Biến Trong Tập Dữ Liệu",
-        fontsize=12, fontweight='bold', pad=12,
-    )
-    ax_cat.set_xlabel("Số lượng đánh giá", fontsize=10.5, fontweight='bold')
-    ax_cat.grid(axis='x', linestyle='--', alpha=0.5)
-    ax_cat.set_xlim(0, max(top_cat.values) * 1.18)
-
-    for bar in bars_cat:
-        width = bar.get_width()
-        pct = (width / len(df)) * 100
-        ax_cat.text(
-            width + max(top_cat.values) * 0.02,
-            bar.get_y() + bar.get_height() / 2.,
-            f"{int(width):,} ({pct:.1f}%)",
-            ha='left', va='center', fontsize=9, fontweight='bold', color='#2c3e50',
-        )
-
-    out_file = os.path.join(FIG_DIR, "location_and_category_dist.png")
+    for ax, col, title, pct in [(axes[1], "quan_huyen", "B. 10 quận/huyện nhiều bình luận nhất", False),
+                                (axes[2], "phan_loai", "C. 10 loại hình quán phổ biến nhất", True)]:
+        top = df[col].value_counts().head(10).sort_values()
+        ax.barh(top.index, top.values, color=BAR, height=0.62)
+        for i, v in enumerate(top.values):
+            label = f"{vn(v)} ({vn(v / len(df) * 100, 1)}%)" if pct else vn(v)
+            ax.text(v + top.max() * 0.01, i, label, va="center", fontsize=9.5, color=INK)
+        ax.set_xlim(0, top.max() * (1.3 if pct else 1.15))
+        ax.set_title(title, loc="left")
+        ax.set_xlabel("Số bình luận")
+        clean(ax, "x")
     fig.tight_layout()
-    fig.savefig(out_file, dpi=300)
-    plt.close(fig)
-    print(f"   -> Đã lưu: {out_file}")
+    save(fig, "location_and_category_dist.png")
 
 
 def main():
-    print("=" * 70)
-    print("🎨 TIẾN TRÌNH XUẤT 4 BIỂU ĐỒ EDA ĐỘ PHÂN GIẢI CAO (DPI=300) - TẬP 15K")
-    print("=" * 70)
     df_raw, df_15k = load_data()
     plot_figure_1_star_distribution(df_raw, df_15k)
     plot_figure_2_word_count(df_15k)
     plot_figure_3_teencode_and_emoji(df_15k)
     plot_figure_4_location_and_category(df_15k)
-    print("=" * 70)
-    print("✅ HOÀN TẤT VẼ VÀ XUẤT TẤT CẢ BIỂU ĐỒ VÀO 3.EDA/figures/!")
-    print("=" * 70)
 
 
 if __name__ == "__main__":
